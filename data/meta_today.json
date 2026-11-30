@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-29 03:23:37",
+  "updated_at": "2026-11-30 03:49:53",
   "total_rankers": 100,
   "meta_list": [
     {
       "formation": "4-2-2-1-1",
-      "count": 34,
-      "share": 34.0,
+      "count": 37,
+      "share": 37.0,
       "tactical_routes": [
         "롱패스를 통한 사이드 전환 및 하프스페이스 뒷공간 공략",
         "풀백과 윙어의 유기적인 지원을 통한 크로스, 컷백 연계 및 박스 안 마무리"
@@ -13,41 +13,83 @@
       "key_players": {
         "CB": {
           "ko": "야프 스탐",
-          "en": "야프 스탐",
-          "vi": "야프 스탐",
-          "th": "야프 스탐"
+          "en": "Jaap Stam",
+          "vi": "Jaap Stam",
+          "th": "จาป สตัม"
         },
         "MID": {
           "ko": "파벨 네드베드",
-          "en": "파벨 네드베드",
-          "vi": "파벨 네드베드",
-          "th": "파벨 네드베드"
+          "en": "Pavel Nedved",
+          "vi": "Pavel Nedved",
+          "th": "พาเวล เนดเวด"
         },
         "CDM": {
           "ko": "베론",
-          "en": "베론",
-          "vi": "베론",
-          "th": "베론"
+          "en": "Veron",
+          "vi": "Veron",
+          "th": "เวรอน"
         },
         "ST": {
           "ko": "에우제비우",
-          "en": "에우제비우",
-          "vi": "에우제비우",
-          "th": "에우제비우"
+          "en": "Eusebio",
+          "vi": "Eusebio",
+          "th": "ยูเซบิโอ"
         }
       },
       "recommended_rankers": [
         "정아현",
-        "농심류크",
         "혜원",
-        "패박에서무서운놈",
-        "지헌"
+        "지헌",
+        "카리나",
+        "태연"
+      ]
+    },
+    {
+      "formation": "4-2-3-1",
+      "count": 27,
+      "share": 27.0,
+      "tactical_routes": [
+        "CAM 중심의 빠른 역습 전개 및 LAM·RAM의 침투를 통한 박스 타격",
+        "2선 윙포워드가 창출한 측면 공간으로 풀백이 오버래핑하여 크로스 및 컷백 연계"
+      ],
+      "key_players": {
+        "MID": {
+          "ko": "필립 람",
+          "en": "philip lahm",
+          "vi": "Philip Lahm",
+          "th": "ฟิลิป ลาห์ม"
+        },
+        "CDM": {
+          "ko": "일카이 귄도안",
+          "en": "Ilkay Gundogan",
+          "vi": "Ilkay Gundogan",
+          "th": "อิลคาย กุนโดกัน"
+        },
+        "CB": {
+          "ko": "마티아스 긴터",
+          "en": "Matthias Ginter",
+          "vi": "Matthias Ginter",
+          "th": "แมทเธียส กินเทอร์"
+        },
+        "ST": {
+          "ko": "M. 바이어",
+          "en": "M. Bayer",
+          "vi": "M. Bayer",
+          "th": "เอ็ม. ไบเออร์"
+        }
+      },
+      "recommended_rankers": [
+        "BFX곽",
+        "BFXKaiser",
+        "KRXMINION",
+        "V0LTA",
+        "Prime림광철"
       ]
     },
     {
       "formation": "4-2-2-2",
-      "count": 28,
-      "share": 28.0,
+      "count": 22,
+      "share": 22.0,
       "tactical_routes": [
         "투톱 연계를 활용한 빠른 템포의 카운터 어택 및 상대 센터백 라인 붕괴",
         "측면 배치에 따른 분기: LM·RM의 다이렉트 사이드 전환, LAM·RAM의 풀백 연계 컷백 플레이"
@@ -55,77 +97,35 @@
       "key_players": {
         "MID": {
           "ko": "델피에로",
-          "en": "델피에로",
-          "vi": "델피에로",
-          "th": "델피에로"
+          "en": "Del Piero",
+          "vi": "Del Piero",
+          "th": "เดล ปิเอโร่"
         },
         "CDM": {
           "ko": "잔루카 잠브로타",
-          "en": "잔루카 잠브로타",
-          "vi": "잔루카 잠브로타",
-          "th": "잔루카 잠브로타"
+          "en": "Gianluca Zambrotta",
+          "vi": "Gianluca Zambrotta",
+          "th": "จานลูก้า ซัมบรอตต้า"
         },
         "ST": {
           "ko": "파벨 네드베드",
-          "en": "파벨 네드베드",
-          "vi": "파벨 네드베드",
-          "th": "파벨 네드베드"
+          "en": "Pavel Nedved",
+          "vi": "Pavel Nedved",
+          "th": "พาเวล เนดเวด"
         },
         "CB": {
           "ko": "블레즈 마튀이디",
-          "en": "블레즈 마튀이디",
-          "vi": "블레즈 마튀이디",
-          "th": "블레즈 마튀이디"
+          "en": "Blaise Matuidi",
+          "vi": "Blaise Matuidi",
+          "th": "แบลส มาตุยดี้"
         }
       },
       "recommended_rankers": [
         "송하영",
         "점킹",
         "Colorado",
-        "셰슉코",
-        "ACE888"
-      ]
-    },
-    {
-      "formation": "4-2-3-1",
-      "count": 26,
-      "share": 26.0,
-      "tactical_routes": [
-        "CAM 중심의 빠른 역습 전개 및 LAM·RAM의 침투를 통한 박스 타격",
-        "2선 윙포워드가 창출한 측면 공간으로 풀백이 오버래핑하여 크로스 및 컷백 연계"
-      ],
-      "key_players": {
-        "MID": {
-          "ko": "울리 회네스",
-          "en": "울리 회네스",
-          "vi": "울리 회네스",
-          "th": "울리 회네스"
-        },
-        "CDM": {
-          "ko": "슈바인슈타이거",
-          "en": "슈바인슈타이거",
-          "vi": "슈바인슈타이거",
-          "th": "슈바인슈타이거"
-        },
-        "CB": {
-          "ko": "안토니오 뤼디거",
-          "en": "안토니오 뤼디거",
-          "vi": "안토니오 뤼디거",
-          "th": "안토니오 뤼디거"
-        },
-        "ST": {
-          "ko": "제이미 레벨링",
-          "en": "제이미 레벨링",
-          "vi": "제이미 레벨링",
-          "th": "제이미 레벨링"
-        }
-      },
-      "recommended_rankers": [
-        "카이절",
-        "BFX곽",
-        "BFXKaiser",
-        "KRXMINION",
-        "V0LTA"
+        "ACE888",
+        "바이저"
       ]
     },
     {
@@ -139,41 +139,41 @@
       "key_players": {
         "CB": {
           "ko": "파트리크 비에이라",
-          "en": "파트리크 비에이라",
-          "vi": "파트리크 비에이라",
-          "th": "파트리크 비에이라"
+          "en": "Patrick Vieira",
+          "vi": "Patrick Vieira",
+          "th": "ปาทริค วิเอร่า"
         },
         "MID": {
           "ko": "세스크 파브레가스",
-          "en": "세스크 파브레가스",
-          "vi": "세스크 파브레가스",
-          "th": "세스크 파브레가스"
+          "en": "Cesc Fabregas",
+          "vi": "Cesc Fabregas",
+          "th": "เชส ฟาเบรกาส"
         },
         "ST": {
           "ko": "데클런 라이스",
-          "en": "데클런 라이스",
-          "vi": "데클런 라이스",
-          "th": "데클런 라이스"
+          "en": "Declan Rice",
+          "vi": "Gạo Declan",
+          "th": "เดแคลน ไรซ์"
         },
         "CDM": {
           "ko": "수비멘디",
-          "en": "수비멘디",
-          "vi": "수비멘디",
-          "th": "수비멘디"
+          "en": "Subi Mendi",
+          "vi": "Subi Mendi",
+          "th": "ซูบี เมนดิ"
         }
       },
       "recommended_rankers": [
         "성민Seon9min",
-        "Seon9",
-        "Seon9min",
         "퍼터스스충",
-        "성뮌"
+        "성뮌",
+        "불주먹김지환",
+        "홍튀기기"
       ]
     },
     {
       "formation": "4-1-2-3",
-      "count": 3,
-      "share": 3.0,
+      "count": 4,
+      "share": 4.0,
       "tactical_routes": [
         "4-1-4-1 대비 안정감은 다소 낮으나, 3톱을 활용해 훨씬 빠르고 파괴적인 직선 역습 전개",
         "중앙 미드필더의 침투를 더해 상대 4백을 무너뜨리는 최전방 5인 수적 우위 공략"
@@ -181,33 +181,34 @@
       "key_players": {
         "CB": {
           "ko": "이영표",
-          "en": "이영표",
-          "vi": "이영표",
-          "th": "이영표"
+          "en": "Youngpyo Lee",
+          "vi": "Lee Youngpyo",
+          "th": "ยองพโย ลี"
         },
         "MID": {
           "ko": "박지성",
-          "en": "박지성",
-          "vi": "박지성",
-          "th": "박지성"
+          "en": "Park Ji-sung",
+          "vi": "Park Ji Sung",
+          "th": "ปาร์ค จีซอง"
         },
         "ST": {
           "ko": "차범근",
-          "en": "차범근",
-          "vi": "차범근",
-          "th": "차범근"
+          "en": "Cha Bum Geun",
+          "vi": "Cha Bum Geun",
+          "th": "ชาบุมกึน"
         },
         "CDM": {
           "ko": "박주호",
-          "en": "박주호",
-          "vi": "박주호",
-          "th": "박주호"
+          "en": "Park Joo-ho",
+          "vi": "Park Joo Ho",
+          "th": "ปาร์ค จูโฮ"
         }
       },
       "recommended_rankers": [
         "이세혁",
-        "서명원",
-        "욕졸"
+        "욕졸",
+        "MattLaw",
+        "전동석"
       ]
     }
   ]
