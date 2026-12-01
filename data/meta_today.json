@@ -1,89 +1,47 @@
 {
-  "updated_at": "2026-11-30 03:49:53",
+  "updated_at": "2026-12-01 11:19:04",
   "total_rankers": 100,
   "meta_list": [
     {
       "formation": "4-2-2-1-1",
-      "count": 37,
-      "share": 37.0,
+      "count": 43,
+      "share": 43.0,
       "tactical_routes": [
         "롱패스를 통한 사이드 전환 및 하프스페이스 뒷공간 공략",
         "풀백과 윙어의 유기적인 지원을 통한 크로스, 컷백 연계 및 박스 안 마무리"
       ],
       "key_players": {
-        "CB": {
-          "ko": "야프 스탐",
-          "en": "Jaap Stam",
-          "vi": "Jaap Stam",
-          "th": "จาป สตัม"
-        },
         "MID": {
-          "ko": "파벨 네드베드",
-          "en": "Pavel Nedved",
-          "vi": "Pavel Nedved",
-          "th": "พาเวล เนดเวด"
+          "ko": "울리 회네스",
+          "en": "Uli Hoeness",
+          "vi": "Uli Hoeness",
+          "th": "อูลี เฮอเนส"
         },
         "CDM": {
-          "ko": "베론",
-          "en": "Veron",
-          "vi": "Veron",
-          "th": "เวรอน"
+          "ko": "슈바인슈타이거",
+          "en": "Schweinsteiger",
+          "vi": "Schweinsteiger",
+          "th": "ชไวน์สไตเกอร์"
+        },
+        "CB": {
+          "ko": "안토니오 뤼디거",
+          "en": "Antonio Rudiger",
+          "vi": "Antonio Rudiger",
+          "th": "อันโตนิโอ รูดิเกอร์"
         },
         "ST": {
-          "ko": "에우제비우",
-          "en": "Eusebio",
-          "vi": "Eusebio",
-          "th": "ยูเซบิโอ"
+          "ko": "제이미 레벨링",
+          "en": "Jamie Leveling",
+          "vi": "Jamie lên cấp",
+          "th": "เจมี่ เลเวลลิ่ง"
         }
       },
       "recommended_rankers": [
-        "정아현",
-        "혜원",
         "지헌",
         "카리나",
-        "태연"
-      ]
-    },
-    {
-      "formation": "4-2-3-1",
-      "count": 27,
-      "share": 27.0,
-      "tactical_routes": [
-        "CAM 중심의 빠른 역습 전개 및 LAM·RAM의 침투를 통한 박스 타격",
-        "2선 윙포워드가 창출한 측면 공간으로 풀백이 오버래핑하여 크로스 및 컷백 연계"
-      ],
-      "key_players": {
-        "MID": {
-          "ko": "필립 람",
-          "en": "philip lahm",
-          "vi": "Philip Lahm",
-          "th": "ฟิลิป ลาห์ม"
-        },
-        "CDM": {
-          "ko": "일카이 귄도안",
-          "en": "Ilkay Gundogan",
-          "vi": "Ilkay Gundogan",
-          "th": "อิลคาย กุนโดกัน"
-        },
-        "CB": {
-          "ko": "마티아스 긴터",
-          "en": "Matthias Ginter",
-          "vi": "Matthias Ginter",
-          "th": "แมทเธียส กินเทอร์"
-        },
-        "ST": {
-          "ko": "M. 바이어",
-          "en": "M. Bayer",
-          "vi": "M. Bayer",
-          "th": "เอ็ม. ไบเออร์"
-        }
-      },
-      "recommended_rankers": [
-        "BFX곽",
-        "BFXKaiser",
-        "KRXMINION",
-        "V0LTA",
-        "Prime림광철"
+        "혜원",
+        "태연",
+        "T1Ofel"
       ]
     },
     {
@@ -105,7 +63,7 @@
           "ko": "잔루카 잠브로타",
           "en": "Gianluca Zambrotta",
           "vi": "Gianluca Zambrotta",
-          "th": "จานลูก้า ซัมบรอตต้า"
+          "th": "잔루카 잠브로타"
         },
         "ST": {
           "ko": "파벨 네드베드",
@@ -124,14 +82,56 @@
         "송하영",
         "점킹",
         "Colorado",
-        "ACE888",
-        "바이저"
+        "바이저",
+        "ACE888"
+      ]
+    },
+    {
+      "formation": "4-2-3-1",
+      "count": 21,
+      "share": 21.0,
+      "tactical_routes": [
+        "CAM 중심의 빠른 역습 전개 및 LAM·RAM의 침투를 통한 박스 타격",
+        "2선 윙포워드가 창출한 측면 공간으로 풀백이 오버래핑하여 크로스 및 컷백 연계"
+      ],
+      "key_players": {
+        "CB": {
+          "ko": "김남일",
+          "en": "Kim Nam-il",
+          "vi": "Kim Nam Il",
+          "th": "คิม นัมอิล"
+        },
+        "MID": {
+          "ko": "박지성",
+          "en": "Park Ji-sung",
+          "vi": "Park Ji Sung",
+          "th": "ปาร์ค จีซอง"
+        },
+        "CDM": {
+          "ko": "김정우",
+          "en": "Kim Jeong-woo",
+          "vi": "Kim Jeong Woo",
+          "th": "คิมจองอู"
+        },
+        "ST": {
+          "ko": "차범근",
+          "en": "Cha Bum Geun",
+          "vi": "Cha Bum Geun",
+          "th": "ชาบุมกึน"
+        }
+      },
+      "recommended_rankers": [
+        "BFXKWAK",
+        "KRXMINION",
+        "Prime림광철",
+        "푸우스",
+        "PERALTA"
       ]
     },
     {
       "formation": "4-1-4-1",
-      "count": 7,
-      "share": 7.0,
+      "count": 8,
+      "share": 8.0,
       "tactical_routes": [
         "촘촘한 미드필더 라인을 바탕으로 한 안정적인 수비 밸런스 및 지공 빌드업",
         "2선 미드필더 전진을 통해 상대 4백을 상대로 공격 5명을 형성하는 수적 우위 전개"
@@ -166,47 +166,45 @@
         "성민Seon9min",
         "퍼터스스충",
         "성뮌",
-        "불주먹김지환",
-        "홍튀기기"
+        "Seon9",
+        "불주먹김지환"
       ]
     },
     {
       "formation": "4-1-2-3",
-      "count": 4,
-      "share": 4.0,
+      "count": 2,
+      "share": 2.0,
       "tactical_routes": [
         "4-1-4-1 대비 안정감은 다소 낮으나, 3톱을 활용해 훨씬 빠르고 파괴적인 직선 역습 전개",
         "중앙 미드필더의 침투를 더해 상대 4백을 무너뜨리는 최전방 5인 수적 우위 공략"
       ],
       "key_players": {
-        "CB": {
-          "ko": "이영표",
-          "en": "Youngpyo Lee",
-          "vi": "Lee Youngpyo",
-          "th": "ยองพโย ลี"
-        },
         "MID": {
-          "ko": "박지성",
-          "en": "Park Ji-sung",
-          "vi": "Park Ji Sung",
-          "th": "ปาร์ค จีซอง"
+          "ko": "이니에스타",
+          "en": "Iniesta",
+          "vi": "Iniesta",
+          "th": "อิเนียสต้า"
+        },
+        "CB": {
+          "ko": "카를레스 푸욜",
+          "en": "Carles Puyol",
+          "vi": "Carles Puyol",
+          "th": "การ์เลส ปูโยล"
         },
         "ST": {
-          "ko": "차범근",
-          "en": "Cha Bum Geun",
-          "vi": "Cha Bum Geun",
-          "th": "ชาบุมกึน"
+          "ko": "리오넬 메시",
+          "en": "lionel messi",
+          "vi": "Lionel Messi",
+          "th": "ไลโอเนลเมสซี่"
         },
         "CDM": {
-          "ko": "박주호",
-          "en": "Park Joo-ho",
-          "vi": "Park Joo Ho",
-          "th": "ปาร์ค จูโฮ"
+          "ko": "세르지오 부스케츠",
+          "en": "Sergio Busquets",
+          "vi": "Sergio Busquets",
+          "th": "เซร์คิโอ บุสเก็ตส์"
         }
       },
       "recommended_rankers": [
-        "이세혁",
-        "욕졸",
         "MattLaw",
         "전동석"
       ]
