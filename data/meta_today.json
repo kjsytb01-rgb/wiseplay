@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 03:36:13",
+  "updated_at": "2026-12-07 03:52:24",
   "total_rankers": 100,
   "meta_list": [
     {
@@ -30,108 +30,108 @@
           "th": "คิมจองอู"
         },
         "ST": {
-          "ko": "차범근",
-          "en": "Cha Bum Geun",
-          "vi": "Cha Bum Geun",
-          "th": "ชาบอมกึน"
+          "ko": "손흥민",
+          "en": "Son Heung-min",
+          "vi": "Son Heung-min",
+          "th": "ซน ฮึง-มิน"
         }
       },
       "recommended_rankers": [
-        "NSPierce",
         "카리나",
+        "NSPierce",
         "T1Ofel",
-        "KRXTak",
-        "KT세비어"
+        "1226",
+        "KRXTak"
       ]
     },
     {
       "formation": "4-2-3-1",
-      "count": 30,
-      "share": 30.0,
+      "count": 28,
+      "share": 28.0,
       "tactical_routes": [
         "CAM 중심의 빠른 역습 전개 및 LAM·RAM의 침투를 통한 박스 타격",
         "2선 윙포워드가 창출한 측면 공간으로 풀백이 오버래핑하여 크로스 및 컷백 연계"
       ],
       "key_players": {
-        "ST": {
-          "ko": "차범근",
-          "en": "Cha Bum Geun",
-          "vi": "Cha Bum Geun",
-          "th": "ชาบอมกึน"
+        "CB": {
+          "ko": "에므리크 라포르트",
+          "en": "Emric Laporte",
+          "vi": "Emric Laporte",
+          "th": "เอริค ลาปอร์กต์"
         },
         "MID": {
-          "ko": "손흥민",
-          "en": "Son Heung-min",
-          "vi": "Son Heung-min",
-          "th": "ซน ฮึง-มิน"
+          "ko": "루이스 리오하",
+          "en": "Luis Rioja",
+          "vi": "Luis Rioja",
+          "th": "หลุยส์ ริโอฮา"
         },
         "CDM": {
-          "ko": "고승범",
-          "en": "Seungbeom Go",
-          "vi": "Seungbeom Go",
-          "th": "ซึงบอมโก"
+          "ko": "미켈 메리노",
+          "en": "Mikel Merino",
+          "vi": "Mikel Merino",
+          "th": "มิเกล เมอริโน"
         },
-        "CB": {
-          "ko": "김륜성",
-          "en": "Kim Ryun-seong",
-          "vi": "Kim Ryun Seong",
-          "th": "คิม รยอน-ซ็อง"
+        "ST": {
+          "ko": "라민 야말",
+          "en": "Ramin Yamal",
+          "vi": "Ramin Yamal",
+          "th": "รามิน ยามาล"
         }
       },
       "recommended_rankers": [
+        "KTUTA",
         "BFXKWAK",
-        "KRXMINION",
-        "수침",
-        "Prime림광철",
-        "파리우승5"
+        "KRXDaze",
+        "ryuK",
+        "OoPpPp"
       ]
     },
     {
       "formation": "4-2-2-2",
-      "count": 18,
-      "share": 18.0,
+      "count": 21,
+      "share": 21.0,
       "tactical_routes": [
         "투톱 연계를 활용한 빠른 템포의 카운터 어택 및 상대 센터백 라인 붕괴",
         "측면 배치에 따른 분기: LM·RM의 다이렉트 사이드 전환, LAM·RAM의 풀백 연계 컷백 플레이"
       ],
       "key_players": {
-        "CDM": {
-          "ko": "마이클 에시앙",
-          "en": "Michael Essien",
-          "vi": "Michael Essien",
-          "th": "มิเชล เอสเซียง"
-        },
         "CB": {
-          "ko": "하코보 라몬",
-          "en": "Jakobo Ramon",
-          "vi": "Jakobo Ramon",
-          "th": "จาโคโบ รามอน"
-        },
-        "ST": {
-          "ko": "부트라게뇨",
-          "en": "Butragueño",
-          "vi": "Butragueño",
-          "th": "บูตราเกโน"
+          "ko": "김남일",
+          "en": "Kim Nam-il",
+          "vi": "Kim Nam Il",
+          "th": "คิม นัมอิล"
         },
         "MID": {
-          "ko": "마르코스 요렌테",
-          "en": "Marcos Llorente",
-          "vi": "Marcos Llorente",
-          "th": "มาร์กอส ยอเรนเต้"
+          "ko": "박지성",
+          "en": "Park Ji-sung",
+          "vi": "Park Ji Sung",
+          "th": "ปาร์ค จีซอง"
+        },
+        "CDM": {
+          "ko": "기성용",
+          "en": "Ki Sung-yong",
+          "vi": "Ki Sung Yong",
+          "th": "กี ซองยอง"
+        },
+        "ST": {
+          "ko": "차범근",
+          "en": "Cha Bum Geun",
+          "vi": "Cha Bum Geun",
+          "th": "ชาบุมกึน"
         }
       },
       "recommended_rankers": [
+        "KRXMINION",
         "바이저",
-        "Colorado",
         "kimwon",
-        "불협화음",
+        "Colorado",
         "재밍구"
       ]
     },
     {
       "formation": "4-1-4-1",
-      "count": 7,
-      "share": 7.0,
+      "count": 6,
+      "share": 6.0,
       "tactical_routes": [
         "촘촘한 미드필더 라인을 바탕으로 한 안정적인 수비 밸런스 및 지공 빌드업",
         "2선 미드필더 전진을 통해 상대 4백을 상대로 공격 5명을 형성하는 수적 우위 전개"
@@ -164,8 +164,8 @@
       },
       "recommended_rankers": [
         "Seon9min",
-        "태갓TaeGod",
         "성민Seon9min",
+        "태갓TaeGod",
         "퍼터스스충",
         "IIllllIiil"
       ]
@@ -186,7 +186,7 @@
           "ko": "차범근",
           "en": "Cha Bum Geun",
           "vi": "Cha Bum Geun",
-          "th": "ชาบอมกึน"
+          "th": "ชาบุมกึน"
         },
         "CB": {
           "ko": "김민재",
