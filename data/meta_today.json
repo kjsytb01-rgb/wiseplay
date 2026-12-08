@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-07 03:52:24",
+  "updated_at": "2026-12-08 07:57:08",
   "total_rankers": 100,
   "meta_list": [
     {
       "formation": "4-2-2-1-1",
-      "count": 42,
-      "share": 42.0,
+      "count": 40,
+      "share": 40.0,
       "tactical_routes": [
         "롱패스를 통한 사이드 전환 및 하프스페이스 뒷공간 공략",
         "풀백과 윙어의 유기적인 지원을 통한 크로스, 컷백 연계 및 박스 안 마무리"
@@ -39,15 +39,15 @@
       "recommended_rankers": [
         "카리나",
         "NSPierce",
-        "T1Ofel",
         "1226",
-        "KRXTak"
+        "T1Ofel",
+        "정아현"
       ]
     },
     {
       "formation": "4-2-3-1",
-      "count": 28,
-      "share": 28.0,
+      "count": 32,
+      "share": 32.0,
       "tactical_routes": [
         "CAM 중심의 빠른 역습 전개 및 LAM·RAM의 침투를 통한 박스 타격",
         "2선 윙포워드가 창출한 측면 공간으로 풀백이 오버래핑하여 크로스 및 컷백 연계"
@@ -81,26 +81,20 @@
       "recommended_rankers": [
         "KTUTA",
         "BFXKWAK",
-        "KRXDaze",
-        "ryuK",
-        "OoPpPp"
+        "OoPpPp",
+        "DNSNova",
+        "PERALTA"
       ]
     },
     {
       "formation": "4-2-2-2",
-      "count": 21,
-      "share": 21.0,
+      "count": 19,
+      "share": 19.0,
       "tactical_routes": [
         "투톱 연계를 활용한 빠른 템포의 카운터 어택 및 상대 센터백 라인 붕괴",
         "측면 배치에 따른 분기: LM·RM의 다이렉트 사이드 전환, LAM·RAM의 풀백 연계 컷백 플레이"
       ],
       "key_players": {
-        "CB": {
-          "ko": "김남일",
-          "en": "Kim Nam-il",
-          "vi": "Kim Nam Il",
-          "th": "คิม นัมอิล"
-        },
         "MID": {
           "ko": "박지성",
           "en": "Park Ji-sung",
@@ -108,66 +102,72 @@
           "th": "ปาร์ค จีซอง"
         },
         "CDM": {
-          "ko": "기성용",
-          "en": "Ki Sung-yong",
-          "vi": "Ki Sung Yong",
-          "th": "กี ซองยอง"
+          "ko": "유상철",
+          "en": "Sangcheol Yoo",
+          "vi": "Sangcheol Yoo",
+          "th": "ซังชอล ยู"
         },
         "ST": {
           "ko": "차범근",
           "en": "Cha Bum Geun",
           "vi": "Cha Bum Geun",
           "th": "ชาบุมกึน"
+        },
+        "CB": {
+          "ko": "윤석영",
+          "en": "Seokyoung Yoon",
+          "vi": "Seokyoung Yoon",
+          "th": "ซอกยอง ยุน"
         }
       },
       "recommended_rankers": [
-        "KRXMINION",
+        "DNSCrong",
+        "불협화음",
         "바이저",
-        "kimwon",
         "Colorado",
-        "재밍구"
+        "화력"
       ]
     },
     {
       "formation": "4-1-4-1",
-      "count": 6,
-      "share": 6.0,
+      "count": 5,
+      "share": 5.0,
       "tactical_routes": [
         "촘촘한 미드필더 라인을 바탕으로 한 안정적인 수비 밸런스 및 지공 빌드업",
         "2선 미드필더 전진을 통해 상대 4백을 상대로 공격 5명을 형성하는 수적 우위 전개"
       ],
       "key_players": {
         "MID": {
-          "ko": "박지성",
-          "en": "Park Ji-sung",
-          "vi": "Park Ji Sung",
-          "th": "ปาร์ค จีซอง"
-        },
-        "ST": {
-          "ko": "손흥민",
-          "en": "Son Heung-min",
-          "vi": "Son Heung-min",
-          "th": "ซน ฮึง-มิน"
-        },
-        "CDM": {
-          "ko": "고승범",
-          "en": "Seungbeom Go",
-          "vi": "Seungbeom Go",
-          "th": "ซึงบอมโก"
+          "ko": "프랭크 램파드",
+          "en": "frank lampard",
+          "vi": "Lampard thẳng thắn",
+          "th": "แฟรงค์ แลมพาร์ด"
         },
         "CB": {
-          "ko": "김민재",
-          "en": "Minjae Kim",
-          "vi": "Minjae Kim",
-          "th": "มินแจ คิม"
+          "ko": "네이선 아케",
+          "en": "Nathan Ake",
+          "vi": "Nathan Ake",
+          "th": "นาธาน เอก"
+        },
+        "ST": {
+          "ko": "페란 토레스",
+          "en": "Ferran Torres",
+          "vi": "Ferran Torres",
+          "th": "เฟร์ราน ตอร์เรส"
+        },
+        "CDM": {
+          "ko": "그바르디올",
+          "en": "Gvardiol",
+          "vi": "Gvardiol",
+          "th": "กวาร์ดิโอล"
         }
       },
       "recommended_rankers": [
+        "태갓TaeGod",
         "Seon9min",
         "성민Seon9min",
-        "태갓TaeGod",
         "퍼터스스충",
-        "IIllllIiil"
+        "쓰루딩"
       ]
     },
     {
