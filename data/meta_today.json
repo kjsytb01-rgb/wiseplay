@@ -1,53 +1,53 @@
 {
-  "updated_at": "2026-12-09 07:16:18",
+  "updated_at": "2026-12-10 10:55:08",
   "total_rankers": 100,
   "meta_list": [
     {
       "formation": "4-2-2-1-1",
-      "count": 43,
-      "share": 43.0,
+      "count": 42,
+      "share": 42.0,
       "tactical_routes": [
         "롱패스를 통한 사이드 전환 및 하프스페이스 뒷공간 공략",
         "풀백과 윙어의 유기적인 지원을 통한 크로스, 컷백 연계 및 박스 안 마무리"
       ],
       "key_players": {
-        "CDM": {
-          "ko": "김남일",
-          "en": "Kim Nam-il",
-          "vi": "Kim Nam Il",
-          "th": "คิม นัมอิล"
-        },
-        "MID": {
-          "ko": "김정우",
-          "en": "Kim Jeong-woo",
-          "vi": "Kim Jeong Woo",
-          "th": "คิมจองอู"
-        },
         "CB": {
-          "ko": "최진철",
-          "en": "Choi Jin-cheol",
-          "vi": "Choi Jin Cheol",
-          "th": "ชอย จินชอล"
+          "ko": "파트리크 비에이라",
+          "en": "Patrick Vieira",
+          "vi": "Patrick Vieira",
+          "th": "ปาทริค วิเอร่า"
         },
         "ST": {
-          "ko": "차범근",
-          "en": "Cha Bum Geun",
-          "vi": "Cha Bum Geun",
-          "th": "ชาบุมกึน"
+          "ko": "티에리 앙리",
+          "en": "Thierry Henry",
+          "vi": "Thierry Henry",
+          "th": "เธียร์รี อองรี"
+        },
+        "CDM": {
+          "ko": "잔루카 잠브로타",
+          "en": "Gianluca Zambrotta",
+          "vi": "Gianluca Zambrotta",
+          "th": "จานลูก้า ซัมบรอตต้า"
+        },
+        "MID": {
+          "ko": "파벨 네드베드",
+          "en": "Pavel Nedved",
+          "vi": "Pavel Nedved",
+          "th": "พาเวล เนดเวด"
         }
       },
       "recommended_rankers": [
-        "NSPierce",
         "KT세비어",
-        "1226",
+        "NSPierce",
         "카리나",
-        "T1Ofel"
+        "리바이브이원희",
+        "1226"
       ]
     },
     {
       "formation": "4-2-3-1",
-      "count": 30,
-      "share": 30.0,
+      "count": 34,
+      "share": 34.0,
       "tactical_routes": [
         "CAM 중심의 빠른 역습 전개 및 LAM·RAM의 침투를 통한 박스 타격",
         "2선 윙포워드가 창출한 측면 공간으로 풀백이 오버래핑하여 크로스 및 컷백 연계"
@@ -65,12 +65,6 @@
           "vi": "Luis Rioja",
           "th": "หลุยส์ ริโอฮา"
         },
-        "CDM": {
-          "ko": "미켈 메리노",
-          "en": "Mikel Merino",
-          "vi": "Mikel Merino",
-          "th": "มิเกล เมอริโน"
-        },
         "ST": {
           "ko": "라민 야말",
           "en": "Ramin Yamal",
@@ -83,13 +77,13 @@
         "BFXKWAK",
         "OoPpPp",
         "사용",
-        "파리우승5"
+        "DNSRILLA"
       ]
     },
     {
       "formation": "4-2-2-2",
-      "count": 22,
-      "share": 22.0,
+      "count": 19,
+      "share": 19.0,
       "tactical_routes": [
         "투톱 연계를 활용한 빠른 템포의 카운터 어택 및 상대 센터백 라인 붕괴",
         "측면 배치에 따른 분기: LM·RM의 다이렉트 사이드 전환, LAM·RAM의 풀백 연계 컷백 플레이"
@@ -122,10 +116,10 @@
       },
       "recommended_rankers": [
         "DNSCrong",
-        "바이저",
+        "청소",
         "불협화음",
         "플립플랩",
-        "Colorado"
+        "Volition민혁"
       ]
     },
     {
@@ -137,11 +131,17 @@
         "2선 미드필더 전진을 통해 상대 4백을 상대로 공격 5명을 형성하는 수적 우위 전개"
       ],
       "key_players": {
+        "CB": {
+          "ko": "김남일",
+          "en": "Kim Nam-il",
+          "vi": "Kim Nam Il",
+          "th": "คิม นัมอิล"
+        },
         "MID": {
-          "ko": "박지성",
-          "en": "Park Ji-sung",
-          "vi": "Park Ji Sung",
-          "th": "ปาร์ค จีซอง"
+          "ko": "차두리",
+          "en": "Cha Du-ri",
+          "vi": "Cha Du Ri",
+          "th": "ชาดูรี"
         },
         "ST": {
           "ko": "손흥민",
@@ -151,22 +151,16 @@
         },
         "CDM": {
           "ko": "고승범",
-          "en": "Seungbeom Go",
-          "vi": "Seungbeom Go",
-          "th": "ซึงบอมโก"
-        },
-        "CB": {
-          "ko": "김민재",
-          "en": "Minjae Kim",
-          "vi": "Minjae Kim",
-          "th": "มินแจ คิม"
+          "en": "Seungbeom Ko",
+          "vi": "Seungbeom Ko",
+          "th": "ซึงบอม โค"
         }
       },
       "recommended_rankers": [
         "Seon9min",
         "태갓TaeGod",
-        "성민Seon9min",
-        "에넬"
+        "에넬",
+        "성민Seon9min"
       ]
     },
     {
