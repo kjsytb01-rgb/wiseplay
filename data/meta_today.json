@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-10 10:55:08",
+  "updated_at": "2026-12-11 11:51:34",
   "total_rankers": 100,
   "meta_list": [
     {
       "formation": "4-2-2-1-1",
-      "count": 42,
-      "share": 42.0,
+      "count": 44,
+      "share": 44.0,
       "tactical_routes": [
         "롱패스를 통한 사이드 전환 및 하프스페이스 뒷공간 공략",
         "풀백과 윙어의 유기적인 지원을 통한 크로스, 컷백 연계 및 박스 안 마무리"
@@ -31,23 +31,23 @@
         },
         "MID": {
           "ko": "파벨 네드베드",
-          "en": "Pavel Nedved",
+          "en": "파벨 네드베드",
           "vi": "Pavel Nedved",
           "th": "พาเวล เนดเวด"
         }
       },
       "recommended_rankers": [
         "KT세비어",
-        "NSPierce",
-        "카리나",
+        "ryuK",
+        "1226",
         "리바이브이원희",
-        "1226"
+        "카리나"
       ]
     },
     {
       "formation": "4-2-3-1",
-      "count": 34,
-      "share": 34.0,
+      "count": 30,
+      "share": 30.0,
       "tactical_routes": [
         "CAM 중심의 빠른 역습 전개 및 LAM·RAM의 침투를 통한 박스 타격",
         "2선 윙포워드가 창출한 측면 공간으로 풀백이 오버래핑하여 크로스 및 컷백 연계"
@@ -65,6 +65,12 @@
           "vi": "Luis Rioja",
           "th": "หลุยส์ ริโอฮา"
         },
+        "CDM": {
+          "ko": "미켈 메리노",
+          "en": "Mikel Merino",
+          "vi": "Mikel Merino",
+          "th": "มิเกล เมอริโน"
+        },
         "ST": {
           "ko": "라민 야말",
           "en": "Ramin Yamal",
@@ -74,16 +80,16 @@
       },
       "recommended_rankers": [
         "KTUTA",
+        "T1Ofel",
         "BFXKWAK",
         "OoPpPp",
-        "사용",
-        "DNSRILLA"
+        "KRXMINION"
       ]
     },
     {
       "formation": "4-2-2-2",
-      "count": 19,
-      "share": 19.0,
+      "count": 21,
+      "share": 21.0,
       "tactical_routes": [
         "투톱 연계를 활용한 빠른 템포의 카운터 어택 및 상대 센터백 라인 붕괴",
         "측면 배치에 따른 분기: LM·RM의 다이렉트 사이드 전환, LAM·RAM의 풀백 연계 컷백 플레이"
@@ -117,9 +123,9 @@
       "recommended_rankers": [
         "DNSCrong",
         "청소",
+        "화력",
         "불협화음",
-        "플립플랩",
-        "Volition민혁"
+        "90minMuse"
       ]
     },
     {
@@ -131,17 +137,17 @@
         "2선 미드필더 전진을 통해 상대 4백을 상대로 공격 5명을 형성하는 수적 우위 전개"
       ],
       "key_players": {
-        "CB": {
-          "ko": "김남일",
-          "en": "Kim Nam-il",
-          "vi": "Kim Nam Il",
-          "th": "คิม นัมอิล"
-        },
         "MID": {
-          "ko": "차두리",
-          "en": "Cha Du-ri",
-          "vi": "Cha Du Ri",
-          "th": "ชาดูรี"
+          "ko": "박지성",
+          "en": "Park Ji-sung",
+          "vi": "Park Ji Sung",
+          "th": "ปาร์ค จีซอง"
+        },
+        "CB": {
+          "ko": "최진철",
+          "en": "Choi Jin-cheol",
+          "vi": "Choi Jin Cheol",
+          "th": "ชอย จินชอล"
         },
         "ST": {
           "ko": "손흥민",
@@ -159,8 +165,8 @@
       "recommended_rankers": [
         "Seon9min",
         "태갓TaeGod",
-        "에넬",
-        "성민Seon9min"
+        "성민Seon9min",
+        "에넬"
       ]
     },
     {
@@ -179,7 +185,7 @@
           "ko": "차범근",
           "en": "Cha Bum Geun",
           "vi": "Cha Bum Geun",
-          "th": "ชาบุมกึน"
+          "th": "차범근"
         },
         "CB": {
           "ko": "김민재",
