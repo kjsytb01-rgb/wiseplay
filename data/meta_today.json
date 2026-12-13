@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-12 12:01:47",
+  "updated_at": "2026-12-13 09:51:24",
   "total_rankers": 100,
   "meta_list": [
     {
       "formation": "4-2-2-1-1",
-      "count": 43,
-      "share": 43.0,
+      "count": 42,
+      "share": 42.0,
       "tactical_routes": [
         "롱패스를 통한 사이드 전환 및 하프스페이스 뒷공간 공략",
         "풀백과 윙어의 유기적인 지원을 통한 크로스, 컷백 연계 및 박스 안 마무리"
@@ -17,7 +17,7 @@
           "vi": "Del Piero",
           "th": "เดล ปิเอโร่"
         },
-        "CB": {
+        "CDM": {
           "ko": "파트리크 비에이라",
           "en": "Patrick Vieira",
           "vi": "Patrick Vieira",
@@ -29,61 +29,67 @@
           "vi": "Thierry Henry",
           "th": "เธียร์รี อองรี"
         },
-        "CDM": {
-          "ko": "잔루카 잠브로타",
-          "en": "Gianluca Zambrotta",
-          "vi": "Gianluca Zambrotta",
-          "th": "จานลูก้า ซัมบรอตต้า"
+        "CB": {
+          "ko": "루시우",
+          "en": "Lucio",
+          "vi": "Lucio",
+          "th": "ลูซิโอ"
         }
       },
       "recommended_rankers": [
         "KT세비어",
         "ryuK",
         "리바이브이원희",
-        "1226",
-        "카리나"
+        "NSPierce",
+        "1226"
       ]
     },
     {
       "formation": "4-2-3-1",
-      "count": 31,
-      "share": 31.0,
+      "count": 28,
+      "share": 28.0,
       "tactical_routes": [
         "CAM 중심의 빠른 역습 전개 및 LAM·RAM의 침투를 통한 박스 타격",
         "2선 윙포워드가 창출한 측면 공간으로 풀백이 오버래핑하여 크로스 및 컷백 연계"
       ],
       "key_players": {
-        "CB": {
-          "ko": "에므리크 라포르트",
-          "en": "Emric Laporte",
-          "vi": "Emric Laporte",
-          "th": "เอริค ลาปอร์กต์"
+        "CDM": {
+          "ko": "마이클 에시앙",
+          "en": "Michael Essien",
+          "vi": "Michael Essien",
+          "th": "มิเชล เอสเซียง"
         },
         "MID": {
-          "ko": "루이스 리오하",
-          "en": "Luis Rioja",
-          "vi": "Luis Rioja",
-          "th": "หลุยส์ ริโอฮา"
+          "ko": "카카",
+          "en": "kaka",
+          "vi": "kaka",
+          "th": "กาก้า"
+        },
+        "CB": {
+          "ko": "카제미루",
+          "en": "casemiro",
+          "vi": "Casemiro",
+          "th": "คาเซมิโร"
         },
         "ST": {
-          "ko": "라민 야말",
-          "en": "Ramin Yamal",
-          "vi": "Ramin Yamal",
-          "th": "รามิน ยามาล"
+          "ko": "킬리안 음바페",
+          "en": "Kylian Mbappe",
+          "vi": "Kylian Mbappé",
+          "th": "คีเลียน เอ็มบัปเป้"
         }
       },
       "recommended_rankers": [
-        "KTUTA",
         "T1Ofel",
         "DNSNova",
-        "KRXMINION",
-        "OoPpPp"
+        "KTUTA",
+        "BFXKWAK",
+        "프라임핀트"
       ]
     },
     {
       "formation": "4-2-2-2",
-      "count": 20,
-      "share": 20.0,
+      "count": 23,
+      "share": 23.0,
       "tactical_routes": [
         "투톱 연계를 활용한 빠른 템포의 카운터 어택 및 상대 센터백 라인 붕괴",
         "측면 배치에 따른 분기: LM·RM의 다이렉트 사이드 전환, LAM·RAM의 풀백 연계 컷백 플레이"
@@ -116,10 +122,10 @@
       },
       "recommended_rankers": [
         "DNSCrong",
-        "크몽신경섭",
         "크롱",
-        "불협화음",
-        "Intersurgical"
+        "크몽신경섭",
+        "Intersurgical",
+        "T1YooMin"
       ]
     },
     {
@@ -131,35 +137,35 @@
         "2선 미드필더 전진을 통해 상대 4백을 상대로 공격 5명을 형성하는 수적 우위 전개"
       ],
       "key_players": {
-        "MID": {
-          "ko": "박지성",
-          "en": "Park Ji-sung",
-          "vi": "Park Ji Sung",
-          "th": "ปาร์ค จีซอง"
-        },
         "CB": {
-          "ko": "최진철",
-          "en": "Choi Jin-cheol",
-          "vi": "Choi Jin Cheol",
-          "th": "ชอย จินชอล"
+          "ko": "파트리크 비에이라",
+          "en": "Patrick Vieira",
+          "vi": "Patrick Vieira",
+          "th": "ปาทริค วิเอร่า"
         },
         "ST": {
-          "ko": "손흥민",
-          "en": "Son Heung-min",
-          "vi": "Son Heung-min",
-          "th": "ซน ฮึง-มิน"
+          "ko": "티에리 앙리",
+          "en": "Thierry Henry",
+          "vi": "Thierry Henry",
+          "th": "เธียร์รี อองรี"
+        },
+        "MID": {
+          "ko": "프레디 융베리",
+          "en": "Freddie Ljungberg",
+          "vi": "Freddie Ljungberg",
+          "th": "เฟรดดี้ ลุงเบิร์ก"
         },
         "CDM": {
-          "ko": "고승범",
-          "en": "Seungbeom Ko",
-          "vi": "Seungbeom Ko",
-          "th": "ซึงบอม โค"
+          "ko": "브루누 기마랑이스",
+          "en": "Bruno Guimaraes",
+          "vi": "Bruno Guimaraes",
+          "th": "บรูโน่ กิมาไรส์"
         }
       },
       "recommended_rankers": [
+        "성민Seon9min",
         "Seon9min",
         "태갓TaeGod",
-        "성민Seon9min",
         "에넬"
       ]
     },
