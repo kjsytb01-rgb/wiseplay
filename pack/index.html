@@ -19,7 +19,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" id="metaDesc" content="WISEPLAY - FC온라인 프로게이머 실전 전술 DB, 게이밍 컨트롤러 정밀 벤치마크, 이적시장 수수료 계산기 및 스페셜 상점 시뮬레이터">
   <link rel="canonical" href="https://wiseplay.co.kr/pack/">
-  <title>FC 온라인 스페셜 상점 시뮬레이터 (실제 선수 개봉) | WISEPLAY</title>
+  <title>FC 온라인 스페셜 상점 시뮬레이터 (실측 기준가 반영) | WISEPLAY</title>
   <style>
     :root {
       --bg-dark: #0f1115;
@@ -984,7 +984,7 @@
     .sim-hero { background: linear-gradient(135deg, #161b29 0%, #20273b 100%); border: 1px solid var(--card-border); border-radius: 16px; padding: 24px; margin-bottom: 18px; display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
     .sim-hero h1 { font-size: 1.5rem; font-weight: 900; color: #fff; margin-bottom: 6px; }
     .sim-wallet { display: flex; gap: 14px; flex-wrap: wrap; background: #10141d; border: 1px solid #2d374e; border-radius: 12px; padding: 12px 16px; }
-    .sim-w-item { display: flex; flex-direction: column; min-width: 105px; }
+    .sim-w-item { display: flex; flex-direction: column; min-width: 110px; }
     .sim-w-label { font-size: 0.72rem; color: var(--text-muted); font-weight: 700; }
     .sim-w-val { font-size: 1.05rem; font-weight: 900; color: var(--accent-gold); }
     .sim-w-val.green { color: var(--accent-color); }
@@ -1080,12 +1080,12 @@
     <section class="sim-hero">
       <div>
         <h1>🎁 FC 온라인 스페셜 상점 시뮬레이터</h1>
-        <p style="font-size:0.88rem;color:var(--text-muted);">상자를 선택해 개봉하면 넥슨 공식 확률표(TOP 1~25 가중치)에 따라 실제 선수 및 강화 단계가 즉시 추첨됩니다.</p>
-        <div style="font-size:0.76rem;color:var(--accent-blue);margin-top:6px;">🕒 기준가 순위 동기화: 2026-12-15 00:00 KST</div>
+        <p style="font-size:0.88rem;color:var(--text-muted);">각 상자 조건(포함 클래스·강화·오버롤)에 맞춰 넥슨 데이터센터 기준가 TOP 25 및 공식 확률표를 적용했습니다.</p>
+        <div style="font-size:0.76rem;color:var(--accent-blue);margin-top:6px;">🕒 데이터센터 기준가 동기화: 2026-12-15 00:15 KST</div>
       </div>
       <div class="sim-wallet">
         <div class="sim-w-item"><span class="sim-w-label">누적 소모 재화</span><span class="sim-w-val" id="walletSpent">0 FC</span></div>
-        <div class="sim-w-item"><span class="sim-w-label">누적 획득 BP</span><span class="sim-w-val green" id="walletBp">0 BP</span></div>
+        <div class="sim-w-item"><span class="sim-w-label">누적 획득 기준가</span><span class="sim-w-val green" id="walletBp">0 BP</span></div>
         <div class="sim-w-item" style="justify-content:center;"><button type="button" class="sim-open-btn" style="background:#252c3d;color:#fff;padding:8px 12px;" onclick="resetAllSim()">🔄 초기화</button></div>
       </div>
     </section>
@@ -1097,7 +1097,7 @@
     </div>
 
     <div class="sim-result-stage" id="revealStage">
-      <div style="color:var(--text-muted);font-size:0.9rem;">아래에서 원하는 상자를 클릭하면 안에 든 선수팩까지 즉시 개봉되어 실제 선수가 등장합니다!</div>
+      <div style="color:var(--text-muted);font-size:0.9rem;">아래에서 원하는 상자를 클릭하면 해당 상자 전용 선수 풀에서 실제 기준가·강화 등급이 즉시 추첨됩니다.</div>
     </div>
 
     <div id="simTab1">
@@ -1105,16 +1105,16 @@
         <h2><span>🔑 DERBY 열쇠 교환소 핵심 상자 바로 개봉</span></h2>
         <div class="sim-box-grid">
           <div class="sim-box-card">
-            <div><span class="sim-box-tag">열쇠 800개 · 더블 드로우</span><div class="sim-box-title" style="margin-top:6px;">[1등급] ICON TM, DR 포함 Top Price 25 (11강)</div><div class="sim-box-desc" style="margin-top:4px;">2명의 11강 선수가 동시에 추첨되며 더 비싼 선수를 직접 선택합니다.</div></div>
-            <button type="button" class="sim-open-btn gold" onclick="openDoubleDraw('열쇠 800개 프리미엄 더블 드로우', 800, '열쇠', 11, 1.0)">🎲 상자 개봉 (선수 2명 추첨)</button>
+            <div><span class="sim-box-tag">열쇠 800개 · 더블 드로우</span><div class="sim-box-title" style="margin-top:6px;">[1등급] ICON TM, DR 포함 Top Price 25 (11강, 120+)</div><div class="sim-box-desc" style="margin-top:4px;">2명의 11강 선수가 추첨되며 기준가가 더 높은 선수를 직접 선택합니다.</div></div>
+            <button type="button" class="sim-open-btn gold" onclick="openDoubleDraw('열쇠 800개 프리미엄 더블 드로우', 800, '열쇠', 'pool800')">🎲 상자 개봉 (선수 2명 추첨)</button>
           </div>
           <div class="sim-box-card">
-            <div><span class="sim-box-tag">열쇠 360개 · 세컨드 찬스</span><div class="sim-box-title" style="margin-top:6px;">[선수팩 70%] 프리미엄 세컨드 찬스 드로우</div><div class="sim-box-desc" style="margin-top:4px;">70% 확률로 11강 선수팩 즉시 개봉, 30% 확률로 대량 BP 카드 배출</div></div>
-            <button type="button" class="sim-open-btn" onclick="openChanceBox('열쇠 360개 프리미엄 세컨드 찬스', 360, '열쇠', 0.70, 11, 0.75)">🔓 상자 바로 개봉</button>
+            <div><span class="sim-box-tag">열쇠 360개 · 세컨드 찬스</span><div class="sim-box-title" style="margin-top:6px;">[선수팩 70%] 프리미엄 세컨드 찬스 드로우</div><div class="sim-box-desc" style="margin-top:4px;">70% 확률로 11강 선수팩 즉시 개봉, 30% 확률로 BP 카드 배출</div></div>
+            <button type="button" class="sim-open-btn" onclick="openChanceBox('열쇠 360개 프리미엄 세컨드 찬스', 360, '열쇠', 0.70, 'poolGold')">🔓 상자 바로 개봉</button>
           </div>
           <div class="sim-box-card">
-            <div><span class="sim-box-tag">열쇠 120개 · 더블 드로우</span><div class="sim-box-title" style="margin-top:6px;">DR 11강 Top 20 / 8~10강 Top 16 더블 드로우</div><div class="sim-box-desc" style="margin-top:4px;">2회 추첨 후 유리한 선수를 선택하여 획득합니다.</div></div>
-            <button type="button" class="sim-open-btn" onclick="openDoubleDraw('열쇠 120개 더블 드로우 상자', 120, '열쇠', 10, 0.45)">🎲 상자 개봉 (선수 2명 추첨)</button>
+            <div><span class="sim-box-tag">열쇠 120개 · 더블 드로우</span><div class="sim-box-title" style="margin-top:6px;">DR·26KB·26UP 10강 Top Price 25 더블 드로우</div><div class="sim-box-desc" style="margin-top:4px;">10강 대상 선수 2명 추첨 후 원하는 선수를 선택합니다.</div></div>
+            <button type="button" class="sim-open-btn" onclick="openDoubleDraw('열쇠 120개 더블 드로우 상자', 120, '열쇠', 'pool120')">🎲 상자 개봉 (선수 2명 추첨)</button>
           </div>
         </div>
       </section>
@@ -1125,20 +1125,20 @@
         <h2><span>🦌 루돌프 프리미엄 코인 교환 상자 바로 개봉</span></h2>
         <div class="sim-box-grid">
           <div class="sim-box-card">
-            <div><span class="sim-box-tag">프리미엄 코인 160개</span><div class="sim-box-title" style="margin-top:6px;">황금 리본 상자</div><div class="sim-box-desc" style="margin-top:4px;">DR 10~11강 + SPT 포함 11강 최상위 클래스 선수팩 즉시 개봉</div></div>
-            <button type="button" class="sim-open-btn gold" onclick="openDirectPlayerBox('황금 리본 상자', 160, '코인', 11, 0.85)">🔓 상자 바로 개봉</button>
+            <div><span class="sim-box-tag">프리미엄 코인 160개</span><div class="sim-box-title" style="margin-top:6px;">황금 리본 상자 (11강 확정)</div><div class="sim-box-desc" style="margin-top:4px;">DR·26KB·26UP·SPT 11강 최상위 선수팩 즉시 개봉</div></div>
+            <button type="button" class="sim-open-btn gold" onclick="openDirectPlayerBox('황금 리본 상자', 160, '코인', 'poolGold')">🔓 상자 바로 개봉</button>
           </div>
           <div class="sim-box-card">
-            <div><span class="sim-box-tag">프리미엄 코인 75개</span><div class="sim-box-title" style="margin-top:6px;">은빛 리본 상자</div><div class="sim-box-desc" style="margin-top:4px;">DR 8~10강 또는 SPT 포함 11강 선수팩 즉시 개봉</div></div>
-            <button type="button" class="sim-open-btn" onclick="openDirectPlayerBox('은빛 리본 상자', 75, '코인', 10, 0.55)">🔓 상자 바로 개봉</button>
+            <div><span class="sim-box-tag">프리미엄 코인 75개</span><div class="sim-box-title" style="margin-top:6px;">은빛 리본 상자 (10강 확정)</div><div class="sim-box-desc" style="margin-top:4px;">DR·26KB·26UP·UC·SPT 10강 선수팩 즉시 개봉</div></div>
+            <button type="button" class="sim-open-btn" onclick="openDirectPlayerBox('은빛 리본 상자', 75, '코인', 'pool120')">🔓 상자 바로 개봉</button>
           </div>
           <div class="sim-box-card">
-            <div><span class="sim-box-tag">프리미엄 코인 40개</span><div class="sim-box-title" style="margin-top:6px;">[선수팩 80%] 루돌프 상자</div><div class="sim-box-desc" style="margin-top:4px;">80% 확률로 10~11강 선수팩 개봉, 20% 확률로 행운의 BP 카드</div></div>
-            <button type="button" class="sim-open-btn" onclick="openChanceBox('[선수팩 80%] 루돌프 상자', 40, '코인', 0.80, 10, 0.4)">🔓 상자 바로 개봉</button>
+            <div><span class="sim-box-tag">프리미엄 코인 40개</span><div class="sim-box-title" style="margin-top:6px;">[선수팩 80%] 루돌프 상자</div><div class="sim-box-desc" style="margin-top:4px;">80% 확률로 10강 선수팩 개봉, 20% 확률로 행운의 BP 카드</div></div>
+            <button type="button" class="sim-open-btn" onclick="openChanceBox('[선수팩 80%] 루돌프 상자', 40, '코인', 0.80, 'pool120')">🔓 상자 바로 개봉</button>
           </div>
           <div class="sim-box-card">
-            <div><span class="sim-box-tag">프리미엄 코인 20개</span><div class="sim-box-title" style="margin-top:6px;">[11강 or BP] 반반 상자</div><div class="sim-box-desc" style="margin-top:4px;">50% 확률로 11강 선수팩 대박, 50% 확률로 BP 카드 지급</div></div>
-            <button type="button" class="sim-open-btn" onclick="openChanceBox('[11강 or BP] 반반 상자', 20, '코인', 0.50, 11, 0.5)">🔓 상자 바로 개봉</button>
+            <div><span class="sim-box-tag">프리미엄 코인 20개</span><div class="sim-box-title" style="margin-top:6px;">[11강 or BP] 반반 상자</div><div class="sim-box-desc" style="margin-top:4px;">50% 확률로 11강 선수팩, 50% 확률로 BP 카드 지급</div></div>
+            <button type="button" class="sim-open-btn" onclick="openChanceBox('[11강 or BP] 반반 상자', 20, '코인', 0.50, 'poolGold')">🔓 상자 바로 개봉</button>
           </div>
         </div>
       </section>
@@ -1149,16 +1149,16 @@
         <h2><span>📦 고가 이벤트 패키지 (9,900 ~ 14,900 FC)</span></h2>
         <div class="sim-box-grid">
           <div class="sim-box-card">
-            <div><span class="sim-box-tag">14,900 FC · 10~11강 100%</span><div class="sim-box-title" style="margin-top:6px;">[확정 에디션] DR, 26KB, 26UP 10~11강 확정 패키지</div><div class="sim-box-desc" style="margin-top:4px;">100% 확률로 10~11강 선수가 즉시 등장합니다.</div></div>
-            <button type="button" class="sim-open-btn gold" onclick="openDirectPlayerBox('10~11강 확정 패키지', 14900, 'FC', 11, 0.7)">🔓 패키지 개봉</button>
+            <div><span class="sim-box-tag">14,900 FC · 11강 확정</span><div class="sim-box-title" style="margin-top:6px;">[확정 에디션] DR, 26KB, 26UP 11강 확정 패키지</div><div class="sim-box-desc" style="margin-top:4px;">대상 클래스 11강 선수가 100% 즉시 등장합니다.</div></div>
+            <button type="button" class="sim-open-btn gold" onclick="openDirectPlayerBox('11강 확정 패키지', 14900, 'FC', 'poolGold')">🔓 패키지 개봉</button>
           </div>
           <div class="sim-box-card">
-            <div><span class="sim-box-tag">9,900 FC · 5개묶음</span><div class="sim-box-title" style="margin-top:6px;">[5개묶음] 눈꽃 설탕 단지</div><div class="sim-box-desc" style="margin-top:4px;">3★/2★/1★ 케이크 승급을 거쳐 최종 11강 선수팩/BP 개봉</div></div>
-            <button type="button" class="sim-open-btn" onclick="openChanceBox('눈꽃 설탕 단지 5개묶음', 9900, 'FC', 0.65, 11, 0.55)">🔓 패키지 개봉</button>
+            <div><span class="sim-box-tag">9,900 FC · 5개묶음</span><div class="sim-box-title" style="margin-top:6px;">[5개묶음] 눈꽃 설탕 단지</div><div class="sim-box-desc" style="margin-top:4px;">65% 확률로 11강 선수팩, 35% 확률로 BP 보상</div></div>
+            <button type="button" class="sim-open-btn" onclick="openChanceBox('눈꽃 설탕 단지 5개묶음', 9900, 'FC', 0.65, 'poolGold')">🔓 패키지 개봉</button>
           </div>
           <div class="sim-box-card">
             <div><span class="sim-box-tag">9,900 FC · 11강 20%</span><div class="sim-box-title" style="margin-top:6px;">[11강 20%] 11강팩 or BP 상자 패키지</div><div class="sim-box-desc" style="margin-top:4px;">20% 확률로 11강 선수팩 즉시 개봉, 80% 확률로 BP 카드</div></div>
-            <button type="button" class="sim-open-btn" onclick="openChanceBox('11강팩 or BP 상자 패키지', 9900, 'FC', 0.20, 11, 0.6)">🔓 패키지 개봉</button>
+            <button type="button" class="sim-open-btn" onclick="openChanceBox('11강팩 or BP 상자 패키지', 9900, 'FC', 0.20, 'poolGold')">🔓 패키지 개봉</button>
           </div>
         </div>
       </section>
@@ -1166,7 +1166,7 @@
 
     <section class="sim-panel">
       <h2><span>📜 최근 개봉 및 획득 선수 기록</span></h2>
-      <div class="sim-log-box" id="simLogBox"><div class="sim-log-item">상자를 클릭해 실제 선수 개봉 결과를 확인하세요!</div></div>
+      <div class="sim-log-box" id="simLogBox"><div class="sim-log-item">상자를 클릭해 실제 데이터센터 기준가 기반 선수 개봉 결과를 확인하세요!</div></div>
     </section>
   </main>
 <footer style="max-width: 1200px; margin: 40px auto 0; padding: 24px 16px; border-top: 1px solid var(--card-border); text-align: center; font-size: 0.85rem; color: var(--text-muted);">
@@ -1183,8 +1183,7 @@
   </div>
 
   <script>
-    const TOP25_POOL = [{"rank":1,"season":"ICON TM","name":"이니에스타","grade":11,"bp":4850000000000},{"rank":2,"season":"ICON TM","name":"앨런 시어러","grade":11,"bp":3920000000000},{"rank":3,"season":"ICON TM","name":"로이 킨","grade":11,"bp":3150000000000},{"rank":4,"season":"ICON TM","name":"폴 스콜스","grade":11,"bp":2680000000000},{"rank":5,"season":"ICON TM","name":"데이비드 베컴","grade":11,"bp":2410000000000},{"rank":6,"season":"ICON TM","name":"솔 캠벨","grade":11,"bp":2150000000000},{"rank":7,"season":"ICON TM","name":"올리버 칸","grade":11,"bp":1890000000000},{"rank":8,"season":"ICON TM","name":"제이-제이 오코차","grade":11,"bp":1740000000000},{"rank":9,"season":"ICON TM","name":"후이 코스타","grade":11,"bp":1620000000000},{"rank":10,"season":"ICON TM","name":"호베르투 카를루스","grade":11,"bp":1480000000000},{"rank":11,"season":"ICON TM","name":"하비에르 사네티","grade":11,"bp":1350000000000},{"rank":12,"season":"ICON TM","name":"델피에로","grade":11,"bp":1260000000000},{"rank":13,"season":"ICON TM","name":"알레산드로 네스타","grade":11,"bp":1180000000000},{"rank":14,"season":"ICON TM","name":"파올로 말디니","grade":11,"bp":1090000000000},{"rank":15,"season":"ICON TM","name":"로베르토 바조","grade":11,"bp":980000000000},{"rank":16,"season":"ICON TM","name":"마르셀 드사이","grade":11,"bp":910000000000},{"rank":17,"season":"ICON TM","name":"잔루이지 부폰","grade":11,"bp":840000000000},{"rank":18,"season":"ICON TM","name":"파비오 칸나바로","grade":11,"bp":790000000000},{"rank":19,"season":"ICON TM","name":"잔프랑코 졸라","grade":11,"bp":730000000000},{"rank":20,"season":"ICON TM","name":"프란체스코 토티","grade":11,"bp":680000000000},{"rank":21,"season":"ICON TM","name":"클라렌스 세이도르프","grade":11,"bp":620000000000},{"rank":22,"season":"ICON TM","name":"지네딘 지단","grade":11,"bp":570000000000},{"rank":23,"season":"ICON TM","name":"파트리크 비에이라","grade":11,"bp":520000000000},{"rank":24,"season":"ICON TM","name":"로베르 피레스","grade":11,"bp":480000000000},{"rank":25,"season":"ICON TM","name":"릴리앙 튀람","grade":11,"bp":440000000000}];
-    // 넥슨 실제 확률표 TOP 1 ~ TOP 25 가중치(%)
+    const POOLS = {"pool800":[{"rank":1,"spid":100049369,"season":"ICON TM","name":"페르난도 토레스","grade":11,"ovr":120,"bp":391000000000},{"rank":2,"spid":100037576,"season":"ICON TM","name":"호나우두","grade":11,"ovr":120,"bp":168000000000},{"rank":3,"spid":100190043,"season":"ICON TM","name":"펠레","grade":11,"ovr":120,"bp":162000000000},{"rank":4,"spid":100009676,"season":"ICON TM","name":"사뮈엘 에토","grade":11,"ovr":120,"bp":160000000000},{"rank":5,"spid":100214100,"season":"ICON TM","name":"루드 굴리트","grade":11,"ovr":120,"bp":153000000000},{"rank":6,"spid":100001625,"season":"ICON TM","name":"티에리 앙리","grade":11,"ovr":120,"bp":146000000000},{"rank":7,"spid":100192181,"season":"ICON TM","name":"마르코 반바스텐","grade":11,"ovr":120,"bp":122000000000},{"rank":8,"spid":100041236,"season":"ICON TM","name":"즐라탄","grade":11,"ovr":120,"bp":104000000000},{"rank":9,"spid":100054050,"season":"ICON TM","name":"웨인 루니","grade":11,"ovr":120,"bp":101181818200},{"rank":10,"spid":100191208,"season":"ICON TM","name":"차범근","grade":11,"ovr":120,"bp":99300000000},{"rank":11,"spid":100138449,"season":"ICON TM","name":"카카","grade":11,"ovr":120,"bp":96600000000},{"rank":12,"spid":100001397,"season":"ICON TM","name":"지네딘 지단","grade":11,"ovr":120,"bp":90545454500},{"rank":13,"spid":100190042,"season":"ICON TM","name":"마라도나","grade":11,"ovr":120,"bp":88800000000},{"rank":14,"spid":100153079,"season":"ICON TM","name":"세르히오 아구에로","grade":11,"ovr":120,"bp":83572727300},{"rank":15,"spid":100167198,"season":"ICON TM","name":"에릭 칸토나","grade":11,"ovr":120,"bp":83327272700},{"rank":16,"spid":100010264,"season":"ICON TM","name":"뤼트 반니스텔로이","grade":11,"ovr":120,"bp":80000000000},{"rank":17,"spid":100001238,"season":"ICON TM","name":"프란체스코 토티","grade":11,"ovr":120,"bp":71100000000},{"rank":18,"spid":100190048,"season":"ICON TM","name":"게르트 뮐러","grade":11,"ovr":120,"bp":66600000000},{"rank":19,"spid":100005589,"season":"ICON TM","name":"루이스 피구","grade":11,"ovr":120,"bp":65800000000},{"rank":20,"spid":100031432,"season":"ICON TM","name":"디디에 드로그바","grade":11,"ovr":120,"bp":65381818200},{"rank":21,"spid":100001075,"season":"ICON TM","name":"델피에로","grade":11,"ovr":120,"bp":64545454500},{"rank":22,"spid":100166149,"season":"ICON TM","name":"우고 산체스","grade":11,"ovr":120,"bp":63000000000},{"rank":23,"spid":100201535,"season":"ICON TM","name":"라파엘 바란","grade":11,"ovr":120,"bp":59600000000},{"rank":24,"spid":100221162,"season":"ICON TM","name":"바티스투타","grade":11,"ovr":120,"bp":56600000000},{"rank":25,"spid":100013743,"season":"ICON TM","name":"스티븐 제라드","grade":11,"ovr":120,"bp":56000000000}],"poolGold":[{"rank":1,"spid":867248146,"season":"SPT","name":"이언 라이트","grade":11,"ovr":120,"bp":42281818200},{"rank":2,"spid":867041236,"season":"SPT","name":"즐라탄","grade":11,"ovr":120,"bp":40627272700},{"rank":3,"spid":867009676,"season":"SPT","name":"사뮈엘 에토","grade":11,"ovr":120,"bp":40190909100},{"rank":4,"spid":867031432,"season":"SPT","name":"디디에 드로그바","grade":11,"ovr":120,"bp":37945454500},{"rank":5,"spid":867235790,"season":"SPT","name":"카이 하베르츠","grade":11,"ovr":120,"bp":10093636400},{"rank":6,"spid":867252371,"season":"SPT","name":"주드 벨링엄","grade":11,"ovr":120,"bp":8790000000},{"rank":7,"spid":867242964,"season":"SPT","name":"앤서니 고든","grade":11,"ovr":120,"bp":8013636400},{"rank":8,"spid":867192629,"season":"SPT","name":"이아고 아스파스","grade":11,"ovr":120,"bp":7270000000},{"rank":9,"spid":867214649,"season":"SPT","name":"다보르 슈케르","grade":11,"ovr":120,"bp":7118181800},{"rank":10,"spid":867001040,"season":"SPT","name":"호베르투 카를루스","grade":11,"ovr":120,"bp":6374545500},{"rank":11,"spid":867238794,"season":"SPT","name":"비니시우스","grade":11,"ovr":120,"bp":5165454500},{"rank":12,"spid":867232656,"season":"SPT","name":"테오 에르난데스","grade":11,"ovr":120,"bp":4132727300},{"rank":13,"spid":867138412,"season":"SPT","name":"제임스 밀너","grade":11,"ovr":120,"bp":3472727300},{"rank":14,"spid":867239580,"season":"SPT","name":"브레메르","grade":11,"ovr":120,"bp":3187272700},{"rank":15,"spid":867223334,"season":"SPT","name":"조엘린통","grade":11,"ovr":120,"bp":3067272700},{"rank":16,"spid":867245367,"season":"SPT","name":"차비 시몬스","grade":11,"ovr":120,"bp":3017272700},{"rank":17,"spid":867162895,"season":"SPT","name":"세스크 파브레가스","grade":11,"ovr":120,"bp":3008181800},{"rank":18,"spid":867005589,"season":"SPT","name":"루이스 피구","grade":11,"ovr":120,"bp":2858181800},{"rank":19,"spid":867028130,"season":"SPT","name":"호나우지뉴","grade":11,"ovr":120,"bp":2827272700},{"rank":20,"spid":867191972,"season":"SPT","name":"다비드 지놀라","grade":11,"ovr":120,"bp":2773636400},{"rank":21,"spid":867000027,"season":"SPT","name":"조 콜","grade":11,"ovr":120,"bp":2700000000},{"rank":22,"spid":867197781,"season":"SPT","name":"이스코","grade":11,"ovr":120,"bp":2659090900},{"rank":23,"spid":867000250,"season":"SPT","name":"데이비드 베컴","grade":11,"ovr":120,"bp":2576363600},{"rank":24,"spid":867001419,"season":"SPT","name":"파트리크 비에이라","grade":11,"ovr":120,"bp":2516363600},{"rank":25,"spid":867006235,"season":"SPT","name":"파벨 네드베드","grade":11,"ovr":120,"bp":2460909100}],"pool120":[]};
     const TOP25_PROBS = [
       0.00000869, 1.73761931, 2.60642897, 3.47523862, 3.47523862,
       3.47523862, 4.34404828, 4.34404828, 4.34404828, 5.21285793,
@@ -1234,21 +1233,23 @@
       });
     }
 
-    function rollWeightedPlayer(grade, scale) {
+    function rollWeightedPlayer(poolKey) {
+      const list = (POOLS[poolKey] && POOLS[poolKey].length) ? POOLS[poolKey] : (POOLS.pool800 || []);
+      if (!list.length) return { rank: 1, season: 'DATA', name: '시세 동기화 대기 중', grade: 11, bp: 0, prob: 0 };
       const r = Math.random() * 100;
-      let acc = 0, pickedIdx = TOP25_POOL.length - 1;
-      for (let i = 0; i < TOP25_PROBS.length; i++) {
+      let acc = 0, pickedIdx = list.length - 1;
+      for (let i = 0; i < Math.min(list.length, TOP25_PROBS.length); i++) {
         acc += TOP25_PROBS[i];
         if (r <= acc) { pickedIdx = i; break; }
       }
-      const base = TOP25_POOL[pickedIdx] || TOP25_POOL[0];
+      const base = list[pickedIdx] || list[0];
       return {
         rank: base.rank,
         season: base.season,
         name: base.name,
-        grade: grade,
-        bp: Math.round(base.bp * scale),
-        prob: TOP25_PROBS[pickedIdx]
+        grade: base.grade,
+        bp: base.bp,
+        prob: TOP25_PROBS[pickedIdx] || 1.0
       };
     }
 
@@ -1261,33 +1262,33 @@
         '<div class="p-season-badge">' + p.season + ' · 기준가 TOP ' + p.rank + '</div>' +
         '<div class="p-name-big">' + p.name + '</div>' +
         '<div class="p-grade-pill">' + p.grade + '강</div>' +
-        '<div class="p-bp-val">약 ' + formatBp(p.bp) + '</div>' +
+        '<div class="p-bp-val">기준가 ' + formatBp(p.bp) + '</div>' +
         '<div class="p-prob-sub">해당 순위 배출 확률: ' + p.prob.toFixed(4) + '%</div>' + btn +
       '</div>';
     }
 
-    function openDirectPlayerBox(boxName, cost, unit, grade, scale) {
+    function openDirectPlayerBox(boxName, cost, unit, poolKey) {
       spentMap[unit] = (spentMap[unit] || 0) + cost;
-      const p = rollWeightedPlayer(grade, scale);
+      const p = rollWeightedPlayer(poolKey);
       totalBp += p.bp;
       document.getElementById('revealStage').innerHTML =
         '<div style="font-size:0.88rem;color:var(--accent-color);font-weight:800;">🎉 [' + boxName + '] 개봉 결과</div>' +
         '<div class="player-reveal-grid">' + renderPlayerCard(p) + '</div>';
-      addLog('🎁 [' + boxName + '] → [' + p.season + '] ' + p.name + ' (' + p.grade + '강 · TOP ' + p.rank + ') · 약 ' + formatBp(p.bp));
+      addLog('🎁 [' + boxName + '] → [' + p.season + '] ' + p.name + ' (' + p.grade + '강 · TOP ' + p.rank + ') · ' + formatBp(p.bp));
       updateWallet();
     }
 
-    function openChanceBox(boxName, cost, unit, winRate, grade, scale) {
+    function openChanceBox(boxName, cost, unit, winRate, poolKey) {
       spentMap[unit] = (spentMap[unit] || 0) + cost;
       if (Math.random() < winRate) {
-        const p = rollWeightedPlayer(grade, scale);
+        const p = rollWeightedPlayer(poolKey);
         totalBp += p.bp;
         document.getElementById('revealStage').innerHTML =
           '<div style="font-size:0.88rem;color:var(--accent-color);font-weight:800;">🔥 [' + boxName + '] 선수팩 당첨!</div>' +
           '<div class="player-reveal-grid">' + renderPlayerCard(p) + '</div>';
-        addLog('🔥 [' + boxName + '] 성공 → [' + p.season + '] ' + p.name + ' (' + p.grade + '강) · 약 ' + formatBp(p.bp));
+        addLog('🔥 [' + boxName + '] 성공 → [' + p.season + '] ' + p.name + ' (' + p.grade + '강) · ' + formatBp(p.bp));
       } else {
-        const bpReward = Math.round((80000000000 + Math.random() * 180000000000) * scale);
+        const bpReward = 100000000000 + Math.floor(Math.random() * 20) * 10000000000;
         totalBp += bpReward;
         document.getElementById('revealStage').innerHTML =
           '<div style="font-size:0.88rem;color:#94a3b8;font-weight:800;">💰 [' + boxName + '] BP 카드 당첨</div>' +
@@ -1297,10 +1298,10 @@
       updateWallet();
     }
 
-    function openDoubleDraw(boxName, cost, unit, grade, scale) {
+    function openDoubleDraw(boxName, cost, unit, poolKey) {
       spentMap[unit] = (spentMap[unit] || 0) + cost;
-      const p1 = rollWeightedPlayer(grade, scale);
-      const p2 = rollWeightedPlayer(grade, scale);
+      const p1 = rollWeightedPlayer(poolKey);
+      const p2 = rollWeightedPlayer(poolKey);
       pendingDoubleChoices = { boxName, list: [p1, p2] };
       document.getElementById('revealStage').innerHTML =
         '<div style="font-size:0.92rem;color:var(--accent-gold);font-weight:900;">🎲 [' + boxName + '] 2명 추첨 완료! 원하는 선수 1명을 선택하세요</div>' +
@@ -1317,7 +1318,7 @@
       document.getElementById('revealStage').innerHTML =
         '<div style="font-size:0.88rem;color:var(--accent-color);font-weight:800;">✅ [' + boxName + '] 최종 선택 완료</div>' +
         '<div class="player-reveal-grid">' + renderPlayerCard(chosen) + '</div>';
-      addLog('🎲 [' + boxName + '] 선택 → [' + chosen.season + '] ' + chosen.name + ' (' + chosen.grade + '강 · TOP ' + chosen.rank + ') · 약 ' + formatBp(chosen.bp));
+      addLog('🎲 [' + boxName + '] 선택 → [' + chosen.season + '] ' + chosen.name + ' (' + chosen.grade + '강 · TOP ' + chosen.rank + ') · ' + formatBp(chosen.bp));
       updateWallet();
     }
 

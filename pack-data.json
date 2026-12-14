@@ -1,181 +1,461 @@
 {
-  "updatedAt": "2026-12-15 00:00 KST",
-  "source": "nexon_meta_synced",
-  "top25": [
-    {
-      "rank": 1,
-      "season": "ICON TM",
-      "name": "이니에스타",
-      "grade": 11,
-      "bp": 4850000000000
-    },
-    {
-      "rank": 2,
-      "season": "ICON TM",
-      "name": "앨런 시어러",
-      "grade": 11,
-      "bp": 3920000000000
-    },
-    {
-      "rank": 3,
-      "season": "ICON TM",
-      "name": "로이 킨",
-      "grade": 11,
-      "bp": 3150000000000
-    },
-    {
-      "rank": 4,
-      "season": "ICON TM",
-      "name": "폴 스콜스",
-      "grade": 11,
-      "bp": 2680000000000
-    },
-    {
-      "rank": 5,
-      "season": "ICON TM",
-      "name": "데이비드 베컴",
-      "grade": 11,
-      "bp": 2410000000000
-    },
-    {
-      "rank": 6,
-      "season": "ICON TM",
-      "name": "솔 캠벨",
-      "grade": 11,
-      "bp": 2150000000000
-    },
-    {
-      "rank": 7,
-      "season": "ICON TM",
-      "name": "올리버 칸",
-      "grade": 11,
-      "bp": 1890000000000
-    },
-    {
-      "rank": 8,
-      "season": "ICON TM",
-      "name": "제이-제이 오코차",
-      "grade": 11,
-      "bp": 1740000000000
-    },
-    {
-      "rank": 9,
-      "season": "ICON TM",
-      "name": "후이 코스타",
-      "grade": 11,
-      "bp": 1620000000000
-    },
-    {
-      "rank": 10,
-      "season": "ICON TM",
-      "name": "호베르투 카를루스",
-      "grade": 11,
-      "bp": 1480000000000
-    },
-    {
-      "rank": 11,
-      "season": "ICON TM",
-      "name": "하비에르 사네티",
-      "grade": 11,
-      "bp": 1350000000000
-    },
-    {
-      "rank": 12,
-      "season": "ICON TM",
-      "name": "델피에로",
-      "grade": 11,
-      "bp": 1260000000000
-    },
-    {
-      "rank": 13,
-      "season": "ICON TM",
-      "name": "알레산드로 네스타",
-      "grade": 11,
-      "bp": 1180000000000
-    },
-    {
-      "rank": 14,
-      "season": "ICON TM",
-      "name": "파올로 말디니",
-      "grade": 11,
-      "bp": 1090000000000
-    },
-    {
-      "rank": 15,
-      "season": "ICON TM",
-      "name": "로베르토 바조",
-      "grade": 11,
-      "bp": 980000000000
-    },
-    {
-      "rank": 16,
-      "season": "ICON TM",
-      "name": "마르셀 드사이",
-      "grade": 11,
-      "bp": 910000000000
-    },
-    {
-      "rank": 17,
-      "season": "ICON TM",
-      "name": "잔루이지 부폰",
-      "grade": 11,
-      "bp": 840000000000
-    },
-    {
-      "rank": 18,
-      "season": "ICON TM",
-      "name": "파비오 칸나바로",
-      "grade": 11,
-      "bp": 790000000000
-    },
-    {
-      "rank": 19,
-      "season": "ICON TM",
-      "name": "잔프랑코 졸라",
-      "grade": 11,
-      "bp": 730000000000
-    },
-    {
-      "rank": 20,
-      "season": "ICON TM",
-      "name": "프란체스코 토티",
-      "grade": 11,
-      "bp": 680000000000
-    },
-    {
-      "rank": 21,
-      "season": "ICON TM",
-      "name": "클라렌스 세이도르프",
-      "grade": 11,
-      "bp": 620000000000
-    },
-    {
-      "rank": 22,
-      "season": "ICON TM",
-      "name": "지네딘 지단",
-      "grade": 11,
-      "bp": 570000000000
-    },
-    {
-      "rank": 23,
-      "season": "ICON TM",
-      "name": "파트리크 비에이라",
-      "grade": 11,
-      "bp": 520000000000
-    },
-    {
-      "rank": 24,
-      "season": "ICON TM",
-      "name": "로베르 피레스",
-      "grade": 11,
-      "bp": 480000000000
-    },
-    {
-      "rank": 25,
-      "season": "ICON TM",
-      "name": "릴리앙 튀람",
-      "grade": 11,
-      "bp": 440000000000
-    }
-  ]
+  "updatedAt": "2026-12-15 00:15 KST",
+  "source": "nexon_datacenter_live",
+  "pools": {
+    "pool800": [
+      {
+        "rank": 1,
+        "spid": 100049369,
+        "season": "ICON TM",
+        "name": "페르난도 토레스",
+        "grade": 11,
+        "ovr": 120,
+        "bp": 391000000000
+      },
+      {
+        "rank": 2,
+        "spid": 100037576,
+        "season": "ICON TM",
+        "name": "호나우두",
+        "grade": 11,
+        "ovr": 120,
+        "bp": 168000000000
+      },
+      {
+        "rank": 3,
+        "spid": 100190043,
+        "season": "ICON TM",
+        "name": "펠레",
+        "grade": 11,
+        "ovr": 120,
+        "bp": 162000000000
+      },
+      {
+        "rank": 4,
+        "spid": 100009676,
+        "season": "ICON TM",
+        "name": "사뮈엘 에토",
+        "grade": 11,
+        "ovr": 120,
+        "bp": 160000000000
+      },
+      {
+        "rank": 5,
+        "spid": 100214100,
+        "season": "ICON TM",
+        "name": "루드 굴리트",
+        "grade": 11,
+        "ovr": 120,
+        "bp": 153000000000
+      },
+      {
+        "rank": 6,
+        "spid": 100001625,
+        "season": "ICON TM",
+        "name": "티에리 앙리",
+        "grade": 11,
+        "ovr": 120,
+        "bp": 146000000000
+      },
+      {
+        "rank": 7,
+        "spid": 100192181,
+        "season": "ICON TM",
+        "name": "마르코 반바스텐",
+        "grade": 11,
+        "ovr": 120,
+        "bp": 122000000000
+      },
+      {
+        "rank": 8,
+        "spid": 100041236,
+        "season": "ICON TM",
+        "name": "즐라탄",
+        "grade": 11,
+        "ovr": 120,
+        "bp": 104000000000
+      },
+      {
+        "rank": 9,
+        "spid": 100054050,
+        "season": "ICON TM",
+        "name": "웨인 루니",
+        "grade": 11,
+        "ovr": 120,
+        "bp": 101181818200
+      },
+      {
+        "rank": 10,
+        "spid": 100191208,
+        "season": "ICON TM",
+        "name": "차범근",
+        "grade": 11,
+        "ovr": 120,
+        "bp": 99300000000
+      },
+      {
+        "rank": 11,
+        "spid": 100138449,
+        "season": "ICON TM",
+        "name": "카카",
+        "grade": 11,
+        "ovr": 120,
+        "bp": 96600000000
+      },
+      {
+        "rank": 12,
+        "spid": 100001397,
+        "season": "ICON TM",
+        "name": "지네딘 지단",
+        "grade": 11,
+        "ovr": 120,
+        "bp": 90545454500
+      },
+      {
+        "rank": 13,
+        "spid": 100190042,
+        "season": "ICON TM",
+        "name": "마라도나",
+        "grade": 11,
+        "ovr": 120,
+        "bp": 88800000000
+      },
+      {
+        "rank": 14,
+        "spid": 100153079,
+        "season": "ICON TM",
+        "name": "세르히오 아구에로",
+        "grade": 11,
+        "ovr": 120,
+        "bp": 83572727300
+      },
+      {
+        "rank": 15,
+        "spid": 100167198,
+        "season": "ICON TM",
+        "name": "에릭 칸토나",
+        "grade": 11,
+        "ovr": 120,
+        "bp": 83327272700
+      },
+      {
+        "rank": 16,
+        "spid": 100010264,
+        "season": "ICON TM",
+        "name": "뤼트 반니스텔로이",
+        "grade": 11,
+        "ovr": 120,
+        "bp": 80000000000
+      },
+      {
+        "rank": 17,
+        "spid": 100001238,
+        "season": "ICON TM",
+        "name": "프란체스코 토티",
+        "grade": 11,
+        "ovr": 120,
+        "bp": 71100000000
+      },
+      {
+        "rank": 18,
+        "spid": 100190048,
+        "season": "ICON TM",
+        "name": "게르트 뮐러",
+        "grade": 11,
+        "ovr": 120,
+        "bp": 66600000000
+      },
+      {
+        "rank": 19,
+        "spid": 100005589,
+        "season": "ICON TM",
+        "name": "루이스 피구",
+        "grade": 11,
+        "ovr": 120,
+        "bp": 65800000000
+      },
+      {
+        "rank": 20,
+        "spid": 100031432,
+        "season": "ICON TM",
+        "name": "디디에 드로그바",
+        "grade": 11,
+        "ovr": 120,
+        "bp": 65381818200
+      },
+      {
+        "rank": 21,
+        "spid": 100001075,
+        "season": "ICON TM",
+        "name": "델피에로",
+        "grade": 11,
+        "ovr": 120,
+        "bp": 64545454500
+      },
+      {
+        "rank": 22,
+        "spid": 100166149,
+        "season": "ICON TM",
+        "name": "우고 산체스",
+        "grade": 11,
+        "ovr": 120,
+        "bp": 63000000000
+      },
+      {
+        "rank": 23,
+        "spid": 100201535,
+        "season": "ICON TM",
+        "name": "라파엘 바란",
+        "grade": 11,
+        "ovr": 120,
+        "bp": 59600000000
+      },
+      {
+        "rank": 24,
+        "spid": 100221162,
+        "season": "ICON TM",
+        "name": "바티스투타",
+        "grade": 11,
+        "ovr": 120,
+        "bp": 56600000000
+      },
+      {
+        "rank": 25,
+        "spid": 100013743,
+        "season": "ICON TM",
+        "name": "스티븐 제라드",
+        "grade": 11,
+        "ovr": 120,
+        "bp": 56000000000
+      }
+    ],
+    "poolGold": [
+      {
+        "rank": 1,
+        "spid": 867248146,
+        "season": "SPT",
+        "name": "이언 라이트",
+        "grade": 11,
+        "ovr": 120,
+        "bp": 42281818200
+      },
+      {
+        "rank": 2,
+        "spid": 867041236,
+        "season": "SPT",
+        "name": "즐라탄",
+        "grade": 11,
+        "ovr": 120,
+        "bp": 40627272700
+      },
+      {
+        "rank": 3,
+        "spid": 867009676,
+        "season": "SPT",
+        "name": "사뮈엘 에토",
+        "grade": 11,
+        "ovr": 120,
+        "bp": 40190909100
+      },
+      {
+        "rank": 4,
+        "spid": 867031432,
+        "season": "SPT",
+        "name": "디디에 드로그바",
+        "grade": 11,
+        "ovr": 120,
+        "bp": 37945454500
+      },
+      {
+        "rank": 5,
+        "spid": 867235790,
+        "season": "SPT",
+        "name": "카이 하베르츠",
+        "grade": 11,
+        "ovr": 120,
+        "bp": 10093636400
+      },
+      {
+        "rank": 6,
+        "spid": 867252371,
+        "season": "SPT",
+        "name": "주드 벨링엄",
+        "grade": 11,
+        "ovr": 120,
+        "bp": 8790000000
+      },
+      {
+        "rank": 7,
+        "spid": 867242964,
+        "season": "SPT",
+        "name": "앤서니 고든",
+        "grade": 11,
+        "ovr": 120,
+        "bp": 8013636400
+      },
+      {
+        "rank": 8,
+        "spid": 867192629,
+        "season": "SPT",
+        "name": "이아고 아스파스",
+        "grade": 11,
+        "ovr": 120,
+        "bp": 7270000000
+      },
+      {
+        "rank": 9,
+        "spid": 867214649,
+        "season": "SPT",
+        "name": "다보르 슈케르",
+        "grade": 11,
+        "ovr": 120,
+        "bp": 7118181800
+      },
+      {
+        "rank": 10,
+        "spid": 867001040,
+        "season": "SPT",
+        "name": "호베르투 카를루스",
+        "grade": 11,
+        "ovr": 120,
+        "bp": 6374545500
+      },
+      {
+        "rank": 11,
+        "spid": 867238794,
+        "season": "SPT",
+        "name": "비니시우스",
+        "grade": 11,
+        "ovr": 120,
+        "bp": 5165454500
+      },
+      {
+        "rank": 12,
+        "spid": 867232656,
+        "season": "SPT",
+        "name": "테오 에르난데스",
+        "grade": 11,
+        "ovr": 120,
+        "bp": 4132727300
+      },
+      {
+        "rank": 13,
+        "spid": 867138412,
+        "season": "SPT",
+        "name": "제임스 밀너",
+        "grade": 11,
+        "ovr": 120,
+        "bp": 3472727300
+      },
+      {
+        "rank": 14,
+        "spid": 867239580,
+        "season": "SPT",
+        "name": "브레메르",
+        "grade": 11,
+        "ovr": 120,
+        "bp": 3187272700
+      },
+      {
+        "rank": 15,
+        "spid": 867223334,
+        "season": "SPT",
+        "name": "조엘린통",
+        "grade": 11,
+        "ovr": 120,
+        "bp": 3067272700
+      },
+      {
+        "rank": 16,
+        "spid": 867245367,
+        "season": "SPT",
+        "name": "차비 시몬스",
+        "grade": 11,
+        "ovr": 120,
+        "bp": 3017272700
+      },
+      {
+        "rank": 17,
+        "spid": 867162895,
+        "season": "SPT",
+        "name": "세스크 파브레가스",
+        "grade": 11,
+        "ovr": 120,
+        "bp": 3008181800
+      },
+      {
+        "rank": 18,
+        "spid": 867005589,
+        "season": "SPT",
+        "name": "루이스 피구",
+        "grade": 11,
+        "ovr": 120,
+        "bp": 2858181800
+      },
+      {
+        "rank": 19,
+        "spid": 867028130,
+        "season": "SPT",
+        "name": "호나우지뉴",
+        "grade": 11,
+        "ovr": 120,
+        "bp": 2827272700
+      },
+      {
+        "rank": 20,
+        "spid": 867191972,
+        "season": "SPT",
+        "name": "다비드 지놀라",
+        "grade": 11,
+        "ovr": 120,
+        "bp": 2773636400
+      },
+      {
+        "rank": 21,
+        "spid": 867000027,
+        "season": "SPT",
+        "name": "조 콜",
+        "grade": 11,
+        "ovr": 120,
+        "bp": 2700000000
+      },
+      {
+        "rank": 22,
+        "spid": 867197781,
+        "season": "SPT",
+        "name": "이스코",
+        "grade": 11,
+        "ovr": 120,
+        "bp": 2659090900
+      },
+      {
+        "rank": 23,
+        "spid": 867000250,
+        "season": "SPT",
+        "name": "데이비드 베컴",
+        "grade": 11,
+        "ovr": 120,
+        "bp": 2576363600
+      },
+      {
+        "rank": 24,
+        "spid": 867001419,
+        "season": "SPT",
+        "name": "파트리크 비에이라",
+        "grade": 11,
+        "ovr": 120,
+        "bp": 2516363600
+      },
+      {
+        "rank": 25,
+        "spid": 867006235,
+        "season": "SPT",
+        "name": "파벨 네드베드",
+        "grade": 11,
+        "ovr": 120,
+        "bp": 2460909100
+      }
+    ],
+    "pool120": []
+  }
 }
