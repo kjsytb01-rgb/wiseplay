@@ -677,7 +677,7 @@
       .rank-intro-box { width: 100%; flex: 0 0 100%; }
     }
 
-    /* 상세 페이지 공용 스타일 (build.js가 생성하는 개별 페이지에서 사용) */
+    /* 상세 페이지 및 비교기/테스터 공용 스타일 */
     .detail-view-container {
       background: #161920;
       border: 1px solid var(--card-border);
@@ -703,6 +703,23 @@
     .detail-view-header { border-bottom: 1px solid var(--card-border); padding-bottom: 16px; margin-bottom: 20px; }
     .detail-view-header h2 { font-size: 1.6rem; font-weight: 800; color: #fff; margin-top: 6px; }
     .detail-view-header p { color: var(--text-muted); font-size: 0.9rem; }
+
+    .compare-jump-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 12px;
+      padding: 8px 14px;
+      border-radius: 8px;
+      background: rgba(255, 187, 0, 0.14);
+      border: 1px solid rgba(255, 187, 0, 0.45);
+      color: var(--accent-gold);
+      font-size: 0.85rem;
+      font-weight: 800;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+    .compare-jump-btn:hover { background: var(--accent-gold); color: #0b0d11; }
 
     .tactics-img-tabs {
       display: flex;
@@ -877,6 +894,58 @@
     .comment-score { color: #ffbb00; font-weight: 700; }
     .comment-body { color: #c9d1d9; }
 
+    .related-section { margin-top: 26px; padding-top: 22px; border-top: 1px solid var(--card-border); }
+    .related-section h4 { font-size: 1rem; color: #fff; margin-bottom: 14px; font-weight: 800; }
+    .related-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .related-card {
+      background: #1a1e29;
+      border: 1px solid #2a3040;
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.18s, border-color 0.18s;
+    }
+    .related-card:hover { transform: translateY(-3px); border-color: var(--accent-color); }
+    .related-card-link { text-decoration: none; color: inherit; display: flex; flex-direction: column; flex: 1; }
+    .related-thumb {
+      width: 100%;
+      height: 120px;
+      background: #101319;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      padding: 10px;
+    }
+    .related-thumb img { max-width: 100%; max-height: 100%; object-fit: contain; }
+    .related-body { padding: 12px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+    .related-top { display: flex; justify-content: space-between; align-items: center; gap: 6px; }
+    .related-score {
+      background: var(--accent-color);
+      color: #0b0d11;
+      font-weight: 900;
+      font-size: 0.78rem;
+      padding: 2px 7px;
+      border-radius: 5px;
+    }
+    .related-title { font-size: 0.95rem; font-weight: 800; color: #fff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .related-sub { font-size: 0.78rem; color: var(--text-muted); }
+    .related-vs-btn {
+      display: block;
+      text-align: center;
+      padding: 9px 10px;
+      background: #131720;
+      border-top: 1px solid #262c3a;
+      color: var(--accent-gold);
+      font-size: 0.8rem;
+      font-weight: 800;
+      text-decoration: none;
+      transition: background 0.15s, color 0.15s;
+    }
+    .related-vs-btn:hover { background: var(--accent-gold); color: #0b0d11; }
+    @media (max-width: 820px) { .related-grid { grid-template-columns: 1fr; } }
+
     .editorial-guide-section {
       margin-top: 56px;
       background: #141720;
@@ -945,6 +1014,9 @@
               <a class="dropdown-item" onclick="changeSort('pads', 'wise')" id="sort-p-wise">👑 와이즈 픽 (점수순)</a>
               <a class="dropdown-item" onclick="changeSort('pads', 'user')" id="sort-p-user">⭐ 유저 픽 (평점순)</a>
               <a class="dropdown-item" onclick="changeSort('pads', 'hot')" id="sort-p-hot">🔥 인기 패드 (댓글순)</a>
+              <div style="height:1px; background:var(--card-border); margin:4px 6px;"></div>
+              <a href="/compare/" class="dropdown-item" id="tabNavCompare" style="color:var(--accent-gold);">⚔️ 패드 1:1 비교기</a>
+              <a href="/tester/" class="dropdown-item" id="tabNavTester" style="color:var(--accent-blue);">🕹️ 웹 패드 자가 테스트</a>
             </div>
           </div>
 
@@ -982,6 +1054,10 @@
         <span class="card-badge" style="background:rgba(0,180,216,0.2); color:var(--accent-blue);">BENCHMARK &amp; USER REVIEW</span>
         <h2 id="viewPadName">Gamesir Tarantula 8K</h2>
         <p id="viewPadSub">스틱 방식: TMR | 키매핑: O | 매크로: O</p>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <a href="/compare/?a=tarantula8k" class="compare-jump-btn">⚔️ 다른 패드와 1:1 스펙·인풋랙 비교하기 &rarr;</a>
+          <a href="/tester/" class="compare-jump-btn" style="border-color:rgba(0,180,216,0.45); color:var(--accent-blue); background:rgba(0,180,216,0.12);">🕹️ 내 패드 스틱·폴링레이트 테스트 &rarr;</a>
+        </div>
       </div>
 
       <div class="dual-dashboard" style="grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));">
@@ -1116,6 +1192,62 @@ JS13 계열 TMR 정밀 스틱: 로우(Raw) 인풋 기준 완벽에 가까운 비
           <div class="comment-list" id="padCommentList"></div>
         </div>
       </div>
+
+      
+      <div class="related-section">
+        <h4>🎮 함께 비교해 볼 만한 동급 컨트롤러</h4>
+        <div class="related-grid">
+          
+            <div class="related-card">
+              <a href="/controllers/kunpeng20e/" class="related-card-link">
+                <div class="related-thumb">
+                  <img src="https://img.youtube.com/vi/bcRW61UqNxI/hqdefault.jpg" alt="Beitong Kunpeng 20E">
+                </div>
+                <div class="related-body">
+                  <div class="related-top">
+                    <span class="card-badge">TMR</span>
+                    <span class="related-score">86점</span>
+                  </div>
+                  <div class="related-title">Beitong Kunpeng 20E</div>
+                  <div class="related-sub">유선 스틱 2.01ms</div>
+                </div>
+              </a>
+              <a href="/compare/?a=tarantula8k&amp;b=kunpeng20e" class="related-vs-btn">⚔️ Gamesir Tarantula 8K vs 바로 비교</a>
+            </div>
+            <div class="related-card">
+              <a href="/controllers/g7pro/" class="related-card-link">
+                <div class="related-thumb">
+                  <img src="https://img.youtube.com/vi/27szdt3fRXY/hqdefault.jpg" alt="Gamesir G7 Pro">
+                </div>
+                <div class="related-body">
+                  <div class="related-top">
+                    <span class="card-badge">TMR</span>
+                    <span class="related-score">86점</span>
+                  </div>
+                  <div class="related-title">Gamesir G7 Pro</div>
+                  <div class="related-sub">유선 스틱 2.7ms</div>
+                </div>
+              </a>
+              <a href="/compare/?a=tarantula8k&amp;b=g7pro" class="related-vs-btn">⚔️ Gamesir Tarantula 8K vs 바로 비교</a>
+            </div>
+            <div class="related-card">
+              <a href="/controllers/scuf-nemesis-pro-8k/" class="related-card-link">
+                <div class="related-thumb">
+                  <img src="https://img.youtube.com/vi/pXZ3q2bwmo4/hqdefault.jpg" alt="Scuf Nemesis Pro 8K">
+                </div>
+                <div class="related-body">
+                  <div class="related-top">
+                    <span class="card-badge">TMR</span>
+                    <span class="related-score">85점</span>
+                  </div>
+                  <div class="related-title">Scuf Nemesis Pro 8K</div>
+                  <div class="related-sub">유선 스틱 0.32ms</div>
+                </div>
+              </a>
+              <a href="/compare/?a=tarantula8k&amp;b=scuf-nemesis-pro-8k" class="related-vs-btn">⚔️ Gamesir Tarantula 8K vs 바로 비교</a>
+            </div>
+        </div>
+      </div>
     </section>
   </main>
 <footer style="max-width: 1200px; margin: 40px auto 0; padding: 24px 16px; border-top: 1px solid var(--card-border); text-align: center; font-size: 0.85rem; color: var(--text-muted);">
@@ -1141,7 +1273,7 @@ JS13 계열 TMR 정밀 스틱: 로우(Raw) 인풋 기준 완벽에 가까운 비
 
     const I18N = {
       ko: {
-        contactText: "비즈니스 문의", navTactics: "Tactics (전술 DB) ▾", navController: "Controller (패드 벤치마크) ▾", navMeta: "🔥 Daily Meta",
+        contactText: "비즈니스 문의", navTactics: "Tactics (전술 DB) ▾", navController: "Controller (패드 벤치마크) ▾", navMeta: "🔥 Daily Meta", navCompare: "⚔️ 패드 1:1 비교기", navTester: "🕹️ 웹 패드 자가 테스트",
         backBtn: "목록으로 돌아가기", dashSub1: "폴링/레이턴시 실측 종합 벤치", padIntroTitle: "📝 패드 실측 분석 및 소개",
         padUsersTitle: "🏆 이 패드를 사용하는 선수 / 프로게이머", benchTitle: "📊 3대 연결 모드 정밀 벤치마크",
         thMode: "연결 방식", thPoll: "폴링레이트 (Hz)", thSlat: "스틱 레이턴시 (ms)", thBlat: "버튼 레이턴시 (ms)",
@@ -1149,7 +1281,7 @@ JS13 계열 TMR 정밀 스틱: 로우(Raw) 인풋 기준 완벽에 가까운 비
         reviewSecTitle: "🎮 유저 실사용 평점 & 리뷰 작성", submitBtn: "등록"
       },
       en: {
-        contactText: "Contact & Partnership", navTactics: "Tactics DB ▾", navController: "Controller Benchmarks ▾", navMeta: "🔥 Daily Meta",
+        contactText: "Contact & Partnership", navTactics: "Tactics DB ▾", navController: "Controller Benchmarks ▾", navMeta: "🔥 Daily Meta", navCompare: "⚔️ 1:1 Pad Compare", navTester: "🕹️ Gamepad Tester",
         backBtn: "Back to List", dashSub1: "Measured Polling & Latency Composite Bench", padIntroTitle: "📝 Controller Review & Analysis",
         padUsersTitle: "🏆 Pro Players Using This Pad", benchTitle: "📊 3-Mode Latency Benchmark",
         thMode: "Connection", thPoll: "Polling (Hz)", thSlat: "Stick Latency (ms)", thBlat: "Button Latency (ms)",
@@ -1157,7 +1289,7 @@ JS13 계열 TMR 정밀 스틱: 로우(Raw) 인풋 기준 완벽에 가까운 비
         reviewSecTitle: "🎮 User Ratings & Practical Reviews", submitBtn: "Post"
       },
       vi: {
-        contactText: "Liên hệ hợp tác", navTactics: "Chiến thuật (DB) ▾", navController: "Tay cầm (Benchmark) ▾", navMeta: "🔥 Daily Meta",
+        contactText: "Liên hệ hợp tác", navTactics: "Chiến thuật (DB) ▾", navController: "Tay cầm (Benchmark) ▾", navMeta: "🔥 Daily Meta", navCompare: "⚔️ So sánh tay cầm 1:1", navTester: "🕹️ Kiểm tra tay cầm Web",
         backBtn: "Quay lại danh sách", dashSub1: "Điểm chuẩn đo đạc Polling & Độ trễ", padIntroTitle: "📝 Đánh Giá & Giới Thiệu Tay Cầm",
         padUsersTitle: "🏆 Tuyển Thủ Chuyên Nghiệp Dùng Tay Cầm Này", benchTitle: "📊 Đo Đạc 3 Chế Độ Kết Nối",
         thMode: "Kết nối", thPoll: "Polling (Hz)", thSlat: "Độ trễ cần (ms)", thBlat: "Độ trễ nút (ms)",
@@ -1165,7 +1297,7 @@ JS13 계열 TMR 정밀 스틱: 로우(Raw) 인풋 기준 완벽에 가까운 비
         reviewSecTitle: "🎮 Đánh Giá Thực Tế Từ Người Dùng", submitBtn: "Gửi"
       },
       th: {
-        contactText: "ติดต่อธุรกิจ", navTactics: "แผนการเล่น (DB) ▾", navController: "จอยคอนโทรลเลอร์ (Benchmark) ▾", navMeta: "🔥 Daily Meta",
+        contactText: "ติดต่อธุรกิจ", navTactics: "แผนการเล่น (DB) ▾", navController: "จอยคอนโทรลเลอร์ (Benchmark) ▾", navMeta: "🔥 Daily Meta", navCompare: "⚔️ เปรียบเทียบจอย 1:1", navTester: "🕹️ ทดสอบจอยบนเว็บ",
         backBtn: "กลับสู่หน้ารายการ", dashSub1: "คะแนนทดสอบ Polling Rate และ Latency ตัวจริง", padIntroTitle: "📝 รีวิวและวิเคราะห์จอยคอนโทรลเลอร์",
         padUsersTitle: "🏆 นักแข่งมืออาชีพที่ใช้จอยรุ่นนี้", benchTitle: "📊 ผลทดสอบความเร็ว 3 โหมดการเชื่อมต่อ",
         thMode: "การเชื่อมต่อ", thPoll: "Polling (Hz)", thSlat: "ดีเลย์แกนอนาล็อก (ms)", thBlat: "ดีเลย์ปุ่มกด (ms)",
@@ -1225,6 +1357,8 @@ JS13 계열 TMR 정밀 스틱: 로우(Raw) 인풋 기준 완벽에 가까운 비
       setTxt('tabNavTactics', t.navTactics);
       setTxt('tabNavPads', t.navController);
       setTxt('tabNavMeta', t.navMeta);
+      setTxt('tabNavCompare', t.navCompare);
+      setTxt('tabNavTester', t.navTester);
       setCls('.t-back-btn', t.backBtn);
       setTxt('t-dash-sub1', t.dashSub1);
       setTxt('t-pad-intro-title', t.padIntroTitle);
