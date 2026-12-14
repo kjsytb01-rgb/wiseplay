@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://wiseplay.co.kr/</loc><priority>1.0</priority></url>
+  <url><loc>https://wiseplay.co.kr/meta</loc><priority>0.9</priority></url>
+  <url><loc>https://wiseplay.co.kr/about.html</loc><priority>0.5</priority></url>
+  <url><loc>https://wiseplay.co.kr/privacy.html</loc><priority>0.5</priority></url>
   <url><loc>https://wiseplay.co.kr/tactics/nguyenmihn/</loc><priority>0.9</priority></url>
   <url><loc>https://wiseplay.co.kr/tactics/kwak/</loc><priority>0.9</priority></url>
   <url><loc>https://wiseplay.co.kr/tactics/yugang/</loc><priority>0.9</priority></url>
@@ -23,7 +26,7 @@
   <url><loc>https://wiseplay.co.kr/controllers/razer-wolverine-v4-pro/</loc><priority>0.9</priority></url>
   <url><loc>https://wiseplay.co.kr/controllers/machnenike-g5-pro-v3/</loc><priority>0.9</priority></url>
   <url><loc>https://wiseplay.co.kr/controllers/xbox-nano/</loc><priority>0.9</priority></url>
-  <url><loc>https://wiseplay.co.kr/controllers/8bitdo-ultimate-3c-/</loc><priority>0.9</priority></url>
+  <url><loc>https://wiseplay.co.kr/controllers/8bitdo-ultimate-3c/</loc><priority>0.9</priority></url>
   <url><loc>https://wiseplay.co.kr/controllers/3e/</loc><priority>0.9</priority></url>
   <url><loc>https://wiseplay.co.kr/controllers/apex6pro/</loc><priority>0.9</priority></url>
   <url><loc>https://wiseplay.co.kr/controllers/xenopro/</loc><priority>0.9</priority></url>
@@ -64,7 +67,7 @@
   <url><loc>https://wiseplay.co.kr/controllers/rainbow3/</loc><priority>0.9</priority></url>
   <url><loc>https://wiseplay.co.kr/controllers/g6prov2/</loc><priority>0.9</priority></url>
   <url><loc>https://wiseplay.co.kr/controllers/t3lite/</loc><priority>0.9</priority></url>
-  <url><loc>https://wiseplay.co.kr/controllers/kunpeng706d/</loc><priority>0.9</priority></url>
+  <url><loc>https://wiseplay.co.kr/controllers/beitong-kunpeng-70/</loc><priority>0.9</priority></url>
   <url><loc>https://wiseplay.co.kr/controllers/apex5/</loc><priority>0.9</priority></url>
   <url><loc>https://wiseplay.co.kr/controllers/g7pro/</loc><priority>0.9</priority></url>
   <url><loc>https://wiseplay.co.kr/controllers/zdoexcellence/</loc><priority>0.9</priority></url>

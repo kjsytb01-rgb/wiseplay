@@ -1,0 +1,1325 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <!-- Google tag (gtag.js) GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JE0FWNSNYM"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-JE0FWNSNYM');
+  </script>
+
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1588681740584138"
+     crossorigin="anonymous"></script>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" id="metaDesc" content="Beitong Kunpeng 70 (CAPACITIVE) 유선·무선 폴링레이트 및 스틱·버튼 인풋랙 실측 벤치마크 리뷰 - WISEPLAY">
+  <link rel="canonical" href="https://wiseplay.co.kr/controllers/beitong-kunpeng-70/">
+  <title>Beitong Kunpeng 70 레이턴시·폴링레이트 실측 벤치마크 | WISEPLAY</title>
+  <style>
+    :root {
+      --bg-dark: #0f1115;
+      --card-bg: #1a1d24;
+      --card-border: #2a2e39;
+      --accent-color: #00ff88;
+      --accent-green: #00ce7a;
+      --accent-yellow: #ffbd3f;
+      --accent-red: #ff6874;
+      --accent-blue: #00b4d8;
+      --accent-gold: #ffbb00;
+      --accent-orange: #ffa502;
+      --accent-purple: #8b5cf6;
+      --accent-pink: #ff70a6;
+      --text-main: #f0f2f5;
+      --text-muted: #8b949e;
+      --font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      font-family: var(--font-family);
+      line-height: 1.5;
+      padding-bottom: 60px;
+    }
+
+    header {
+      background: #141720;
+      border-bottom: 1px solid var(--card-border);
+      padding: 0 20px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    .header-inner {
+      max-width: 1260px;
+      margin: 0 auto;
+      height: 70px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .header-left {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      z-index: 10;
+    }
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .brand-logo {
+      height: 38px;
+      width: auto;
+      object-fit: contain;
+      filter: drop-shadow(0 4px 12px rgba(0, 255, 136, 0.25));
+    }
+
+    .nav-tabs {
+      display: flex;
+      gap: 6px;
+    }
+    .nav-item {
+      position: relative;
+    }
+    .tab-btn {
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      font-size: 0.92rem;
+      font-weight: 800;
+      cursor: pointer !important;
+      padding: 22px 10px;
+      position: relative;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      transition: color 0.2s;
+    }
+    .tab-btn:hover { color: #fff; }
+    .tab-btn.active {
+      color: var(--accent-color);
+    }
+    .tab-btn.active::after {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      left: 10px;
+      right: 10px;
+      height: 3px;
+      background: var(--accent-color);
+      border-radius: 2px 2px 0 0;
+    }
+    .tab-btn.meta-btn {
+      color: var(--accent-blue);
+    }
+
+    .dropdown-menu {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      min-width: 195px;
+      background: #181c26;
+      border: 1px solid var(--card-border);
+      border-radius: 0 0 10px 10px;
+      padding: 6px;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.7);
+      z-index: 10000;
+    }
+    .nav-item:hover .dropdown-menu {
+      display: block;
+    }
+    .dropdown-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 14px;
+      color: #cbd5e1;
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-decoration: none;
+      border-radius: 6px;
+      cursor: pointer !important;
+      transition: all 0.15s;
+    }
+    .dropdown-item:hover {
+      background: #252b3a;
+      color: var(--accent-color);
+    }
+
+    .header-right {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      z-index: 20;
+    }
+    .search-box {
+      position: relative;
+      width: 200px;
+    }
+    .search-box input {
+      width: 100%;
+      padding: 8px 12px 8px 34px;
+      background: #1b202c;
+      border: 1px solid var(--card-border);
+      border-radius: 8px;
+      color: #fff;
+      font-size: 0.85rem;
+      outline: none;
+    }
+    .search-icon {
+      position: absolute;
+      left: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      pointer-events: none;
+    }
+
+    .lang-selector-wrap {
+      display: flex !important;
+      gap: 3px !important;
+      background: #1a1e28 !important;
+      padding: 4px !important;
+      border-radius: 8px !important;
+      border: 1px solid var(--card-border) !important;
+    }
+    .lang-btn {
+      background: transparent !important;
+      border: none !important;
+      color: var(--text-muted) !important;
+      padding: 5px 8px !important;
+      border-radius: 5px !important;
+      font-size: 0.74rem !important;
+      font-weight: 700 !important;
+      cursor: pointer !important;
+      transition: all 0.15s ease !important;
+    }
+    .lang-btn:hover {
+      color: #fff !important;
+      background: rgba(255,255,255,0.08) !important;
+    }
+    .lang-btn.active {
+      background: var(--card-border) !important;
+      color: var(--accent-color) !important;
+    }
+
+    .contact-top-btn {
+      background: var(--accent-gold);
+      color: #0b0d11;
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-size: 0.82rem;
+      font-weight: 900;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      white-space: nowrap;
+      cursor: pointer !important;
+    }
+
+    @media (max-width: 900px) {
+      .search-box { width: 140px; }
+    }
+    @media (max-width: 720px) {
+      .header-inner { height: auto; padding: 10px 0; flex-wrap: wrap; }
+      .header-right { width: 100%; justify-content: space-between; }
+      .search-box { width: 100%; }
+    }
+
+    main {
+      max-width: 1240px;
+      margin: 28px auto;
+      padding: 0 20px;
+    }
+
+    .section-header-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+      border-bottom: 1px solid var(--card-border);
+      padding-bottom: 10px;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .section-title {
+      font-size: 1.35rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .sort-status-badge {
+      font-size: 0.78rem;
+      background: #1e2433;
+      color: var(--accent-color);
+      border: 1px solid #2e364a;
+      padding: 3px 10px;
+      border-radius: 6px;
+      font-weight: 700;
+    }
+    .carousel-arrows {
+      display: flex;
+      gap: 8px;
+    }
+    .arrow-btn {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: 1px solid #3a404f;
+      background: #1c2029;
+      color: #fff;
+      font-size: 1.1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .arrow-btn:hover {
+      background: var(--accent-color);
+      color: #0b0d11;
+      border-color: var(--accent-color);
+    }
+
+    .cards-grid {
+      display: flex;
+      gap: 20px;
+      overflow-x: auto;
+      scroll-behavior: smooth;
+      padding-bottom: 16px;
+      scrollbar-width: none;
+    }
+    .cards-grid::-webkit-scrollbar { display: none; }
+
+    .card {
+      flex: 0 0 290px;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      text-decoration: none;
+      color: inherit;
+      cursor: pointer;
+      transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+    }
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent-color);
+      box-shadow: 0 8px 24px rgba(0, 255, 136, 0.12);
+    }
+
+    .mc-top-cap { padding: 12px 12px 0 12px; }
+    .mc-top-cap.tier-purple { background: linear-gradient(180deg, var(--accent-purple) 65%, var(--card-bg) 65%); }
+    .mc-top-cap.tier-green { background: linear-gradient(180deg, var(--accent-green) 65%, var(--card-bg) 65%); }
+    .mc-top-cap.tier-yellow { background: linear-gradient(180deg, var(--accent-yellow) 65%, var(--card-bg) 65%); }
+    .mc-top-cap.tier-red { background: linear-gradient(180deg, var(--accent-red) 65%, var(--card-bg) 65%); }
+
+    .card-img-wrapper {
+      width: 100%;
+      height: 180px;
+      background: #11141a;
+      border-radius: 8px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+      position: relative;
+      padding: 14px 34px 38px 34px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+    }
+    .card-img-wrapper img {
+      max-width: 86%;
+      max-height: 86%;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      transition: transform 0.3s;
+    }
+    .card:hover .card-img-wrapper img { transform: scale(1.04); }
+    .card-hover-hint {
+      position: absolute;
+      bottom: 6px;
+      right: 6px;
+      background: rgba(0,0,0,0.75);
+      color: #fff;
+      font-size: 0.7rem;
+      padding: 2px 7px;
+      border-radius: 4px;
+      pointer-events: none;
+    }
+
+    .card-body {
+      padding: 16px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .card-badge {
+      display: inline-block;
+      padding: 3px 8px;
+      border-radius: 4px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      background: rgba(0, 255, 136, 0.15);
+      color: var(--accent-color);
+      align-self: flex-start;
+    }
+    .card-badge.mech-hall {
+      background: rgba(255, 189, 63, 0.15) !important;
+      color: var(--accent-yellow) !important;
+      border: 1px solid rgba(255, 189, 63, 0.38) !important;
+    }
+    .card-badge.mech-tmr {
+      background: rgba(0, 255, 136, 0.15) !important;
+      color: var(--accent-color) !important;
+      border: 1px solid rgba(0, 255, 136, 0.38) !important;
+    }
+    .card-badge.mech-capacitive {
+      background: rgba(255, 112, 166, 0.15) !important;
+      color: var(--accent-pink) !important;
+      border: 1px solid rgba(255, 112, 166, 0.38) !important;
+    }
+
+    .card-title {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: #fff;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .tactic-cta-box {
+      background: #14171f;
+      border: 1px solid #252936;
+      border-radius: 8px;
+      padding: 10px 12px;
+      margin: 4px 0;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--accent-color);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      transition: background 0.2s, border-color 0.2s;
+    }
+    .card:hover .tactic-cta-box {
+      background: rgba(0, 255, 136, 0.08);
+      border-color: rgba(0, 255, 136, 0.35);
+    }
+
+    .mc-score-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 10px;
+      margin-top: auto;
+      border-top: 1px solid var(--card-border);
+      gap: 8px;
+    }
+    .mc-score-text { display: flex; flex-direction: column; gap: 2px; }
+    .mc-score-label { font-size: 0.68rem; color: var(--text-muted); font-weight: 700; text-transform: uppercase; }
+    .mc-score-verdict { font-size: 0.85rem; font-weight: 800; color: #fff; }
+    .mc-score-sub { font-size: 0.74rem; color: #717b88; }
+    .mc-score-box {
+      width: 44px;
+      height: 44px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.25rem;
+      font-weight: 900;
+      color: #0b0d11;
+      flex-shrink: 0;
+    }
+    .mc-score-box.tier-purple { background: var(--accent-purple); color: #fff; box-shadow: 0 0 12px rgba(139, 92, 246, 0.4); }
+    .mc-score-box.tier-green { background: var(--accent-green); }
+    .mc-score-box.tier-yellow { background: var(--accent-yellow); }
+    .mc-score-box.tier-red { background: var(--accent-red); color: #fff; }
+
+    .mc-bar-wrap {
+      display: flex;
+      height: 4px;
+      border-radius: 2px;
+      overflow: hidden;
+      gap: 2px;
+      margin-top: 6px;
+    }
+    .mc-bar-p { background: var(--accent-purple); height: 100%; }
+    .mc-bar-g { background: var(--accent-green); height: 100%; }
+    .mc-bar-y { background: var(--accent-yellow); height: 100%; }
+    .mc-bar-r { background: var(--accent-red); height: 100%; }
+
+    .loading { text-align: center; padding: 60px 0; color: var(--text-muted); width: 100%; }
+
+    .latest-videos-section { margin-top: 44px; }
+    .video-showcase-grid { display: grid; grid-template-columns: 1fr 360px; gap: 20px; align-items: start; }
+    .video-main-stage { display: flex; flex-direction: column; }
+    .video-player-frame { width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 12px; overflow: hidden; border: 1px solid var(--card-border); }
+    .video-player-frame iframe { width: 100%; height: 100%; border: none; }
+    .video-stage-meta { display: flex; justify-content: space-between; align-items: center; padding-top: 14px; gap: 14px; flex-wrap: wrap; }
+    .video-stage-title { font-size: 1.3rem; font-weight: 900; color: #fff; margin-bottom: 4px; }
+    .video-stage-right {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: #161922;
+      padding: 8px 14px;
+      border-radius: 10px;
+      border: 1px solid #282d3b;
+      cursor: pointer;
+      text-decoration: none;
+      color: inherit;
+    }
+    .video-playlist-side { display: flex; flex-direction: column; gap: 10px; max-height: 460px; overflow-y: auto; padding-right: 4px; }
+    .v-playlist-item {
+      display: flex;
+      gap: 10px;
+      padding: 8px;
+      border-radius: 8px;
+      cursor: pointer;
+      align-items: center;
+      background: #14171f;
+      border: 1px solid transparent;
+      transition: all 0.2s;
+    }
+    .v-playlist-item:hover { background: #1c202c; }
+    .v-playlist-item.active { background: #202634; border-color: var(--accent-color); }
+    .v-playlist-thumb { width: 125px; aspect-ratio: 16 / 9; border-radius: 6px; overflow: hidden; position: relative; background: #000; flex-shrink: 0; }
+    .v-playlist-thumb img { width: 100%; height: 100%; object-fit: cover; }
+    .v-play-mini-icon {
+      position: absolute;
+      bottom: 5px;
+      left: 5px;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.92);
+      color: #000;
+      font-size: 0.6rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+    }
+    .v-playlist-info { display: flex; flex-direction: column; gap: 3px; overflow: hidden; }
+    .v-now-playing-tag { font-size: 0.7rem; color: var(--accent-color); font-weight: 800; display: none; }
+    .v-playlist-item.active .v-now-playing-tag { display: block; }
+    .v-playlist-title { font-size: 0.85rem; font-weight: 700; color: #e2e8f0; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .v-playlist-sub { font-size: 0.72rem; color: #717b88; }
+
+    @media (max-width: 960px) { .video-showcase-grid { grid-template-columns: 1fr; } }
+
+    .pad-ranking-section { margin-top: 48px; }
+    .ranking-list { display: flex; flex-direction: column; gap: 14px; }
+    .ranking-item {
+      display: flex;
+      align-items: center;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      padding: 16px 20px;
+      cursor: pointer;
+      text-decoration: none;
+      color: inherit;
+      transition: transform 0.18s, border-color 0.18s, box-shadow 0.18s, background 0.18s;
+      gap: 16px;
+    }
+    .ranking-item:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent-color);
+      background: #20242f;
+      box-shadow: 0 6px 20px rgba(0, 255, 136, 0.1);
+    }
+    .rank-num {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: #252a36;
+      color: #94a3b8;
+      font-weight: 900;
+      font-size: 1.05rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .rank-num.rank-1 { background: linear-gradient(135deg, #ffd700, #ffaa00); color: #000; box-shadow: 0 0 12px rgba(255, 215, 0, 0.35); }
+    .rank-num.rank-2 { background: linear-gradient(135deg, #e2e8f0, #94a3b8); color: #000; }
+    .rank-num.rank-3 { background: linear-gradient(135deg, #f59e0b, #b45309); color: #fff; }
+
+    .rank-thumb-wrap {
+      width: 110px;
+      height: 74px;
+      border-radius: 10px;
+      padding: 4px 4px 0 4px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .rank-thumb-wrap.tier-purple { background: linear-gradient(180deg, var(--accent-purple) 60%, #11141a 60%); }
+    .rank-thumb-wrap.tier-green { background: linear-gradient(180deg, var(--accent-green) 60%, #11141a 60%); }
+    .rank-thumb-wrap.tier-yellow { background: linear-gradient(180deg, var(--accent-yellow) 60%, #11141a 60%); }
+    .rank-thumb-wrap.tier-red { background: linear-gradient(180deg, var(--accent-red) 60%, #11141a 60%); }
+
+    .rank-thumb {
+      width: 100%;
+      height: 100%;
+      background: #11141a;
+      border-radius: 7px;
+      padding: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .rank-thumb img { max-width: 90%; max-height: 90%; object-fit: contain; }
+
+    .rank-name-col {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 5px;
+      width: 210px;
+      flex-shrink: 0;
+      min-width: 0;
+    }
+    .rank-top-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .rank-title { font-size: 1.1rem; font-weight: 800; color: #fff; word-break: keep-all; }
+    .rank-sub-meta {
+      font-size: 0.76rem;
+      color: var(--accent-color);
+      font-weight: 700;
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .rank-intro-box {
+      background: #14171f;
+      border: 1px solid #252936;
+      border-radius: 8px;
+      padding: 10px 14px;
+      font-size: 0.85rem;
+      color: #d1d5db;
+      line-height: 1.45;
+      display: -webkit-box;
+      -webkit-line-clamp: 1;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: normal;
+      flex: 1;
+      min-width: 0;
+    }
+
+    .ranking-pagination {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 8px;
+      margin-top: 22px;
+      flex-wrap: wrap;
+    }
+    .rank-page-btn {
+      min-width: 38px;
+      height: 38px;
+      padding: 0 12px;
+      border-radius: 8px;
+      border: 1px solid var(--card-border);
+      background: #1a1d24;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.2s;
+    }
+    .rank-page-btn:hover {
+      border-color: var(--accent-color);
+      color: #fff;
+      background: #222733;
+    }
+    .rank-page-btn.active {
+      background: var(--accent-color);
+      color: #0b0d11;
+      border-color: var(--accent-color);
+      box-shadow: 0 0 12px rgba(0, 255, 136, 0.25);
+    }
+
+    @media (max-width: 900px) {
+      .ranking-item { flex-wrap: wrap; gap: 12px; }
+      .rank-name-col { width: auto; flex: 1; min-width: 140px; }
+      .rank-intro-box { width: 100%; flex: 0 0 100%; }
+    }
+
+    /* 상세 페이지 공용 스타일 (build.js가 생성하는 개별 페이지에서 사용) */
+    .detail-view-container {
+      background: #161920;
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-top: 10px;
+    }
+    .back-btn {
+      background: #232732;
+      border: 1px solid #3b4252;
+      color: #fff;
+      padding: 8px 18px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+    .back-btn:hover { background: var(--accent-color); color: #0b0d11; }
+    .detail-view-header { border-bottom: 1px solid var(--card-border); padding-bottom: 16px; margin-bottom: 20px; }
+    .detail-view-header h2 { font-size: 1.6rem; font-weight: 800; color: #fff; margin-top: 6px; }
+    .detail-view-header p { color: var(--text-muted); font-size: 0.9rem; }
+
+    .tactics-img-tabs {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      border-bottom: 1px solid var(--card-border);
+      padding-bottom: 10px;
+      margin-bottom: 14px;
+    }
+    .tactics-img-tab-btn {
+      background: #232732;
+      border: none;
+      color: var(--text-muted);
+      padding: 9px 16px;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .tactics-img-tab-btn:hover { color: #fff; background: #2c3240; }
+    .tactics-img-tab-btn.active { background: var(--accent-color); color: #000; }
+    .view-display-img {
+      width: 100%;
+      max-height: 480px;
+      object-fit: contain;
+      background: #0d0f14;
+      border-radius: 12px;
+      border: 1px solid var(--card-border);
+      cursor: zoom-in;
+      padding: 10px;
+      margin-bottom: 20px;
+    }
+    .detail-section { background: #1c202a; padding: 18px; border-radius: 10px; border: 1px solid #282d3b; margin-bottom: 18px; }
+    .detail-section h4 { font-size: 0.98rem; color: var(--accent-color); margin-bottom: 12px; display: flex; align-items: center; gap: 6px; }
+    .detail-section p { font-size: 0.92rem; color: #d1d5db; line-height: 1.65; white-space: pre-wrap; }
+
+    .dual-dashboard { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 20px; }
+    .dash-box {
+      background: linear-gradient(135deg, #131722 0%, #1c2230 100%);
+      border: 1px solid #2d3648;
+      border-radius: 12px;
+      padding: 16px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .dash-box.user-box { border-color: rgba(255, 187, 0, 0.3); background: linear-gradient(135deg, #18161f 0%, #24202d 100%); }
+    .dash-box-label { font-size: 0.85rem; font-weight: 800; margin-bottom: 4px; }
+    .dash-box-label.lj { color: var(--accent-blue); }
+    .dash-box-label.user { color: var(--accent-gold); }
+    .dash-box-val-row { display: flex; align-items: baseline; gap: 6px; }
+    .dash-big-num { font-size: 2.6rem; font-weight: 900; line-height: 1; }
+    .dash-big-num.lj { color: var(--accent-color); }
+    .dash-big-num.user { color: var(--accent-gold); }
+    .dash-max-num { font-size: 1rem; color: #717b88; font-weight: 700; }
+    .dash-sub-text { font-size: 0.75rem; color: var(--text-muted); margin-top: 6px; }
+
+    .yt-thumb-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--card-border);
+      background: #0d0f14;
+      cursor: pointer;
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .yt-thumb-img { width: 100%; height: 100%; object-fit: cover; }
+    .yt-thumb-wrap.no-video .yt-thumb-img { object-fit: contain; padding: 16px; }
+    .yt-play-btn {
+      position: absolute;
+      top: 50%; left: 50%; transform: translate(-50%, -50%);
+      width: 76px; height: 76px; background: rgba(255, 0, 0, 0.88);
+      border: 3px solid #fff; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center; pointer-events: none;
+    }
+    .yt-play-btn::after {
+      content: ""; border-top: 13px solid transparent; border-bottom: 13px solid transparent; border-left: 22px solid #fff; margin-left: 4px;
+    }
+    .pad-photo-badge {
+      position: absolute;
+      bottom: 12px;
+      right: 12px;
+      background: rgba(0, 0, 0, 0.75);
+      color: #fff;
+      font-size: 0.75rem;
+      padding: 4px 8px;
+      border-radius: 4px;
+      pointer-events: none;
+    }
+
+    .bench-img-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-top: 8px;
+    }
+    .bench-img-item {
+      background: #12151c;
+      border: 1px solid #282d3b;
+      border-radius: 8px;
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      cursor: zoom-in;
+    }
+    .bench-img-label {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+      font-weight: 700;
+    }
+    .bench-img-item img {
+      max-width: 100%;
+      max-height: 240px;
+      object-fit: contain;
+      border-radius: 6px;
+    }
+    @media (max-width: 720px) {
+      .bench-img-grid { grid-template-columns: 1fr; }
+    }
+
+    .tier-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; background: #14171f; border-radius: 10px; padding: 12px; margin-bottom: 20px; }
+    .tier-item { display: flex; flex-direction: column; align-items: center; background: #1c202a; border-radius: 8px; padding: 10px 4px; }
+    .tier-label { font-size: 0.76rem; color: var(--text-muted); font-weight: 600; margin-bottom: 4px; }
+    .tier-value { font-size: 1.45rem; font-weight: 900; }
+    .tier-s { color: var(--accent-purple); }
+    .tier-a { color: var(--accent-color); }
+    .tier-b { color: var(--accent-gold); }
+    .tier-c { color: var(--accent-orange); }
+    .tier-f { color: var(--accent-red); }
+
+    .specs-tri-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; background: #14171f; border-radius: 10px; padding: 18px; font-size: 0.88rem; }
+    .spec-col { display: flex; flex-direction: column; gap: 8px; }
+    .spec-row { display: flex; justify-content: space-between; border-bottom: 1px solid #232732; padding-bottom: 5px; }
+    .spec-row span:first-child { color: var(--text-muted); }
+    .spec-row span:last-child { color: #fff; font-weight: 700; }
+    @media (max-width: 760px) {
+      .tier-grid { grid-template-columns: repeat(3, 1fr); }
+      .specs-tri-grid { grid-template-columns: 1fr; }
+    }
+
+    .bench-table { width: 100%; border-collapse: collapse; font-size: 0.88rem; margin-top: 6px; }
+    .bench-table th, .bench-table td { padding: 10px 12px; border: 1px solid #2d3342; text-align: left; }
+    .bench-table th { background: #232834; color: var(--text-muted); }
+    .bench-table td { background: #181c25; }
+
+    .cross-link-badge {
+      display: inline-flex; align-items: center; gap: 6px; background: rgba(0, 180, 216, 0.15); color: var(--accent-blue); border: 1px solid rgba(0, 180, 216, 0.4); padding: 7px 16px; border-radius: 8px; font-weight: 700; cursor: pointer;
+    }
+    .player-tag-list { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+    .player-tag { background: #232834; color: #fff; border: 1px solid #3b4252; padding: 5px 12px; border-radius: 6px; font-size: 0.85rem; cursor: pointer; }
+    .detail-footer-btn { display: inline-flex; align-items: center; justify-content: center; padding: 14px 20px; color: #fff; text-decoration: none; font-weight: 700; border-radius: 8px; width: 100%; }
+
+    .user-review-box { background: #12141a; border: 1px solid #282d3b; border-radius: 10px; padding: 16px; }
+    .review-form { display: flex; flex-direction: column; gap: 8px; margin-bottom: 14px; }
+    .review-input-row { display: flex; gap: 8px; }
+    .review-nick-input { width: 140px; padding: 8px 12px; background: #1c202a; border: 1px solid #2d3342; border-radius: 6px; color: #fff; outline: none; }
+    .review-score-select { width: 100px; padding: 8px 10px; background: #1c202a; border: 1px solid #2d3342; border-radius: 6px; color: #ffbb00; font-weight: 700; }
+    .review-text-input { flex: 1; padding: 8px 12px; background: #1c202a; border: 1px solid #2d3342; border-radius: 6px; color: #fff; outline: none; }
+    .review-submit-btn { background: var(--accent-color); color: #0b0d11; border: none; padding: 8px 18px; border-radius: 6px; font-weight: 700; cursor: pointer; }
+    .comment-list { display: flex; flex-direction: column; gap: 8px; max-height: 260px; overflow-y: auto; }
+    .comment-item { background: #191c24; padding: 10px 12px; border-radius: 6px; border-left: 3px solid var(--accent-color); font-size: 0.85rem; }
+    .comment-top { display: flex; justify-content: space-between; margin-bottom: 4px; }
+    .comment-author { font-weight: 700; color: #fff; }
+    .comment-score { color: #ffbb00; font-weight: 700; }
+    .comment-body { color: #c9d1d9; }
+
+    .editorial-guide-section {
+      margin-top: 56px;
+      background: #141720;
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      padding: 28px;
+    }
+    .editorial-guide-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px;
+      margin-top: 16px;
+    }
+    .editorial-card {
+      background: #1a1e29;
+      border: 1px solid #282e3d;
+      border-radius: 10px;
+      padding: 20px;
+    }
+    .editorial-card h3 {
+      font-size: 1.05rem;
+      color: var(--accent-color);
+      margin-bottom: 10px;
+      font-weight: 800;
+    }
+    .editorial-card p {
+      font-size: 0.88rem;
+      color: #cbd5e1;
+      line-height: 1.7;
+      margin-bottom: 10px;
+    }
+    @media (max-width: 860px) {
+      .editorial-guide-grid { grid-template-columns: 1fr; }
+    }
+
+    #imageModal {
+      display: none; position: fixed; z-index: 99999; left: 0; top: 0; width: 100vw; height: 100vh; background: rgba(5, 7, 10, 0.92); justify-content: center; align-items: center; cursor: zoom-out;
+    }
+    #modalImg { max-width: 94vw; max-height: 90vh; border-radius: 8px; object-fit: contain; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <div class="header-left">
+        <a href="/" class="brand-link" title="Home" onclick="handleBrandClick(event)">
+          <img src="/logo.png" alt="WISEPLAY" class="brand-logo" onerror="this.style.display='none'">
+        </a>
+
+        <nav class="nav-tabs">
+          <div class="nav-item">
+            <button type="button" class="tab-btn" id="tabNavTactics" onclick="switchTab('tactics')">Tactics (전술 DB) ▾</button>
+            <div class="dropdown-menu">
+              <a class="dropdown-item" onclick="changeSort('tactics', 'all')" id="sort-t-all">🔄 전체 / 최신순</a>
+              <a class="dropdown-item" onclick="changeSort('tactics', 'wise')" id="sort-t-wise">👑 와이즈 픽 (추천순)</a>
+              <a class="dropdown-item" onclick="changeSort('tactics', 'user')" id="sort-t-user">⭐ 유저 픽 (평점순)</a>
+              <a class="dropdown-item" onclick="changeSort('tactics', 'hot')" id="sort-t-hot">🔥 인기 전술 (댓글순)</a>
+            </div>
+          </div>
+
+          <div class="nav-item">
+            <button type="button" class="tab-btn active" id="tabNavPads" onclick="switchTab('pads')">Controller (패드 벤치마크) ▾</button>
+            <div class="dropdown-menu">
+              <a class="dropdown-item" onclick="changeSort('pads', 'all')" id="sort-p-all">🔄 전체 / 최신순</a>
+              <a class="dropdown-item" onclick="changeSort('pads', 'wise')" id="sort-p-wise">👑 와이즈 픽 (점수순)</a>
+              <a class="dropdown-item" onclick="changeSort('pads', 'user')" id="sort-p-user">⭐ 유저 픽 (평점순)</a>
+              <a class="dropdown-item" onclick="changeSort('pads', 'hot')" id="sort-p-hot">🔥 인기 패드 (댓글순)</a>
+            </div>
+          </div>
+
+          <div class="nav-item">
+            <a href="/meta" class="tab-btn meta-btn" id="tabNavMeta">🔥 Daily Meta</a>
+          </div>
+        </nav>
+      </div>
+
+      <div class="header-right">
+        <div class="search-box" id="controlsBar" style="display:none;">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="searchInput" placeholder="선수명, 포메이션, 사용 패드 검색..." oninput="handleSearch()">
+        </div>
+
+        <div class="lang-selector-wrap">
+          <button type="button" class="lang-btn active" id="btn-lang-ko" onclick="setLang('ko')">🇰🇷 KO</button>
+          <button type="button" class="lang-btn" id="btn-lang-en" onclick="setLang('en')">🇺🇸 EN</button>
+          <button type="button" class="lang-btn" id="btn-lang-vi" onclick="setLang('vi')">🇻🇳 VI</button>
+          <button type="button" class="lang-btn" id="btn-lang-th" onclick="setLang('th')">🇹🇭 TH</button>
+        </div>
+
+        <a href="/about.html" class="contact-top-btn" id="topContactBtn">
+          ✉️ <span class="t-contact-text">비즈니스 문의</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="detail-view-pads" class="detail-view-container" style="display:block;">
+      <a href="/#controller" class="back-btn" style="text-decoration:none;">&larr; <span class="t-back-btn">목록으로 돌아가기</span></a>
+
+      <div class="detail-view-header">
+        <span class="card-badge" style="background:rgba(0,180,216,0.2); color:var(--accent-blue);">BENCHMARK &amp; USER REVIEW</span>
+        <h2 id="viewPadName">Beitong Kunpeng 70</h2>
+        <p id="viewPadSub">스틱 방식: CAPACITIVE | 키매핑: O | 매크로: O</p>
+      </div>
+
+      <div class="dual-dashboard" style="grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));">
+        <div class="dash-box">
+          <span class="dash-box-label lj">🟥 META SCORE</span>
+          <div class="dash-box-val-row">
+            <span class="dash-big-num lj" id="viewPadScoreVal">88</span>
+            <span class="dash-max-num">/ 100</span>
+          </div>
+          <span class="dash-sub-text" id="t-dash-sub1">폴링/레이턴시 실측 종합 벤치</span>
+        </div>
+
+        <div class="dash-box user-box" id="userRatingBox" style="display:none;">
+          <span class="dash-box-label user">USER'S RATING</span>
+          <div class="dash-box-val-row">
+            <span class="dash-big-num user" id="viewPadUserScoreVal"></span>
+            <span class="dash-max-num">/ 5.0</span>
+          </div>
+          <span class="dash-sub-text" id="viewPadUserCountText"></span>
+        </div>
+      </div>
+
+      <div class="yt-thumb-wrap " id="viewPadYtWrap" onclick="openPadVideo()">
+        <img id="viewPadImg" class="yt-thumb-img" src="https://img.youtube.com/vi/TR0Gt4PqcSk/hqdefault.jpg" alt="Beitong Kunpeng 70 벤치마크 이미지" onerror="this.src='/logo.png'">
+        <div class="yt-play-btn" id="viewPadPlayBtn"></div>
+      </div>
+
+      
+      <div class="tier-grid" id="viewTierGrid">
+        <div class="tier-item"><span class="tier-label">스틱</span><span class="tier-value tier-s">S</span></div><div class="tier-item"><span class="tier-label">버튼</span><span class="tier-value tier-s">S</span></div><div class="tier-item"><span class="tier-label">D패드</span><span class="tier-value tier-a">A</span></div><div class="tier-item"><span class="tier-label">범퍼</span><span class="tier-value tier-a">A</span></div><div class="tier-item"><span class="tier-label">트리거</span><span class="tier-value tier-s">S</span></div><div class="tier-item"><span class="tier-label">백버튼</span><span class="tier-value tier-b">B</span></div><div class="tier-item"><span class="tier-label">내구성</span><span class="tier-value tier-a">A</span></div><div class="tier-item"><span class="tier-label">그립감</span><span class="tier-value tier-a">A</span></div><div class="tier-item"><span class="tier-label">자이로</span><span class="tier-value tier-c">C</span></div><div class="tier-item"><span class="tier-label">진동</span><span class="tier-value tier-a">A</span></div><div class="tier-item"><span class="tier-label">인풋랙</span><span class="tier-value tier-b">B</span></div><div class="tier-item"><span class="tier-label">가격</span><span class="tier-value tier-b">B</span></div>
+      </div>
+      
+      <div class="detail-section">
+        <h4>📊 특성 / 스펙</h4>
+        <div class="specs-tri-grid">
+          <div class="spec-col">
+            <div class="spec-row"><span>스틱</span><span>CAPACITIVE</span></div>
+            <div class="spec-row"><span>버튼</span><span>마이크로 스위치</span></div>
+            <div class="spec-row"><span>트리거</span><span>아날로그 / 디지털</span></div>
+            <div class="spec-row"><span>D패드</span><span>택타일</span></div>
+            <div class="spec-row"><span>범퍼</span><span>택타일</span></div>
+            <div class="spec-row"><span>백버튼</span><span>택타일</span></div>
+          </div>
+          <div class="spec-col">
+            <div class="spec-row"><span>그립 진동</span><span>ERM</span></div>
+            <div class="spec-row"><span>트리거 진동</span><span>어댑티브</span></div>
+            <div class="spec-row"><span>추가 범퍼</span><span>마이크로 스위치</span></div>
+            <div class="spec-row"><span>백버튼 수</span><span>4개</span></div>
+            <div class="spec-row"><span>오디오 잭</span><span>없음</span></div>
+            <div class="spec-row"><span>스틱 장력 조절</span><span>있음</span></div>
+          </div>
+          <div class="spec-col">
+            <div class="spec-row"><span>PC 앱</span><span>있음</span></div>
+            <div class="spec-row"><span>충전독</span><span>있음</span></div>
+            <div class="spec-row"><span>매크로</span><span>있음</span></div>
+            <div class="spec-row"><span>스위치 호환</span><span>가능</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="detail-section" id="viewPadIntroSection">
+        <h4 id="t-pad-intro-title">📝 패드 실측 분석 및 소개</h4>
+        <p id="viewPadIntroText" style="white-space:pre-line;">기능 원탑과 1.5ms 광축 버튼, 그러나 스틱 지연율이 남긴 숙제… 베이통 &#39;쿵펑 70&#39; 심층 분석
+중국 전통의 게임패드 명가 베이통(BEITONG)이 차세대 플래그십 라인업의 정점을 찍는 신작 &#39;쿵펑 70(Kunpeng 70)&#39;을 선보였다. 2,000Hz 폴링레이트와 정전식 스틱(JL16 추정), 30~100gf 무단 물리 장력 조절 노브, 각도 가변식 후면 백버튼, 그리고 게임 도중 설정을 즉시 오버레이로 호출하는 온보드 AI 어시스턴트 기능까지 탑재하며 현존 서드파티 중 가장 압도적인 기능성을 집약했다.
+
+하드웨어 입력 완성도는 최상위권에 포진했다. 60gf의 초경량 옵티컬(광축) 마이크로 스위치를 탑재해 유선 연결 시 액션 버튼 인풋렉 1.5ms(동글 4.43ms)라는 경이로운 반응 속도를 기록했다. 정전식 센서 기반 스틱은 실측 해상도 3,600~4,000대에 달하는 방대한 입력 데이터와 0.1% 수준의 완벽한 서클 에러를 보여준다. 특히 플라이디지 아펙스 4를 정조준한 어댑티브 임펄스 트리거와 부드러운 댐퍼 마감, 프로필 버튼 3초 홀드로 전환되는 인게임 마우스 조작 모드 등 게이머 편의성에 아낌없이 투자했다.
+
+그러나 스틱 입력 지연율(인풋렉)에서 명확한 타협점을 드러냈다. 유선 기준 스틱 인풋렉이 12.42ms(동글 14.86ms)에 머물며, 1.5ms의 버튼 반응 속도 대비 다소 평이한 수준을 기록했다. 324g에 달하는 묵직한 하우징 무게와 스틱 장력을 최대로 조였을 때 발생하는 L3/R3 클릭 압력 증가, 그리고 닌텐도 스위치 환경에서의 원격 깨우기 미지원 등은 구매 전 반드시 짚고 넘어가야 할 요소다.</p>
+      </div>
+
+      
+
+      <div class="detail-section">
+        <h4 id="t-bench-table-title">📊 3대 연결 모드 정밀 벤치마크</h4>
+        <div style="overflow-x:auto;">
+          <table class="bench-table">
+            <thead>
+              <tr>
+                <th id="th-mode">연결 방식</th>
+                <th id="th-poll">폴링레이트 (Hz)</th>
+                <th id="th-slat">스틱 레이턴시 (ms)</th>
+                <th id="th-blat">버튼 레이턴시 (ms)</th>
+              </tr>
+            </thead>
+            <tbody id="benchTableBody">
+          <tr>
+            <td><b>유선 (Wired)</b></td>
+            <td>2000 Hz</td>
+            <td>12.4 ms</td>
+            <td>1.55 ms</td>
+          </tr>
+          <tr>
+            <td><b>동글 (Dongle)</b></td>
+            <td>2000 Hz</td>
+            <td>14.9 ms</td>
+            <td>4.43 ms</td>
+          </tr>
+          <tr>
+            <td><b>블루투스 (BT)</b></td>
+            <td>250 Hz</td>
+            <td>17.2 ms</td>
+            <td>11.9 ms</td>
+          </tr></tbody>
+          </table>
+        </div>
+      </div>
+
+      
+
+      <div class="detail-section">
+        <h4 id="t-pros-cons-title">⚖️ 실측 기반 핵심 장단점 (Pros &amp; Cons)</h4>
+        <p style="white-space:pre-line;"><b style="color:var(--accent-color);" id="t-pros-label">[장점]</b> <span id="viewPadPros">1.5ms 초고속 옵티컬(광축) 액션 버튼: 60gf 초경량 키압과 광축 스위치를 결합해 유선 1.5ms, 동글 4.43ms의 압도적인 버튼 반응 속도 달성
+정전식 센서 기반 4,000대 고해상도 스틱: 3,600~4,000대의 방대한 해상도와 0.1% 서클 에러로 초정밀 에이밍 궤적 구현
+물리 장력 조절 &amp; 각도 가변형 4구 백버튼: 30~100gf 스틱 텐션 노브 탑재 및 하단 백버튼의 각도를 사용자 손가락 길이에 맞게 조절 가능
+어댑티브 트리거 &amp; 숏 스트로크 락: 레이싱/슈팅 피드백을 전달하는 트리거 진동과 기계식 클릭 락(헤어 트리거) 동시 지원
+온게임 HUD AI 어시스턴트 &amp; 마우스 모드: 소프트웨어 창을 띄울 필요 없이 인게임 오버레이로 즉각 세팅 변경 가능 및 마우스 포인터 제어 지원
+레트로 피드백 텍타일 D-패드: 두터운 실리콘 레이어를 덧대어 2000년대 피쳐폰 키패드를 연상시키는 명확하고 쫀득한 십자키 손맛</span></p>
+        <p style="margin-top:10px; white-space:pre-line;"><b style="color:#ff6b6b;" id="t-cons-label">[단점]</b> <span id="viewPadCons">스틱 인풋렉의 아쉬움(12~14ms): 버튼 인풋렉(1.5ms) 대비 스틱 지연율이 12.42ms(동글 14.86ms)로 측정되어 초저지연을 요하는 프로급 FPS에는 평이함
+324g의 묵직한 하우징 중량: 모터와 부품 집약으로 인해 300g을 훌쩍 넘겨 장시간 플레이 시 손목 피로 누적 가능성
+최대 장력 시 L3/R3 클릭 간섭: 스틱 텐션을 최대로 조일 경우 아날로그 스틱 수직 클릭 압력이 과도하게 뻑뻑해지는 구조적 한계
+스위치 2 깨우기 미지원: 닌텐도 스위치 플랫폼 연결은 지원하나 콘솔 원격 웨이크업 기능 누락
+글로벌 소프트웨어 최적화 부족: 초기 전용 PC 앱이 중국어 위주로 구성되어 접근성이 낮음</span></p>
+      </div>
+
+      <div class="detail-section" style="margin-bottom:0;">
+        <h4 id="t-review-sec-title2">🎮 유저 실사용 평점 &amp; 리뷰 작성</h4>
+        <div class="user-review-box">
+          <div class="review-form">
+            <div class="review-input-row">
+              <input type="text" id="pReviewNick" class="review-nick-input" placeholder="닉네임">
+              <select id="pReviewScore" class="review-score-select">
+                <option value="5">★ 5</option>
+                <option value="4">★ 4</option>
+                <option value="3">★ 3</option>
+                <option value="2">★ 2</option>
+                <option value="1">★ 1</option>
+              </select>
+            </div>
+            <div style="display:flex; gap:8px;">
+              <input type="text" id="pReviewText" class="review-text-input" placeholder="그립감, 십자키, 스틱 텐션 실사용 후기...">
+              <button type="button" class="review-submit-btn" onclick="submitReview()" id="t-review-submit-btn2">등록</button>
+            </div>
+          </div>
+
+          <div class="comment-list" id="padCommentList"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+<footer style="max-width: 1200px; margin: 40px auto 0; padding: 24px 16px; border-top: 1px solid var(--card-border); text-align: center; font-size: 0.85rem; color: var(--text-muted);">
+    <p style="margin-bottom: 8px;">WISEPLAY &copy; 2026 즐인권(FIFA CAMPER) X LJ Lee. All rights reserved.</p>
+    <p style="display: flex; justify-content: center; gap: 16px; flex-wrap: wrap;">
+      <a href="/about.html" style="color: var(--text-muted); text-decoration: none; font-weight: 600;">서비스 소개 및 문의 (About &amp; Contact)</a>
+      <span style="color: var(--card-border);">|</span>
+      <a href="/privacy.html" style="color: var(--accent-color); text-decoration: none; font-weight: 600;">개인정보처리방침 (Privacy Policy)</a>
+    </p>
+  </footer>
+
+  <div id="imageModal" onclick="closeLightbox(event)">
+    <img id="modalImg" alt="Enlarged">
+  </div>
+
+  <script>
+    const SUPABASE_URL = "https://trmehqsfopordjohslul.supabase.co";
+    const SUPABASE_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InRybWVocXNmb3BvcmRqb2hzbHVsIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTA1NjE0NjIsImV4cCI6MjEwNjEzNzQ2Mn0.Bu6o8I2OvgOSit2BJcOpPj14SX4EiTH9AJnCToXKvOU";
+    const PAD_DATA = {"padName":"Beitong Kunpeng 70","ytUrl":"https://youtu.be/TR0Gt4PqcSk","intro":"기능 원탑과 1.5ms 광축 버튼, 그러나 스틱 지연율이 남긴 숙제… 베이통 '쿵펑 70' 심층 분석\n중국 전통의 게임패드 명가 베이통(BEITONG)이 차세대 플래그십 라인업의 정점을 찍는 신작 '쿵펑 70(Kunpeng 70)'을 선보였다. 2,000Hz 폴링레이트와 정전식 스틱(JL16 추정), 30~100gf 무단 물리 장력 조절 노브, 각도 가변식 후면 백버튼, 그리고 게임 도중 설정을 즉시 오버레이로 호출하는 온보드 AI 어시스턴트 기능까지 탑재하며 현존 서드파티 중 가장 압도적인 기능성을 집약했다.\n\n하드웨어 입력 완성도는 최상위권에 포진했다. 60gf의 초경량 옵티컬(광축) 마이크로 스위치를 탑재해 유선 연결 시 액션 버튼 인풋렉 1.5ms(동글 4.43ms)라는 경이로운 반응 속도를 기록했다. 정전식 센서 기반 스틱은 실측 해상도 3,600~4,000대에 달하는 방대한 입력 데이터와 0.1% 수준의 완벽한 서클 에러를 보여준다. 특히 플라이디지 아펙스 4를 정조준한 어댑티브 임펄스 트리거와 부드러운 댐퍼 마감, 프로필 버튼 3초 홀드로 전환되는 인게임 마우스 조작 모드 등 게이머 편의성에 아낌없이 투자했다.\n\n그러나 스틱 입력 지연율(인풋렉)에서 명확한 타협점을 드러냈다. 유선 기준 스틱 인풋렉이 12.42ms(동글 14.86ms)에 머물며, 1.5ms의 버튼 반응 속도 대비 다소 평이한 수준을 기록했다. 324g에 달하는 묵직한 하우징 무게와 스틱 장력을 최대로 조였을 때 발생하는 L3/R3 클릭 압력 증가, 그리고 닌텐도 스위치 환경에서의 원격 깨우기 미지원 등은 구매 전 반드시 짚고 넘어가야 할 요소다.","pros":"1.5ms 초고속 옵티컬(광축) 액션 버튼: 60gf 초경량 키압과 광축 스위치를 결합해 유선 1.5ms, 동글 4.43ms의 압도적인 버튼 반응 속도 달성\n정전식 센서 기반 4,000대 고해상도 스틱: 3,600~4,000대의 방대한 해상도와 0.1% 서클 에러로 초정밀 에이밍 궤적 구현\n물리 장력 조절 \u0026 각도 가변형 4구 백버튼: 30~100gf 스틱 텐션 노브 탑재 및 하단 백버튼의 각도를 사용자 손가락 길이에 맞게 조절 가능\n어댑티브 트리거 \u0026 숏 스트로크 락: 레이싱/슈팅 피드백을 전달하는 트리거 진동과 기계식 클릭 락(헤어 트리거) 동시 지원\n온게임 HUD AI 어시스턴트 \u0026 마우스 모드: 소프트웨어 창을 띄울 필요 없이 인게임 오버레이로 즉각 세팅 변경 가능 및 마우스 포인터 제어 지원\n레트로 피드백 텍타일 D-패드: 두터운 실리콘 레이어를 덧대어 2000년대 피쳐폰 키패드를 연상시키는 명확하고 쫀득한 십자키 손맛","cons":"스틱 인풋렉의 아쉬움(12~14ms): 버튼 인풋렉(1.5ms) 대비 스틱 지연율이 12.42ms(동글 14.86ms)로 측정되어 초저지연을 요하는 프로급 FPS에는 평이함\n324g의 묵직한 하우징 중량: 모터와 부품 집약으로 인해 300g을 훌쩍 넘겨 장시간 플레이 시 손목 피로 누적 가능성\n최대 장력 시 L3/R3 클릭 간섭: 스틱 텐션을 최대로 조일 경우 아날로그 스틱 수직 클릭 압력이 과도하게 뻑뻑해지는 구조적 한계\n스위치 2 깨우기 미지원: 닌텐도 스위치 플랫폼 연결은 지원하나 콘솔 원격 웨이크업 기능 누락\n글로벌 소프트웨어 최적화 부족: 초기 전용 PC 앱이 중국어 위주로 구성되어 접근성이 낮음"};
+    let currentLang = 'ko';
+    try { currentLang = localStorage.getItem('wiseplay_lang') || 'ko'; } catch (e) {}
+    const translationCache = {};
+
+    const I18N = {
+      ko: {
+        contactText: "비즈니스 문의", navTactics: "Tactics (전술 DB) ▾", navController: "Controller (패드 벤치마크) ▾", navMeta: "🔥 Daily Meta",
+        backBtn: "목록으로 돌아가기", dashSub1: "폴링/레이턴시 실측 종합 벤치", padIntroTitle: "📝 패드 실측 분석 및 소개",
+        padUsersTitle: "🏆 이 패드를 사용하는 선수 / 프로게이머", benchTitle: "📊 3대 연결 모드 정밀 벤치마크",
+        thMode: "연결 방식", thPoll: "폴링레이트 (Hz)", thSlat: "스틱 레이턴시 (ms)", thBlat: "버튼 레이턴시 (ms)",
+        prosConsTitle: "⚖️ 실측 기반 핵심 장단점 (Pros & Cons)", prosLabel: "[장점]", consLabel: "[단점]",
+        reviewSecTitle: "🎮 유저 실사용 평점 & 리뷰 작성", submitBtn: "등록"
+      },
+      en: {
+        contactText: "Contact & Partnership", navTactics: "Tactics DB ▾", navController: "Controller Benchmarks ▾", navMeta: "🔥 Daily Meta",
+        backBtn: "Back to List", dashSub1: "Measured Polling & Latency Composite Bench", padIntroTitle: "📝 Controller Review & Analysis",
+        padUsersTitle: "🏆 Pro Players Using This Pad", benchTitle: "📊 3-Mode Latency Benchmark",
+        thMode: "Connection", thPoll: "Polling (Hz)", thSlat: "Stick Latency (ms)", thBlat: "Button Latency (ms)",
+        prosConsTitle: "⚖️ Benchmark Pros & Cons", prosLabel: "[Pros]", consLabel: "[Cons]",
+        reviewSecTitle: "🎮 User Ratings & Practical Reviews", submitBtn: "Post"
+      },
+      vi: {
+        contactText: "Liên hệ hợp tác", navTactics: "Chiến thuật (DB) ▾", navController: "Tay cầm (Benchmark) ▾", navMeta: "🔥 Daily Meta",
+        backBtn: "Quay lại danh sách", dashSub1: "Điểm chuẩn đo đạc Polling & Độ trễ", padIntroTitle: "📝 Đánh Giá & Giới Thiệu Tay Cầm",
+        padUsersTitle: "🏆 Tuyển Thủ Chuyên Nghiệp Dùng Tay Cầm Này", benchTitle: "📊 Đo Đạc 3 Chế Độ Kết Nối",
+        thMode: "Kết nối", thPoll: "Polling (Hz)", thSlat: "Độ trễ cần (ms)", thBlat: "Độ trễ nút (ms)",
+        prosConsTitle: "⚖️ Ưu & Nhược Điểm Thực Đo", prosLabel: "[Ưu điểm]", consLabel: "[Nhược điểm]",
+        reviewSecTitle: "🎮 Đánh Giá Thực Tế Từ Người Dùng", submitBtn: "Gửi"
+      },
+      th: {
+        contactText: "ติดต่อธุรกิจ", navTactics: "แผนการเล่น (DB) ▾", navController: "จอยคอนโทรลเลอร์ (Benchmark) ▾", navMeta: "🔥 Daily Meta",
+        backBtn: "กลับสู่หน้ารายการ", dashSub1: "คะแนนทดสอบ Polling Rate และ Latency ตัวจริง", padIntroTitle: "📝 รีวิวและวิเคราะห์จอยคอนโทรลเลอร์",
+        padUsersTitle: "🏆 นักแข่งมืออาชีพที่ใช้จอยรุ่นนี้", benchTitle: "📊 ผลทดสอบความเร็ว 3 โหมดการเชื่อมต่อ",
+        thMode: "การเชื่อมต่อ", thPoll: "Polling (Hz)", thSlat: "ดีเลย์แกนอนาล็อก (ms)", thBlat: "ดีเลย์ปุ่มกด (ms)",
+        prosConsTitle: "⚖️ จุดเด่นและข้อเสียจากการทดสอบจริง", prosLabel: "[จุดเด่น]", consLabel: "[ข้อเสีย]",
+        reviewSecTitle: "🎮 ความคิดเห็นและรีวิวจากผู้ใช้จริง", submitBtn: "ส่งความคิดเห็น"
+      }
+    };
+
+    function escapeReview(str) {
+      if (!str) return '';
+      return String(str).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+    }
+
+    function handleBrandClick(e) { e.preventDefault(); window.location.href = '/'; }
+    function switchTab(tab) { window.location.href = tab === 'pads' ? '/#controller' : '/#tactics'; }
+    function changeSort(tab, mode) { window.location.href = tab === 'pads' ? '/#controller' : '/#tactics'; }
+
+    function openPadVideo() {
+      if (PAD_DATA.ytUrl && PAD_DATA.ytUrl.trim() !== '' && PAD_DATA.ytUrl.trim() !== '-') {
+        window.open(PAD_DATA.ytUrl.trim(), '_blank');
+      } else {
+        const img = document.getElementById('viewPadImg');
+        if (img && img.src && !img.src.endsWith('/logo.png')) openLightbox(img.src);
+      }
+    }
+
+    function openLightbox(src) {
+      if (!src || src.endsWith('/logo.png')) return;
+      const modal = document.getElementById('imageModal');
+      const modalImg = document.getElementById('modalImg');
+      if (modal && modalImg) { modalImg.src = src; modal.style.display = 'flex'; }
+    }
+    function closeLightbox() { const modal = document.getElementById('imageModal'); if (modal) modal.style.display = 'none'; }
+    document.addEventListener('keydown', function(e) { if (e.key === 'Escape') closeLightbox(); });
+
+    async function translateDynamicText(text, targetLang) {
+      if (!text || targetLang === 'ko') return text;
+      const cacheKey = targetLang + '_' + text;
+      if (translationCache[cacheKey]) return translationCache[cacheKey];
+      try {
+        const res = await fetch('https://translate.googleapis.com/translate_a/single?client=gtx&sl=ko&tl=' + targetLang + '&dt=t&q=' + encodeURIComponent(text));
+        const data = await res.json();
+        const translated = data[0].map(function(item) { return item[0]; }).join('');
+        translationCache[cacheKey] = translated;
+        return translated;
+      } catch (e) { return text; }
+    }
+
+    function applyLang() {
+      const t = I18N[currentLang] || I18N.ko;
+      document.querySelectorAll('.lang-btn').forEach(function(btn) {
+        btn.classList.toggle('active', btn.id === 'btn-lang-' + currentLang);
+      });
+      const setTxt = function(id, val) { const el = document.getElementById(id); if (el) el.innerText = val; };
+      const setCls = function(sel, val) { document.querySelectorAll(sel).forEach(function(el) { el.innerText = val; }); };
+      setCls('.t-contact-text', t.contactText);
+      setTxt('tabNavTactics', t.navTactics);
+      setTxt('tabNavPads', t.navController);
+      setTxt('tabNavMeta', t.navMeta);
+      setCls('.t-back-btn', t.backBtn);
+      setTxt('t-dash-sub1', t.dashSub1);
+      setTxt('t-pad-intro-title', t.padIntroTitle);
+      setTxt('t-pad-users-title', t.padUsersTitle);
+      setTxt('t-bench-table-title', t.benchTitle);
+      setTxt('th-mode', t.thMode);
+      setTxt('th-poll', t.thPoll);
+      setTxt('th-slat', t.thSlat);
+      setTxt('th-blat', t.thBlat);
+      setTxt('t-pros-cons-title', t.prosConsTitle);
+      setTxt('t-pros-label', t.prosLabel);
+      setTxt('t-cons-label', t.consLabel);
+      setTxt('t-review-sec-title2', t.reviewSecTitle);
+      setTxt('t-review-submit-btn2', t.submitBtn);
+
+      translateDynamicText(PAD_DATA.intro, currentLang).then(function(v) { const el = document.getElementById('viewPadIntroText'); if (el) el.innerText = v; });
+      translateDynamicText(PAD_DATA.pros, currentLang).then(function(v) { const el = document.getElementById('viewPadPros'); if (el) el.innerText = v; });
+      translateDynamicText(PAD_DATA.cons, currentLang).then(function(v) { const el = document.getElementById('viewPadCons'); if (el) el.innerText = v; });
+    }
+
+    function setLang(lang) {
+      currentLang = lang;
+      try { localStorage.setItem('wiseplay_lang', lang); } catch (e) {}
+      applyLang();
+    }
+
+    async function fetchReviews() {
+      const itemId = (PAD_DATA.padName || 'default_pad').trim();
+      try {
+        const res = await fetch(SUPABASE_URL + '/rest/v1/reviews?category=eq.pad&item_id=eq.' + encodeURIComponent(itemId) + '&order=created_at.desc', {
+          headers: { 'apikey': SUPABASE_KEY, 'Authorization': 'Bearer ' + SUPABASE_KEY }
+        });
+        const list = await res.json();
+        const box = document.getElementById('userRatingBox');
+        const listEl = document.getElementById('padCommentList');
+        if (!Array.isArray(list) || list.length === 0) {
+          if (box) box.style.display = 'none';
+          if (listEl) listEl.innerHTML = '';
+          return;
+        }
+        const total = list.reduce(function(s, i) { return s + Number(i.score || 0); }, 0);
+        const avg = (total / list.length).toFixed(1);
+        if (box) box.style.display = 'flex';
+        document.getElementById('viewPadUserScoreVal').innerText = avg;
+        document.getElementById('viewPadUserCountText').innerText = '실사용자 ' + list.length + '명 평가';
+        if (listEl) {
+          listEl.innerHTML = list.map(function(item) {
+            return '<div class="comment-item"><div class="comment-top"><span class="comment-author">' + escapeReview(item.nick || 'User') + '</span><span class="comment-score">' + '★'.repeat(item.score) + '</span></div><div class="comment-body">' + escapeReview(item.text) + '</div></div>';
+          }).join('');
+        }
+      } catch (e) {}
+    }
+
+    async function submitReview() {
+      const itemId = (PAD_DATA.padName || 'default_pad').trim();
+      const nick = (document.getElementById('pReviewNick').value || '').trim() || 'User';
+      const score = Number(document.getElementById('pReviewScore').value || 5);
+      const textEl = document.getElementById('pReviewText');
+      const text = (textEl.value || '').trim();
+      if (!text) { alert('내용을 입력해 주세요.'); return; }
+      const btn = document.getElementById('t-review-submit-btn2');
+      if (btn) { btn.disabled = true; btn.innerText = '등록 중...'; }
+      try {
+        const res = await fetch(SUPABASE_URL + '/rest/v1/reviews', {
+          method: 'POST',
+          headers: { 'apikey': SUPABASE_KEY, 'Authorization': 'Bearer ' + SUPABASE_KEY, 'Content-Type': 'application/json', 'Prefer': 'return=minimal' },
+          body: JSON.stringify({ category: 'pad', item_id: itemId, nick: nick, score: score, text: text })
+        });
+        if (!res.ok) throw new Error('Insert failed');
+        textEl.value = '';
+        await fetchReviews();
+      } catch (e) {
+        alert('리뷰 등록에 실패했습니다. 잠시 후 다시 시도해 주세요.');
+      } finally {
+        if (btn) { btn.disabled = false; btn.innerText = (I18N[currentLang] || I18N.ko).submitBtn; }
+      }
+    }
+
+    window.addEventListener('DOMContentLoaded', function() {
+      if (currentLang !== 'ko') applyLang();
+      fetchReviews();
+    });
+  </script>
+</body>
+</html>
