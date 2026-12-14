@@ -313,28 +313,28 @@ function buildIndividualTacticPages(headerHtml, footerHtml, uniqueTactics, tacti
 
     const I18N = {
       ko: {
-        contactText: "비즈니스 문의", navTactics: "Tactics (전술 DB) ▾", navController: "Controller (패드 벤치마크) ▾", navMeta: "🔥 Daily Meta", navCompare: "⚔️ 패드 1:1 비교기", navTester: "🕹️ 웹 패드 자가 테스트",
+        contactText: "비즈니스 문의", navTactics: "Tactics (전술 DB) ▾", navController: "Controller (패드 벤치마크) ▾", navCalc: "💰 수수료 계산기", navPack: "🎁 스페셜 상점 시뮬레이터", navCompare: "⚔️ 패드 1:1 비교기", navTester: "🕹️ 웹 패드 자가 테스트",
         backBtn: "목록으로 돌아가기", imgTab1: "포메이션 배치도", imgTab2: "개인 전술 세팅", imgTab3: "팀 전술 세팅", imgTab4: "훈련 코치", imgTab5: "특성",
         zoomHint: "🔍 클릭하면 원본 크기로 확대됩니다", descTitle: "📋 전술 분석 및 실전 코멘트", playerPadTitle: "🎮 선수가 사용하는 패드",
         viewSpecHint: "(벤치마크 스펙 보기 →)", reviewSecTitle: "⭐ 유저 실전 체감 평점 & 코멘트", submitBtn: "등록",
         ytBtn: "▶ 즐인권의 실전 전술 해설 유튜브 영상 보기"
       },
       en: {
-        contactText: "Contact & Partnership", navTactics: "Tactics DB ▾", navController: "Controller Benchmarks ▾", navMeta: "🔥 Daily Meta", navCompare: "⚔️ 1:1 Pad Compare", navTester: "🕹️ Gamepad Tester",
+        contactText: "Contact & Partnership", navTactics: "Tactics DB ▾", navController: "Controller Benchmarks ▾", navCalc: "💰 Tax Calculator", navPack: "🎁 Special Shop Simulator", navCompare: "⚔️ 1:1 Pad Compare", navTester: "🕹️ Gamepad Tester",
         backBtn: "Back to List", imgTab1: "Formation Map", imgTab2: "Player Tactics", imgTab3: "Team Tactics", imgTab4: "Head Coach", imgTab5: "Traits",
         zoomHint: "🔍 Click to zoom full image", descTitle: "📋 Tactical Analysis & In-Game Notes", playerPadTitle: "🎮 Controller Used by Player",
         viewSpecHint: "(View Benchmark Specs →)", reviewSecTitle: "⭐ User Ratings & Practical Feedback", submitBtn: "Post",
         ytBtn: "▶ Watch Tactical Analysis on YouTube (즐인권 FIFA CAMPER)"
       },
       vi: {
-        contactText: "Liên hệ hợp tác", navTactics: "Chiến thuật (DB) ▾", navController: "Tay cầm (Benchmark) ▾", navMeta: "🔥 Daily Meta", navCompare: "⚔️ So sánh tay cầm 1:1", navTester: "🕹️ Kiểm tra tay cầm Web",
+        contactText: "Liên hệ hợp tác", navTactics: "Chiến thuật (DB) ▾", navController: "Tay cầm (Benchmark) ▾", navCalc: "💰 Tính thuế TTCN", navPack: "🎁 Mô phỏng Shop Đặc Biệt", navCompare: "⚔️ So sánh tay cầm 1:1", navTester: "🕹️ Kiểm tra tay cầm Web",
         backBtn: "Quay lại danh sách", imgTab1: "Sơ đồ bố trí", imgTab2: "Chiến thuật đơn", imgTab3: "Chiến thuật đội", imgTab4: "HLV Kỹ Năng", imgTab5: "Đặc tính",
         zoomHint: "🔍 Nhấp để phóng to ảnh gốc", descTitle: "📋 Phân Tích Chiến Thuật & Lưu Ý", playerPadTitle: "🎮 Tay Cầm Tuyển Thủ Sử Dụng",
         viewSpecHint: "(Xem thông số Benchmark →)", reviewSecTitle: "⭐ Đánh Giá Thực Tế Từ Người Dùng", submitBtn: "Gửi",
         ytBtn: "▶ Xem Video Phân Tích Chiến Thuật (즐인권 FIFA CAMPER)"
       },
       th: {
-        contactText: "ติดต่อธุรกิจ", navTactics: "แผนการเล่น (DB) ▾", navController: "จอยคอนโทรลเลอร์ (Benchmark) ▾", navMeta: "🔥 Daily Meta", navCompare: "⚔️ เปรียบเทียบจอย 1:1", navTester: "🕹️ ทดสอบจอยบนเว็บ",
+        contactText: "ติดต่อธุรกิจ", navTactics: "แผนการเล่น (DB) ▾", navController: "จอยคอนโทรลเลอร์ (Benchmark) ▾", navCalc: "💰 คำนวณภาษีตลาด", navPack: "🎁 จำลองร้านค้าพิเศษ", navCompare: "⚔️ เปรียบเทียบจอย 1:1", navTester: "🕹️ ทดสอบจอยบนเว็บ",
         backBtn: "กลับสู่หน้ารายการ", imgTab1: "ผังตำแหน่ง", imgTab2: "แทคติกส่วนตัว", imgTab3: "แทคติกทีม", imgTab4: "โค้ชฝึกซ้อม", imgTab5: "คุณสมบัติ",
         zoomHint: "🔍 คลิกเพื่อขยายภาพขนาดเต็ม", descTitle: "📋 วิเคราะห์แทคติกและข้อแนะนำการเล่น", playerPadTitle: "🎮 จอยที่นักแข่งคนนี้เลือกใช้",
         viewSpecHint: "(ดูสเปกผลทดสอบ →)", reviewSecTitle: "⭐ ความคิดเห็นและรีวิวจากผู้ใช้จริง", submitBtn: "ส่งความคิดเห็น",
@@ -374,7 +374,8 @@ function buildIndividualTacticPages(headerHtml, footerHtml, uniqueTactics, tacti
       setCls('.t-contact-text', t.contactText);
       setTxt('tabNavTactics', t.navTactics);
       setTxt('tabNavPads', t.navController);
-      setTxt('tabNavMeta', t.navMeta);
+      setTxt('tabNavCalc', t.navCalc);
+      setTxt('tabNavPack', t.navPack);
       setTxt('tabNavCompare', t.navCompare);
       setTxt('tabNavTester', t.navTester);
       setCls('.t-back-btn', t.backBtn);
@@ -790,7 +791,7 @@ function buildIndividualPadPages(headerHtml, footerHtml, pads, uniqueTactics) {
 
     const I18N = {
       ko: {
-        contactText: "비즈니스 문의", navTactics: "Tactics (전술 DB) ▾", navController: "Controller (패드 벤치마크) ▾", navMeta: "🔥 Daily Meta", navCompare: "⚔️ 패드 1:1 비교기", navTester: "🕹️ 웹 패드 자가 테스트",
+        contactText: "비즈니스 문의", navTactics: "Tactics (전술 DB) ▾", navController: "Controller (패드 벤치마크) ▾", navCalc: "💰 수수료 계산기", navPack: "🎁 스페셜 상점 시뮬레이터", navCompare: "⚔️ 패드 1:1 비교기", navTester: "🕹️ 웹 패드 자가 테스트",
         backBtn: "목록으로 돌아가기", dashSub1: "폴링/레이턴시 실측 종합 벤치", padIntroTitle: "📝 패드 실측 분석 및 소개",
         padUsersTitle: "🏆 이 패드를 사용하는 선수 / 프로게이머", benchTitle: "📊 3대 연결 모드 정밀 벤치마크",
         thMode: "연결 방식", thPoll: "폴링레이트 (Hz)", thSlat: "스틱 레이턴시 (ms)", thBlat: "버튼 레이턴시 (ms)",
@@ -798,7 +799,7 @@ function buildIndividualPadPages(headerHtml, footerHtml, pads, uniqueTactics) {
         reviewSecTitle: "🎮 유저 실사용 평점 & 리뷰 작성", submitBtn: "등록"
       },
       en: {
-        contactText: "Contact & Partnership", navTactics: "Tactics DB ▾", navController: "Controller Benchmarks ▾", navMeta: "🔥 Daily Meta", navCompare: "⚔️ 1:1 Pad Compare", navTester: "🕹️ Gamepad Tester",
+        contactText: "Contact & Partnership", navTactics: "Tactics DB ▾", navController: "Controller Benchmarks ▾", navCalc: "💰 Tax Calculator", navPack: "🎁 Special Shop Simulator", navCompare: "⚔️ 1:1 Pad Compare", navTester: "🕹️ Gamepad Tester",
         backBtn: "Back to List", dashSub1: "Measured Polling & Latency Composite Bench", padIntroTitle: "📝 Controller Review & Analysis",
         padUsersTitle: "🏆 Pro Players Using This Pad", benchTitle: "📊 3-Mode Latency Benchmark",
         thMode: "Connection", thPoll: "Polling (Hz)", thSlat: "Stick Latency (ms)", thBlat: "Button Latency (ms)",
@@ -806,7 +807,7 @@ function buildIndividualPadPages(headerHtml, footerHtml, pads, uniqueTactics) {
         reviewSecTitle: "🎮 User Ratings & Practical Reviews", submitBtn: "Post"
       },
       vi: {
-        contactText: "Liên hệ hợp tác", navTactics: "Chiến thuật (DB) ▾", navController: "Tay cầm (Benchmark) ▾", navMeta: "🔥 Daily Meta", navCompare: "⚔️ So sánh tay cầm 1:1", navTester: "🕹️ Kiểm tra tay cầm Web",
+        contactText: "Liên hệ hợp tác", navTactics: "Chiến thuật (DB) ▾", navController: "Tay cầm (Benchmark) ▾", navCalc: "💰 Tính thuế TTCN", navPack: "🎁 Mô phỏng Shop Đặc Biệt", navCompare: "⚔️ So sánh tay cầm 1:1", navTester: "🕹️ Kiểm tra tay cầm Web",
         backBtn: "Quay lại danh sách", dashSub1: "Điểm chuẩn đo đạc Polling & Độ trễ", padIntroTitle: "📝 Đánh Giá & Giới Thiệu Tay Cầm",
         padUsersTitle: "🏆 Tuyển Thủ Chuyên Nghiệp Dùng Tay Cầm Này", benchTitle: "📊 Đo Đạc 3 Chế Độ Kết Nối",
         thMode: "Kết nối", thPoll: "Polling (Hz)", thSlat: "Độ trễ cần (ms)", thBlat: "Độ trễ nút (ms)",
@@ -814,7 +815,7 @@ function buildIndividualPadPages(headerHtml, footerHtml, pads, uniqueTactics) {
         reviewSecTitle: "🎮 Đánh Giá Thực Tế Từ Người Dùng", submitBtn: "Gửi"
       },
       th: {
-        contactText: "ติดต่อธุรกิจ", navTactics: "แผนการเล่น (DB) ▾", navController: "จอยคอนโทรลเลอร์ (Benchmark) ▾", navMeta: "🔥 Daily Meta", navCompare: "⚔️ เปรียบเทียบจอย 1:1", navTester: "🕹️ ทดสอบจอยบนเว็บ",
+        contactText: "ติดต่อธุรกิจ", navTactics: "แผนการเล่น (DB) ▾", navController: "จอยคอนโทรลเลอร์ (Benchmark) ▾", navCalc: "💰 คำนวณภาษีตลาด", navPack: "🎁 จำลองร้านค้าพิเศษ", navCompare: "⚔️ เปรียบเทียบจอย 1:1", navTester: "🕹️ ทดสอบจอยบนเว็บ",
         backBtn: "กลับสู่หน้ารายการ", dashSub1: "คะแนนทดสอบ Polling Rate และ Latency ตัวจริง", padIntroTitle: "📝 รีวิวและวิเคราะห์จอยคอนโทรลเลอร์",
         padUsersTitle: "🏆 นักแข่งมืออาชีพที่ใช้จอยรุ่นนี้", benchTitle: "📊 ผลทดสอบความเร็ว 3 โหมดการเชื่อมต่อ",
         thMode: "การเชื่อมต่อ", thPoll: "Polling (Hz)", thSlat: "ดีเลย์แกนอนาล็อก (ms)", thBlat: "ดีเลย์ปุ่มกด (ms)",
@@ -873,7 +874,8 @@ function buildIndividualPadPages(headerHtml, footerHtml, pads, uniqueTactics) {
       setCls('.t-contact-text', t.contactText);
       setTxt('tabNavTactics', t.navTactics);
       setTxt('tabNavPads', t.navController);
-      setTxt('tabNavMeta', t.navMeta);
+      setTxt('tabNavCalc', t.navCalc);
+      setTxt('tabNavPack', t.navPack);
       setTxt('tabNavCompare', t.navCompare);
       setTxt('tabNavTester', t.navTester);
       setCls('.t-back-btn', t.backBtn);
@@ -967,7 +969,7 @@ function buildIndividualPadPages(headerHtml, footerHtml, pads, uniqueTactics) {
 }
 
 // ==========================================
-// 3. 패드 1:1 스펙·레이턴시 비교기 생성 (/compare/) - 4개국어 I18N 적용
+// 3. 패드 1:1 스펙·레이턴시 비교기 생성 (/compare/)
 // ==========================================
 function buildComparePage(headerHtml, footerHtml, pads) {
   const dir = path.join('compare');
@@ -1254,22 +1256,6 @@ function buildComparePage(headerHtml, footerHtml, pads) {
       </div>
       <div class="cmp-pros-grid" id="cmpProsCons"></div>
     </section>
-
-    <section class="editorial-guide-section" style="margin-top:28px;">
-      <div class="section-header-row" style="margin-bottom:12px;">
-        <h2 class="section-title" id="cmpGuideTitle">📘 게이밍 컨트롤러 1:1 비교 시 핵심 체크 포인트</h2>
-      </div>
-      <div class="editorial-guide-grid">
-        <article class="editorial-card">
-          <h3 id="cmpGuideH1">1. 폴링레이트(Hz)보다 실제 스틱·버튼 레이턴시(ms)</h3>
-          <p id="cmpGuideP1">스펙표에 1,000Hz 또는 8,000Hz가 표기되어 있어도 내부 칩셋 처리 속도에 따라 실제 입력 지연(ms)은 2ms에서 20ms 이상까지 크게 벌어집니다. 경쟁형 축구·FPS 게임에서는 유선 및 2.4GHz 동글 기준 5ms 미만의 제품을 우선 비교하는 것이 체감에 가장 직접적입니다.</p>
-        </article>
-        <article class="editorial-card">
-          <h3 id="cmpGuideH2">2. 스틱 센서(TMR·홀이펙트·정전식)와 버튼 스위치 성향</h3>
-          <p id="cmpGuideP2">내구성과 쏠림 방지 면에서는 TMR과 정전식, 홀이펙트 센서가 유리하며, 액션 버튼과 D패드는 손가락 피로도가 적은 멤브레인 방식과 즉각적인 클릭감을 주는 마이크로 스위치 방식 중 본인 플레이 스타일에 맞는 구성을 선택해야 합니다.</p>
-        </article>
-      </div>
-    </section>
   </main>`;
 
   const compareScript = `
@@ -1286,7 +1272,7 @@ function buildComparePage(headerHtml, footerHtml, pads) {
 
     const I18N_CMP = {
       ko: {
-        contactText: "비즈니스 문의", navTactics: "Tactics (전술 DB) ▾", navController: "Controller (패드 벤치마크) ▾", navMeta: "🔥 Daily Meta", navCompare: "⚔️ 패드 1:1 비교기", navTester: "🕹️ 웹 패드 자가 테스트",
+        contactText: "비즈니스 문의", navTactics: "Tactics (전술 DB) ▾", navController: "Controller (패드 벤치마크) ▾", navCalc: "💰 수수료 계산기", navPack: "🎁 스페셜 상점 시뮬레이터", navCompare: "⚔️ 패드 1:1 비교기", navTester: "🕹️ 웹 패드 자가 테스트",
         heroTitle: "⚔️ 게이밍 패드 1:1 스펙·레이턴시 정밀 비교기",
         heroDesc: "WISEPLAY에서 직접 계측한 " + COMPARE_PADS.length + "종 컨트롤러의 유·무선 인풋랙(ms), 폴링레이트(Hz), 12개 티어 등급 및 16개 하드웨어 사양을 한눈에 비교하세요.",
         copyBtn: "🔗 비교 링크 복사", copiedBtn: "✅ 링크 복사 완료!",
@@ -1303,16 +1289,11 @@ function buildComparePage(headerHtml, footerHtml, pads) {
         sameAllSpecs: "두 패드의 모든 하드웨어 스펙이 동일합니다.",
         secProsTitle: "⚖️ 실측 기반 장단점 나란히 보기",
         prosLabel: "[장점]", consLabel: "[단점]",
-        guideTitle: "📘 게이밍 컨트롤러 1:1 비교 시 핵심 체크 포인트",
-        guideH1: "1. 폴링레이트(Hz)보다 실제 스틱·버튼 레이턴시(ms)",
-        guideP1: "스펙표에 1,000Hz 또는 8,000Hz가 표기되어 있어도 내부 칩셋 처리 속도에 따라 실제 입력 지연(ms)은 2ms에서 20ms 이상까지 크게 벌어집니다. 경쟁형 축구·FPS 게임에서는 유선 및 2.4GHz 동글 기준 5ms 미만의 제품을 우선 비교하는 것이 체감에 가장 직접적입니다.",
-        guideH2: "2. 스틱 센서(TMR·홀이펙트·정전식)와 버튼 스위치 성향",
-        guideP2: "내구성과 쏠림 방지 면에서는 TMR과 정전식, 홀이펙트 센서가 유리하며, 액션 버튼과 D패드는 손가락 피로도가 적은 멤브레인 방식과 즉각적인 클릭감을 주는 마이크로 스위치 방식 중 본인 플레이 스타일에 맞는 구성을 선택해야 합니다.",
         grades: { stick: "스틱", btn: "버튼", dpad: "D패드", bumper: "범퍼", trigger: "트리거", back: "백버튼", durable: "내구성", grip: "그립감", gyro: "자이로", vibe: "진동", inputlag: "인풋랙", price: "가격" },
         specs: { stick: "스틱 센서", btn: "액션 버튼", trigger: "트리거", dpad: "D패드", bumper: "범퍼", back: "백버튼 스위치", backCount: "백버튼 수", extraBumper: "추가 범퍼", gripVibe: "그립 진동", triggerVibe: "트리거 진동", tension: "스틱 장력 조절", audio: "오디오 잭", app: "PC 전용 앱", dock: "충전독", macro: "매크로", hotSwap: "스위치 호환" }
       },
       en: {
-        contactText: "Contact & Partnership", navTactics: "Tactics DB ▾", navController: "Controller Benchmarks ▾", navMeta: "🔥 Daily Meta", navCompare: "⚔️ 1:1 Pad Compare", navTester: "🕹️ Gamepad Tester",
+        contactText: "Contact & Partnership", navTactics: "Tactics DB ▾", navController: "Controller Benchmarks ▾", navCalc: "💰 Tax Calculator", navPack: "🎁 Special Shop Simulator", navCompare: "⚔️ 1:1 Pad Compare", navTester: "🕹️ Gamepad Tester",
         heroTitle: "⚔️ 1:1 Controller Spec & Latency Comparison",
         heroDesc: "Compare wired/wireless input lag (ms), polling rate (Hz), 12 tier grades, and 16 hardware specs across " + COMPARE_PADS.length + " measured controllers.",
         copyBtn: "🔗 Copy Compare Link", copiedBtn: "✅ Link Copied!",
@@ -1329,16 +1310,11 @@ function buildComparePage(headerHtml, footerHtml, pads) {
         sameAllSpecs: "All hardware specs are identical between these two controllers.",
         secProsTitle: "⚖️ Measured Pros & Cons Side-by-Side",
         prosLabel: "[Pros]", consLabel: "[Cons]",
-        guideTitle: "📘 Key Factors When Comparing Gaming Controllers",
-        guideH1: "1. Real Stick & Button Latency (ms) Over Advertised Polling Rate (Hz)",
-        guideP1: "Even if a spec sheet advertises 1,000Hz or 8,000Hz, real-world input lag can range from under 2ms to over 20ms depending on chipset firmware. For competitive football and FPS games, prioritize controllers under 5ms on wired and 2.4GHz dongle modes.",
-        guideH2: "2. Stick Sensors (TMR · Hall Effect · Capacitive) & Switch Feel",
-        guideP2: "TMR, capacitive, and Hall Effect sensors prevent stick drift over time, while membrane vs. micro-switch buttons offer a trade-off between quiet comfort and crisp tactile actuation.",
         grades: { stick: "Sticks", btn: "Buttons", dpad: "D-Pad", bumper: "Bumpers", trigger: "Triggers", back: "Back Buttons", durable: "Durability", grip: "Ergonomics", gyro: "Gyro", vibe: "Vibration", inputlag: "Input Lag", price: "Value" },
         specs: { stick: "Stick Sensor", btn: "Face Buttons", trigger: "Triggers", dpad: "D-Pad", bumper: "Bumpers", back: "Back Switch", backCount: "Back Button Count", extraBumper: "Extra Bumpers", gripVibe: "Grip Rumble", triggerVibe: "Trigger Rumble", tension: "Tension Adjustment", audio: "3.5mm Audio", app: "PC Software", dock: "Charging Dock", macro: "Macros", hotSwap: "Switch Compat." }
       },
       vi: {
-        contactText: "Liên hệ hợp tác", navTactics: "Chiến thuật (DB) ▾", navController: "Tay cầm (Benchmark) ▾", navMeta: "🔥 Daily Meta", navCompare: "⚔️ So sánh tay cầm 1:1", navTester: "🕹️ Kiểm tra tay cầm Web",
+        contactText: "Liên hệ hợp tác", navTactics: "Chiến thuật (DB) ▾", navController: "Tay cầm (Benchmark) ▾", navCalc: "💰 Tính thuế TTCN", navPack: "🎁 Mô phỏng Shop Đặc Biệt", navCompare: "⚔️ So sánh tay cầm 1:1", navTester: "🕹️ Kiểm tra tay cầm Web",
         heroTitle: "⚔️ So Sánh Thông Số & Độ Trễ Tay Cầm 1:1",
         heroDesc: "So sánh trực tiếp độ trễ có dây/không dây (ms), Polling Rate (Hz), 12 hạng mục đánh giá và 16 thông số phần cứng của " + COMPARE_PADS.length + " mẫu tay cầm.",
         copyBtn: "🔗 Sao chép link so sánh", copiedBtn: "✅ Đã sao chép!",
@@ -1355,16 +1331,11 @@ function buildComparePage(headerHtml, footerHtml, pads) {
         sameAllSpecs: "Hai tay cầm có thông số phần cứng giống hệt nhau.",
         secProsTitle: "⚖️ Ưu & Nhược Điểm Thực Đo",
         prosLabel: "[Ưu điểm]", consLabel: "[Nhược điểm]",
-        guideTitle: "📘 Điểm Cần Lưu Ý Khi So Sánh Tay Cầm Chơi Game",
-        guideH1: "1. Độ trễ thực tế (ms) quan trọng hơn thông số Polling Rate (Hz)",
-        guideP1: "Dù quảng cáo 1.000Hz hay 8.000Hz, độ trễ thực tế vẫn có thể chênh lệch từ dưới 2ms đến hơn 20ms. Với game đối kháng như FC Online hay FPS, hãy ưu tiên tay cầm dưới 5ms ở chế độ có dây và 2.4GHz.",
-        guideH2: "2. Cảm biến cần (TMR · Hall Effect · Điện dung) & loại nút bấm",
-        guideP2: "Cảm biến TMR, điện dung và Hall Effect giúp chống trôi cần bền bỉ, trong khi nút cao su (membrane) êm ái còn nút cơ (micro-switch) cho phản hồi nảy và nhanh hơn.",
         grades: { stick: "Cần Analog", btn: "Nút bấm", dpad: "Phím D-Pad", bumper: "Nút RB/LB", trigger: "Cò Trigger", back: "Nút lưng", durable: "Độ bền", grip: "Cảm giác cầm", gyro: "Con quay Gyro", vibe: "Độ rung", inputlag: "Độ trễ", price: "Giá trị/Giá" },
         specs: { stick: "Cảm biến cần", btn: "Nút hành động", trigger: "Cò Trigger", dpad: "D-Pad", bumper: "Bumper", back: "Loại nút lưng", backCount: "Số nút lưng", extraBumper: "Nút vai phụ", gripVibe: "Rung tay cầm", triggerVibe: "Rung cò", tension: "Chỉnh lực cần", audio: "Cổng tai nghe", app: "Phần mềm PC", dock: "Đế sạc", macro: "Macro", hotSwap: "Tương thích Switch" }
       },
       th: {
-        contactText: "ติดต่อธุรกิจ", navTactics: "แผนการเล่น (DB) ▾", navController: "จอยคอนโทรลเลอร์ (Benchmark) ▾", navMeta: "🔥 Daily Meta", navCompare: "⚔️ เปรียบเทียบจอย 1:1", navTester: "🕹️ ทดสอบจอยบนเว็บ",
+        contactText: "ติดต่อธุรกิจ", navTactics: "แผนการเล่น (DB) ▾", navController: "จอยคอนโทรลเลอร์ (Benchmark) ▾", navCalc: "💰 คำนวณภาษีตลาด", navPack: "🎁 จำลองร้านค้าพิเศษ", navCompare: "⚔️ เปรียบเทียบจอย 1:1", navTester: "🕹️ ทดสอบจอยบนเว็บ",
         heroTitle: "⚔️ เปรียบเทียบสเปกและค่าดีเลย์จอยเกม 1:1",
         heroDesc: "เปรียบเทียบค่า Input Lag (ms), Polling Rate (Hz), ระดับคะแนน 12 ด้าน และสเปกฮาร์ดแวร์ 16 รายการจากจอยที่ทดสอบจริง " + COMPARE_PADS.length + " รุ่น",
         copyBtn: "🔗 คัดลอกลิงก์เปรียบเทียบ", copiedBtn: "✅ คัดลอกแล้ว!",
@@ -1381,11 +1352,6 @@ function buildComparePage(headerHtml, footerHtml, pads) {
         sameAllSpecs: "จอยทั้งสองรุ่นมีสเปกฮาร์ดแวร์เหมือนกันทุกประการ",
         secProsTitle: "⚖️ เทียบจุดเด่นและข้อเสียจากการทดสอบจริง",
         prosLabel: "[จุดเด่น]", consLabel: "[ข้อเสีย]",
-        guideTitle: "📘 จุดสำคัญที่ควรดูเมื่อเปรียบเทียบจอยเกม",
-        guideH1: "1. ค่าดีเลย์จริง (ms) สำคัญกว่าตัวเลข Polling Rate (Hz)",
-        guideP1: "แม้สเปกจะระบุ 1,000Hz หรือ 8,000Hz แต่ความหน่วงจริงอาจต่างกันตั้งแต่ไม่ถึง 2ms ไปจนถึงกว่า 20ms สำหรับเกมแข่งขันอย่าง FC Online หรือ FPS ควรเลือกรุ่นที่ต่ำกว่า 5ms ในโหมดสายและ 2.4GHz",
-        guideH2: "2. เซ็นเซอร์อนาล็อก (TMR · Hall Effect · Capacitive) และสวิตช์ปุ่ม",
-        guideP2: "เซ็นเซอร์ TMR, Capacitive และ Hall Effect ช่วยป้องกันอาการแกนเดินเอง ส่วนปุ่มยาง Membrane จะนุ่มเงียบ ขณะที่ Micro-switch จะตอบสนองไวและคลิกชัด",
         grades: { stick: "อนาล็อก", btn: "ปุ่มกด", dpad: "ปุ่มทิศทาง", bumper: "ปุ่ม LB/RB", trigger: "ไกปืน Trigger", back: "ปุ่มหลัง", durable: "ความทนทาน", grip: "การจับถือ", gyro: "ไจโรสโคป", vibe: "ระบบสั่น", inputlag: "ความไวตอบสนอง", price: "ความคุ้มค่า" },
         specs: { stick: "เซ็นเซอร์สติ๊ก", btn: "ปุ่มหลัก", trigger: "ไกปืน", dpad: "D-Pad", bumper: "Bumper", back: "สวิตช์ปุ่มหลัง", backCount: "จำนวนปุ่มหลัง", extraBumper: "ปุ่มบนเสริม", gripVibe: "สั่นด้ามจับ", triggerVibe: "สั่นไกปืน", tension: "ปรับความหนืด", audio: "ช่องหูฟัง", app: "แอป PC", dock: "แท่นชาร์จ", macro: "มาโคร", hotSwap: "รองรับ Switch" }
       }
@@ -1422,7 +1388,8 @@ function buildComparePage(headerHtml, footerHtml, pads) {
       document.querySelectorAll('.t-contact-text').forEach(function(el) { el.innerText = t.contactText; });
       setTxt('tabNavTactics', t.navTactics);
       setTxt('tabNavPads', t.navController);
-      setTxt('tabNavMeta', t.navMeta);
+      setTxt('tabNavCalc', t.navCalc);
+      setTxt('tabNavPack', t.navPack);
       setTxt('tabNavCompare', t.navCompare);
       setTxt('tabNavTester', t.navTester);
       setTxt('cmpHeroTitle', t.heroTitle);
@@ -1434,11 +1401,6 @@ function buildComparePage(headerHtml, footerHtml, pads) {
       setTxt('cmpSecSpecTitle', t.secSpecTitle);
       setTxt('cmpDiffOnlyText', t.diffOnly);
       setTxt('cmpSecProsTitle', t.secProsTitle);
-      setTxt('cmpGuideTitle', t.guideTitle);
-      setTxt('cmpGuideH1', t.guideH1);
-      setTxt('cmpGuideP1', t.guideP1);
-      setTxt('cmpGuideH2', t.guideH2);
-      setTxt('cmpGuideP2', t.guideP2);
     }
 
     function setLang(lang) {
@@ -1451,18 +1413,9 @@ function buildComparePage(headerHtml, footerHtml, pads) {
     function initSelectors() {
       const selA = document.getElementById('padSelectA');
       const selB = document.getElementById('padSelectB');
-      if (selA.options.length === 0) {
-        const opts = COMPARE_PADS.map(function(p) {
-          return '<option value="' + esc(p.slug) + '">[' + p.score + '] ' + esc(p.name) + ' (' + esc(p.stickMech) + ')</option>';
-        }).join('');
-        selA.innerHTML = opts;
-        selB.innerHTML = opts;
-      }
-
       const params = new URLSearchParams(window.location.search);
       const qA = params.get('a');
       const qB = params.get('b');
-
       if (qA && PAD_BY_SLUG[qA]) selA.value = qA;
       if (qB && PAD_BY_SLUG[qB]) selB.value = qB;
       if (selA.value === selB.value && COMPARE_PADS.length > 1) {
@@ -1473,951 +1426,4 @@ function buildComparePage(headerHtml, footerHtml, pads) {
 
     function onSelectChange() {
       const a = document.getElementById('padSelectA').value;
-      const b = document.getElementById('padSelectB').value;
-      try { history.replaceState(null, '', '/compare/?a=' + encodeURIComponent(a) + '&b=' + encodeURIComponent(b)); } catch (e) {}
-      renderCompare();
-    }
-
-    function applyPreset(slugA, slugB) {
-      document.getElementById('padSelectA').value = slugA;
-      document.getElementById('padSelectB').value = slugB;
-      onSelectChange();
-    }
-
-    function swapPads() {
-      const selA = document.getElementById('padSelectA');
-      const selB = document.getElementById('padSelectB');
-      const tmp = selA.value;
-      selA.value = selB.value;
-      selB.value = tmp;
-      onSelectChange();
-    }
-
-    function copyCompareUrl() {
-      const t = I18N_CMP[currentLang] || I18N_CMP.ko;
-      const url = window.location.href;
-      const btn = document.getElementById('copyCompareBtn');
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(url).then(function() {
-          btn.innerText = t.copiedBtn;
-          setTimeout(function() { btn.innerText = t.copyBtn; }, 1800);
-        });
-      } else {
-        prompt('Copy URL:', url);
-      }
-    }
-
-    function renderBarMetric(label, valA, valB, nameA, nameB, unit, lowerIsBetter, unsupportedTxt) {
-      const numA = parseFloat(valA);
-      const numB = parseFloat(valB);
-      const hasA = !isNaN(numA);
-      const hasB = !isNaN(numB);
-      if (!hasA && !hasB) return '';
-
-      let winA = false, winB = false;
-      if (hasA && hasB && numA !== numB) {
-        if (lowerIsBetter) { winA = numA < numB; winB = numB < numA; }
-        else { winA = numA > numB; winB = numB > numA; }
-      } else if (hasA && !hasB) { winA = true; }
-      else if (!hasA && hasB) { winB = true; }
-
-      const maxRef = Math.max(hasA ? numA : 0, hasB ? numB : 0, lowerIsBetter ? 10 : 1000);
-      const pctA = hasA ? Math.min(100, Math.max(6, (numA / maxRef) * 100)) : 0;
-      const pctB = hasB ? Math.min(100, Math.max(6, (numB / maxRef) * 100)) : 0;
-
-      return '<div class="cmp-metric-row">' +
-        '<div class="cmp-metric-label">' + label + '</div>' +
-        '<div class="cmp-bars-stack">' +
-          '<div class="cmp-bar-line">' +
-            '<span class="cmp-bar-name">' + esc(nameA) + '</span>' +
-            '<div class="cmp-bar-track"><div class="cmp-bar-fill ' + (winA ? 'win' : '') + '" style="width:' + pctA + '%"></div></div>' +
-            '<span class="cmp-bar-val ' + (winA ? 'win' : '') + '">' + (hasA ? numA + ' ' + unit : unsupportedTxt) + '</span>' +
-          '</div>' +
-          '<div class="cmp-bar-line">' +
-            '<span class="cmp-bar-name">' + esc(nameB) + '</span>' +
-            '<div class="cmp-bar-track"><div class="cmp-bar-fill ' + (winB ? 'win' : '') + '" style="width:' + pctB + '%"></div></div>' +
-            '<span class="cmp-bar-val ' + (winB ? 'win' : '') + '">' + (hasB ? numB + ' ' + unit : unsupportedTxt) + '</span>' +
-          '</div>' +
-        '</div>' +
-      '</div>';
-    }
-
-    function renderCompare() {
-      const t = I18N_CMP[currentLang] || I18N_CMP.ko;
-      const a = PAD_BY_SLUG[document.getElementById('padSelectA').value];
-      const b = PAD_BY_SLUG[document.getElementById('padSelectB').value];
-      if (!a || !b) return;
-
-      const scoreWinA = a.score > b.score;
-      const scoreWinB = b.score > a.score;
-      document.getElementById('cmpHeroCards').innerHTML = [
-        { p: a, win: scoreWinA },
-        { p: b, win: scoreWinB }
-      ].map(function(obj) {
-        const p = obj.p;
-        return '<div class="cmp-pad-card ' + (obj.win ? 'winner' : '') + '">' +
-          '<div class="cmp-pad-top">' +
-            '<div class="cmp-pad-thumb"><img src="' + esc(p.thumb) + '" alt="' + esc(p.name) + '"></div>' +
-            '<div class="cmp-pad-meta">' +
-              '<span class="card-badge">' + esc(p.stickMech) + '</span>' +
-              '<div class="cmp-pad-name">' + esc(p.name) + '</div>' +
-              '<a href="/controllers/' + esc(p.slug) + '/" class="cmp-detail-link">' + esc(t.detailLink) + '</a>' +
-            '</div>' +
-          '</div>' +
-          '<div class="cmp-pad-score-row">' +
-            '<span style="font-size:0.8rem; color:var(--text-muted); font-weight:700;">WISE META SCORE ' + (obj.win ? '👑' : '') + '</span>' +
-            '<span class="cmp-score-num">' + p.score + ' <small style="font-size:0.85rem; color:#717b88;">/ 100</small></span>' +
-          '</div>' +
-        '</div>';
-      }).join('');
-
-      const modeDefs = [
-        { title: t.modeWired, p: ['wPoll', 'wStickLat', 'wBtnLat'] },
-        { title: t.modeDongle, p: ['dPoll', 'dStickLat', 'dBtnLat'] },
-        { title: t.modeBt, p: ['bPoll', 'bStickLat', 'bBtnLat'] }
-      ];
-      const latHtml = modeDefs.map(function(m) {
-        const r1 = renderBarMetric(t.metricPoll, a[m.p[0]], b[m.p[0]], a.name, b.name, 'Hz', false, t.unsupported);
-        const r2 = renderBarMetric(t.metricStickLat, a[m.p[1]], b[m.p[1]], a.name, b.name, 'ms', true, t.unsupported);
-        const r3 = renderBarMetric(t.metricBtnLat, a[m.p[2]], b[m.p[2]], a.name, b.name, 'ms', true, t.unsupported);
-        if (!r1 && !r2 && !r3) return '';
-        return '<div class="cmp-lat-group"><div class="cmp-lat-title">' + m.title + '</div>' + r1 + r2 + r3 + '</div>';
-      }).join('');
-      document.getElementById('cmpLatencyBody').innerHTML = latHtml;
-
-      let winsA = 0, winsB = 0, ties = 0;
-      const gradeKeys = Object.keys(a.grades);
-      const tierRows = gradeKeys.map(function(k) {
-        const gA = (a.grades[k] || '-').trim().toUpperCase();
-        const gB = (b.grades[k] || '-').trim().toUpperCase();
-        const rA = GRADE_RANK[gA] || 0;
-        const rB = GRADE_RANK[gB] || 0;
-        let clsA = '', clsB = '';
-        if (rA > 0 && rB > 0) {
-          if (rA > rB) { winsA++; clsA = 'cmp-cell-win'; }
-          else if (rB > rA) { winsB++; clsB = 'cmp-cell-win'; }
-          else { ties++; }
-        }
-        return '<tr>' +
-          '<td>' + esc(t.grades[k] || k) + '</td>' +
-          '<td class="' + clsA + '"><span class="' + (GRADE_CLASS[gA] || '') + '" style="font-size:1.05rem; font-weight:900;">' + esc(gA) + '</span></td>' +
-          '<td class="' + clsB + '"><span class="' + (GRADE_CLASS[gB] || '') + '" style="font-size:1.05rem; font-weight:900;">' + esc(gB) + '</span></td>' +
-        '</tr>';
-      }).join('');
-      document.getElementById('cmpTierSummary').innerText = a.name + ' ' + t.winLabel + ' ' + winsA + ' · ' + t.tieLabel + ' ' + ties + ' · ' + b.name + ' ' + t.winLabel + ' ' + winsB;
-      document.getElementById('cmpTierTable').innerHTML =
-        '<thead><tr><th>' + esc(t.thCategory) + '</th><th>' + esc(a.name) + '</th><th>' + esc(b.name) + '</th></tr></thead><tbody>' + tierRows + '</tbody>';
-
-      const diffOnly = document.getElementById('diffOnlyToggle').checked;
-      const specKeys = Object.keys(a.specs);
-      const specRows = specKeys.map(function(k) {
-        const vA = (a.specs[k] || '-').trim();
-        const vB = (b.specs[k] || '-').trim();
-        const isDiff = vA !== vB;
-        if (diffOnly && !isDiff) return '';
-        return '<tr class="' + (isDiff ? 'cmp-row-diff' : '') + '">' +
-          '<td>' + esc(t.specs[k] || k) + (isDiff ? ' •' : '') + '</td>' +
-          '<td id="specA_' + k + '">' + esc(vA) + '</td>' +
-          '<td id="specB_' + k + '">' + esc(vB) + '</td>' +
-        '</tr>';
-      }).join('');
-      document.getElementById('cmpSpecTable').innerHTML =
-        '<thead><tr><th>' + esc(t.thSpecItem) + '</th><th>' + esc(a.name) + '</th><th>' + esc(b.name) + '</th></tr></thead>' +
-        '<tbody>' + (specRows || '<tr><td colspan="3" style="text-align:center; color:var(--text-muted);">' + esc(t.sameAllSpecs) + '</td></tr>') + '</tbody>';
-
-      document.getElementById('cmpProsCons').innerHTML = [a, b].map(function(p, idx) {
-        return '<div class="cmp-pros-box">' +
-          '<h3>🎮 ' + esc(p.name) + '</h3>' +
-          '<p><b style="color:var(--accent-color);">' + esc(t.prosLabel) + '</b><br><span id="cmpProsText_' + idx + '">' + esc(p.pros) + '</span></p>' +
-          '<p style="margin-top:12px;"><b style="color:#ff6b6b;">' + esc(t.consLabel) + '</b><br><span id="cmpConsText_' + idx + '">' + esc(p.cons) + '</span></p>' +
-        '</div>';
-      }).join('');
-
-      if (currentLang !== 'ko') {
-        [a, b].forEach(function(p, idx) {
-          translateDynamicText(p.pros, currentLang).then(function(v) { const el = document.getElementById('cmpProsText_' + idx); if (el) el.innerText = v; });
-          translateDynamicText(p.cons, currentLang).then(function(v) { const el = document.getElementById('cmpConsText_' + idx); if (el) el.innerText = v; });
-        });
-        specKeys.forEach(function(k) {
-          translateDynamicText(a.specs[k], currentLang).then(function(v) { const el = document.getElementById('specA_' + k); if (el) el.innerText = v; });
-          translateDynamicText(b.specs[k], currentLang).then(function(v) { const el = document.getElementById('specB_' + k); if (el) el.innerText = v; });
-        });
-      }
-    }
-
-    window.addEventListener('DOMContentLoaded', function() {
-      applyLangUi();
-      initSelectors();
-    });
-  </script>
-</body>
-</html>`;
-
-  fs.writeFileSync(path.join(dir, 'index.html'), pageHeader + '\n' + mainHtml + '\n' + footerHtml + '\n' + compareScript, 'utf8');
-}
-
-// ==========================================
-// 4. 웹 게임패드 자가 테스트기 생성 (/tester/) - 4개국어 I18N 적용
-// ==========================================
-function buildTesterPage(headerHtml, footerHtml, pads) {
-  const dir = path.join('tester');
-  if (!fs.existsSync(dir)) fs.mkdirSync(dir, { recursive: true });
-
-  const testerStyle = `
-  <style>
-    .tst-wrap { max-width: 1180px; margin: 0 auto; }
-    .tst-hero {
-      background: linear-gradient(135deg, #131926 0%, #1a2336 100%);
-      border: 1px solid var(--card-border);
-      border-radius: 16px;
-      padding: 24px;
-      margin-bottom: 20px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 16px;
-      flex-wrap: wrap;
-    }
-    .tst-hero h1 { font-size: 1.5rem; font-weight: 900; color: #fff; margin-bottom: 6px; }
-    .tst-hero p { font-size: 0.9rem; color: var(--text-muted); }
-    .tst-status-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 10px 16px;
-      border-radius: 999px;
-      background: #10141d;
-      border: 1px solid #2e374d;
-      font-size: 0.85rem;
-      font-weight: 800;
-      color: var(--accent-yellow);
-    }
-    .tst-status-pill.connected { border-color: rgba(0,255,136,0.45); color: var(--accent-color); }
-    .tst-dot { width: 9px; height: 9px; border-radius: 50%; background: currentColor; }
-
-    .tst-toolbar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-      flex-wrap: wrap;
-      background: #161a24;
-      border: 1px solid var(--card-border);
-      border-radius: 12px;
-      padding: 12px 16px;
-      margin-bottom: 20px;
-    }
-    .tst-pad-select {
-      padding: 8px 12px;
-      background: #10131b;
-      border: 1px solid #353e54;
-      border-radius: 8px;
-      color: #fff;
-      font-weight: 700;
-      font-size: 0.86rem;
-    }
-    .tst-btn-group { display: flex; gap: 8px; flex-wrap: wrap; }
-    .tst-btn {
-      background: #222838;
-      border: 1px solid #37415a;
-      color: #fff;
-      padding: 8px 14px;
-      border-radius: 8px;
-      font-size: 0.82rem;
-      font-weight: 700;
-      cursor: pointer;
-      transition: all 0.15s;
-    }
-    .tst-btn:hover { border-color: var(--accent-color); color: var(--accent-color); }
-    .tst-btn.vibe { border-color: rgba(0,180,216,0.5); color: var(--accent-blue); }
-
-    .tst-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-bottom: 20px; }
-    .tst-panel {
-      background: #161a23;
-      border: 1px solid var(--card-border);
-      border-radius: 14px;
-      padding: 20px;
-    }
-    .tst-panel h2 { font-size: 1.05rem; font-weight: 800; color: var(--accent-color); margin-bottom: 14px; display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
-    .tst-stick-box { display: flex; flex-direction: column; align-items: center; gap: 14px; }
-    .tst-canvas {
-      background: #0d1017;
-      border: 1px solid #262e40;
-      border-radius: 50%;
-      width: 240px;
-      height: 240px;
-    }
-    .tst-readouts {
-      width: 100%;
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 8px;
-    }
-    .tst-stat {
-      background: #10141d;
-      border: 1px solid #242b3b;
-      border-radius: 8px;
-      padding: 10px;
-      text-align: center;
-    }
-    .tst-stat-label { font-size: 0.72rem; color: var(--text-muted); display: block; margin-bottom: 3px; }
-    .tst-stat-val { font-size: 0.98rem; font-weight: 900; color: #fff; }
-    .tst-stat-val.good { color: var(--accent-color); }
-    .tst-stat-val.warn { color: var(--accent-yellow); }
-    .tst-stat-val.bad { color: var(--accent-red); }
-
-    .tst-triggers { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 16px; }
-    .tst-trig-card { background: #10141d; border: 1px solid #242b3b; border-radius: 10px; padding: 12px; }
-    .tst-trig-top { display: flex; justify-content: space-between; font-size: 0.82rem; font-weight: 800; margin-bottom: 6px; }
-    .tst-trig-bar { height: 10px; background: #1c2230; border-radius: 999px; overflow: hidden; }
-    .tst-trig-fill { height: 100%; width: 0%; background: var(--accent-blue); transition: width 0.05s; }
-
-    .tst-buttons-grid {
-      display: grid;
-      grid-template-columns: repeat(8, 1fr);
-      gap: 8px;
-    }
-    .tst-key {
-      background: #10141d;
-      border: 1px solid #262e40;
-      border-radius: 8px;
-      padding: 10px 4px;
-      text-align: center;
-      font-size: 0.78rem;
-      font-weight: 800;
-      color: var(--text-muted);
-      transition: all 0.06s;
-    }
-    .tst-key.pressed {
-      background: var(--accent-color);
-      color: #0b0d11;
-      border-color: var(--accent-color);
-      transform: scale(0.96);
-    }
-
-    @media (max-width: 820px) {
-      .tst-grid { grid-template-columns: 1fr; }
-      .tst-buttons-grid { grid-template-columns: repeat(4, 1fr); }
-    }
-  </style>`;
-
-  let pageHeader = headerHtml
-    .replace(/<link rel="canonical" href="[^"]*">/, '<link rel="canonical" href="https://wiseplay.co.kr/tester/">')
-    .replace(/<title>[\s\S]*?<\/title>/, '<title>웹 게임패드 자가 테스트기 (스틱 서큘러티·쏠림·버튼·진동) | WISEPLAY</title>')
-    .replace(/<meta\s+name="description"[^>]*>/i, '<meta name="description" id="metaDesc" content="별도 설치 없이 브라우저에서 게임패드 스틱 서큘러티(원형성 오차율), 스틱 쏠림(드리프트), 버튼 입력 및 진동 모터를 무료로 테스트하세요 - WISEPLAY">')
-    .replace('id="controlsBar"', 'id="controlsBar" style="display:none;"')
-    .replace('class="tab-btn active" id="tabNavTactics"', 'class="tab-btn" id="tabNavTactics"')
-    .replace('class="tab-btn" id="tabNavPads"', 'class="tab-btn active" id="tabNavPads"')
-    .replace('</head>', testerStyle + '\n</head>');
-
-  const topPads = [...pads]
-    .sort((a, b) => (Number(b.metaScore) || 0) - (Number(a.metaScore) || 0))
-    .slice(0, 3);
-
-  const topPadsHtml = topPads.map(rp => `
-    <div class="related-card">
-      <a href="/controllers/${rp._resolvedSlug}/" class="related-card-link">
-        <div class="related-thumb"><img src="${escapeHtml(getPadThumb(rp))}" alt="${escapeHtml(rp.padName)}"></div>
-        <div class="related-body">
-          <div class="related-top">
-            <span class="card-badge">${escapeHtml(rp.specStick || rp.stickMech || 'TMR')}</span>
-            <span class="related-score">${escapeHtml(rp.metaScore || '90')}점</span>
-          </div>
-          <div class="related-title">${escapeHtml(rp.padName)}</div>
-          <div class="related-sub">${rp.wStickLat ? `유선 스틱 인풋랙 ${escapeHtml(rp.wStickLat)}ms` : '상세 실측 벤치마크 보기'}</div>
-        </div>
-      </a>
-    </div>`).join('');
-
-  const mainHtml = `
-  <main class="tst-wrap">
-    <section class="tst-hero">
-      <div>
-        <h1 id="tstHeroTitle">🕹️ 웹 게임패드 자가 테스트기 (설치 불필요)</h1>
-        <p id="tstHeroDesc">컨트롤러를 PC에 연결한 뒤 <b>아무 버튼이나 누르면</b> 즉시 스틱 원형성(서큘러티), 쏠림(드리프트), 버튼·트리거 및 진동을 점검할 수 있습니다.</p>
-      </div>
-      <div class="tst-status-pill" id="padConnStatus">
-        <span class="tst-dot"></span>
-        <span id="padConnText">컨트롤러 연결 대기 중 (버튼을 눌러주세요)</span>
-      </div>
-    </section>
-
-    <div class="tst-toolbar">
-      <div style="display:flex; align-items:center; gap:8px;">
-        <span style="font-size:0.82rem; color:var(--text-muted); font-weight:700;" id="tstDeviceLabel">연결 기기:</span>
-        <select id="connectedPadSelect" class="tst-pad-select">
-          <option value="-1">인식된 패드 없음</option>
-        </select>
-      </div>
-      <div class="tst-btn-group">
-        <button type="button" class="tst-btn" id="tstResetBtn" onclick="resetStickTest()">🔄 스틱 궤적·오차 초기화</button>
-        <button type="button" class="tst-btn vibe" id="tstWeakVibeBtn" onclick="testVibration(0.4, 0.4, 400)">📳 약한 진동 테스트</button>
-        <button type="button" class="tst-btn vibe" id="tstStrongVibeBtn" onclick="testVibration(1.0, 1.0, 600)">💥 강한 진동 테스트</button>
-      </div>
-    </div>
-
-    <div class="tst-grid">
-      <section class="tst-panel">
-        <h2><span id="tstLeftStickTitle">왼쪽 스틱 (Left Stick)</span><span id="tstRotateHintL" style="font-size:0.78rem; color:var(--text-muted);">외곽을 2~3바퀴 천천히 돌려보세요</span></h2>
-        <div class="tst-stick-box">
-          <canvas id="canvasL" class="tst-canvas" width="240" height="240"></canvas>
-          <div class="tst-readouts">
-            <div class="tst-stat"><span class="tst-stat-label" id="tstCoordL">좌표 (X / Y)</span><span class="tst-stat-val" id="lAxisVal">0.000 / 0.000</span></div>
-            <div class="tst-stat"><span class="tst-stat-label" id="tstCircErrL">원형성 평균 오차</span><span class="tst-stat-val" id="lErrVal">-</span></div>
-            <div class="tst-stat"><span class="tst-stat-label" id="tstCenterErrL">중앙 복귀 오차</span><span class="tst-stat-val" id="lCenterVal">0.000</span></div>
-          </div>
-        </div>
-      </section>
-
-      <section class="tst-panel">
-        <h2><span id="tstRightStickTitle">오른쪽 스틱 (Right Stick)</span><span id="tstRotateHintR" style="font-size:0.78rem; color:var(--text-muted);">외곽을 2~3바퀴 천천히 돌려보세요</span></h2>
-        <div class="tst-stick-box">
-          <canvas id="canvasR" class="tst-canvas" width="240" height="240"></canvas>
-          <div class="tst-readouts">
-            <div class="tst-stat"><span class="tst-stat-label" id="tstCoordR">좌표 (X / Y)</span><span class="tst-stat-val" id="rAxisVal">0.000 / 0.000</span></div>
-            <div class="tst-stat"><span class="tst-stat-label" id="tstCircErrR">원형성 평균 오차</span><span class="tst-stat-val" id="rErrVal">-</span></div>
-            <div class="tst-stat"><span class="tst-stat-label" id="tstCenterErrR">중앙 복귀 오차</span><span class="tst-stat-val" id="rCenterVal">0.000</span></div>
-          </div>
-        </div>
-      </section>
-    </div>
-
-    <section class="tst-panel" style="margin-bottom:20px;">
-      <h2><span id="tstBtnSecTitle">🎮 아날로그 트리거 &amp; 전체 버튼 입력 테스트</span></h2>
-      <div class="tst-triggers">
-        <div class="tst-trig-card">
-          <div class="tst-trig-top"><span id="tstLtLabel">LT / L2 트리거 압력</span><span id="ltPct">0%</span></div>
-          <div class="tst-trig-bar"><div class="tst-trig-fill" id="ltFill"></div></div>
-        </div>
-        <div class="tst-trig-card">
-          <div class="tst-trig-top"><span id="tstRtLabel">RT / R2 트리거 압력</span><span id="rtPct">0%</span></div>
-          <div class="tst-trig-bar"><div class="tst-trig-fill" id="rtFill"></div></div>
-        </div>
-      </div>
-      <div class="tst-buttons-grid" id="btnGrid"></div>
-    </section>
-
-    <section class="related-section" style="background:#161a23; border:1px solid var(--card-border); border-radius:14px; padding:20px; margin-top:0;">
-      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:14px;">
-        <h4 style="margin:0;" id="tstRecTitle">🏆 쏠림이나 입력 오차가 심하다면? WISEPLAY 실측 1티어 추천 패드</h4>
-        <a href="/compare/" class="compare-jump-btn" id="tstCompareLink" style="margin-top:0;">⚔️ 패드 1:1 스펙 비교기 열기 &rarr;</a>
-      </div>
-      <div class="related-grid">${topPadsHtml}</div>
-    </section>
-  </main>`;
-
-  const testerScript = `
-  <script>
-    const SECTORS = 36;
-    let maxRadiusL = new Array(SECTORS).fill(0);
-    let maxRadiusR = new Array(SECTORS).fill(0);
-    let trailL = [];
-    let trailR = [];
-    let currentLang = 'ko';
-    try { currentLang = localStorage.getItem('wiseplay_lang') || 'ko'; } catch (e) {}
-
-    const I18N_TST = {
-      ko: {
-        contactText: "비즈니스 문의", navTactics: "Tactics (전술 DB) ▾", navController: "Controller (패드 벤치마크) ▾", navMeta: "🔥 Daily Meta", navCompare: "⚔️ 패드 1:1 비교기", navTester: "🕹️ 웹 패드 자가 테스트",
-        heroTitle: "🕹️ 웹 게임패드 자가 테스트기 (설치 불필요)",
-        heroDesc: "컨트롤러를 PC에 연결한 뒤 아무 버튼이나 누르면 즉시 스틱 원형성(서큘러티), 쏠림(드리프트), 버튼·트리거 및 진동을 점검할 수 있습니다.",
-        waitConn: "컨트롤러 연결 대기 중 (버튼을 눌러주세요)",
-        connectedPrefix: "연결됨: ",
-        noPadOpt: "인식된 패드 없음",
-        deviceLabel: "연결 기기:",
-        resetBtn: "🔄 스틱 궤적·오차 초기화",
-        weakVibe: "📳 약한 진동 테스트",
-        strongVibe: "💥 강한 진동 테스트",
-        leftStick: "왼쪽 스틱 (Left Stick)",
-        rightStick: "오른쪽 스틱 (Right Stick)",
-        rotateHint: "외곽을 2~3바퀴 천천히 돌려보세요",
-        coordLabel: "좌표 (X / Y)",
-        circErrLabel: "원형성 평균 오차",
-        centerErrLabel: "중앙 복귀 오차",
-        btnSecTitle: "🎮 아날로그 트리거 & 전체 버튼 입력 테스트",
-        ltLabel: "LT / L2 트리거 압력",
-        rtLabel: "RT / R2 트리거 압력",
-        recTitle: "🏆 쏠림이나 입력 오차가 심하다면? WISEPLAY 실측 1티어 추천 패드",
-        compareLink: "⚔️ 패드 1:1 스펙 비교기 열기 →",
-        alertConnect: "먼저 컨트롤러를 연결하고 아무 버튼이나 눌러 인식시켜 주세요.",
-        alertNoVibe: "현재 브라우저 또는 연결 모드(D-Input 등)에서는 진동 테스트를 지원하지 않습니다. X-Input 모드로 확인해 주세요.",
-        btns: ['A / ×', 'B / ○', 'X / □', 'Y / △', 'LB / L1', 'RB / R1', 'LT / L2', 'RT / R2', 'Back / View', 'Start / Menu', 'L3 (좌스틱)', 'R3 (우스틱)', '십자 ↑', '십자 ↓', '십자 ←', '십자 →']
-      },
-      en: {
-        contactText: "Contact & Partnership", navTactics: "Tactics DB ▾", navController: "Controller Benchmarks ▾", navMeta: "🔥 Daily Meta", navCompare: "⚔️ 1:1 Pad Compare", navTester: "🕹️ Gamepad Tester",
-        heroTitle: "🕹️ Online Gamepad Tester (No Install Required)",
-        heroDesc: "Connect your controller and press any button to test stick circularity error, center drift, buttons, triggers, and rumble motors.",
-        waitConn: "Waiting for controller (Press any button)",
-        connectedPrefix: "Connected: ",
-        noPadOpt: "No gamepad detected",
-        deviceLabel: "Device:",
-        resetBtn: "🔄 Reset Stick Trail & Error",
-        weakVibe: "📳 Weak Rumble Test",
-        strongVibe: "💥 Strong Rumble Test",
-        leftStick: "Left Stick",
-        rightStick: "Right Stick",
-        rotateHint: "Rotate outer rim slowly 2-3 times",
-        coordLabel: "Axes (X / Y)",
-        circErrLabel: "Circularity Avg Error",
-        centerErrLabel: "Center Drift Error",
-        btnSecTitle: "🎮 Analog Triggers & Button Input Test",
-        ltLabel: "LT / L2 Trigger Pressure",
-        rtLabel: "RT / R2 Trigger Pressure",
-        recTitle: "🏆 High Drift or Circularity Error? Top-Rated WISEPLAY Controllers",
-        compareLink: "⚔️ Open 1:1 Controller Comparison →",
-        alertConnect: "Please connect a controller and press any button first.",
-        alertNoVibe: "Vibration is not supported in this browser or mode (e.g., D-Input). Please switch to X-Input mode.",
-        btns: ['A / ×', 'B / ○', 'X / □', 'Y / △', 'LB / L1', 'RB / R1', 'LT / L2', 'RT / R2', 'Back / View', 'Start / Menu', 'L3', 'R3', 'D-Pad ↑', 'D-Pad ↓', 'D-Pad ←', 'D-Pad →']
-      },
-      vi: {
-        contactText: "Liên hệ hợp tác", navTactics: "Chiến thuật (DB) ▾", navController: "Tay cầm (Benchmark) ▾", navMeta: "🔥 Daily Meta", navCompare: "⚔️ So sánh tay cầm 1:1", navTester: "🕹️ Kiểm tra tay cầm Web",
-        heroTitle: "🕹️ Công Cụ Kiểm Tra Tay Cầm Trực Tuyến",
-        heroDesc: "Kết nối tay cầm và nhấn bất kỳ nút nào để kiểm tra độ tròn cần analog (Circularity), trôi cần (Drift), nút bấm, cò trigger và độ rung.",
-        waitConn: "Đang chờ kết nối tay cầm (Hãy nhấn nút bất kỳ)",
-        connectedPrefix: "Đã kết nối: ",
-        noPadOpt: "Chưa nhận diện tay cầm",
-        deviceLabel: "Thiết bị:",
-        resetBtn: "🔄 Đặt lại quỹ đạo & sai số",
-        weakVibe: "📳 Thử rung nhẹ",
-        strongVibe: "💥 Thử rung mạnh",
-        leftStick: "Cần Trái (Left Stick)",
-        rightStick: "Cần Phải (Right Stick)",
-        rotateHint: "Xoay vòng ngoài 2-3 vòng chậm rãi",
-        coordLabel: "Tọa độ (X / Y)",
-        circErrLabel: "Sai số độ tròn TB",
-        centerErrLabel: "Sai số lệch tâm",
-        btnSecTitle: "🎮 Kiểm Tra Cò Analog & Toàn Bộ Nút Bấm",
-        ltLabel: "Lực nhấn cò LT / L2",
-        rtLabel: "Lực nhấn cò RT / R2",
-        recTitle: "🏆 Cần bị trôi hoặc sai số cao? Top tay cầm chuẩn nhất tại WISEPLAY",
-        compareLink: "⚔️ Mở công cụ so sánh tay cầm 1:1 →",
-        alertConnect: "Vui lòng kết nối tay cầm và nhấn một nút bất kỳ trước.",
-        alertNoVibe: "Trình duyệt hoặc chế độ hiện tại (D-Input) không hỗ trợ rung. Hãy chuyển sang X-Input.",
-        btns: ['A / ×', 'B / ○', 'X / □', 'Y / △', 'LB / L1', 'RB / R1', 'LT / L2', 'RT / R2', 'Back / View', 'Start / Menu', 'L3', 'R3', 'D-Pad ↑', 'D-Pad ↓', 'D-Pad ←', 'D-Pad →']
-      },
-      th: {
-        contactText: "ติดต่อธุรกิจ", navTactics: "แผนการเล่น (DB) ▾", navController: "จอยคอนโทรลเลอร์ (Benchmark) ▾", navMeta: "🔥 Daily Meta", navCompare: "⚔️ เปรียบเทียบจอย 1:1", navTester: "🕹️ ทดสอบจอยบนเว็บ",
-        heroTitle: "🕹️ เครื่องมือทดสอบจอยเกมออนไลน์ (ไม่ต้องติดตั้ง)",
-        heroDesc: "เชื่อมต่อจอยแล้วกดปุ่มใดก็ได้ เพื่อทดสอบความกลมของอนาล็อก (Circularity), อาการแกนเดินเอง (Drift), ปุ่มกด และระบบสั่นทันที",
-        waitConn: "รอการเชื่อมต่อจอย (กรุณากดปุ่มใดก็ได้)",
-        connectedPrefix: "เชื่อมต่อแล้ว: ",
-        noPadOpt: "ไม่พบจอยคอนโทรลเลอร์",
-        deviceLabel: "อุปกรณ์:",
-        resetBtn: "🔄 รีเซ็ตเส้นทางและค่าคลาดเคลื่อน",
-        weakVibe: "📳 ทดสอบสั่นเบา",
-        strongVibe: "💥 ทดสอบสั่นแรง",
-        leftStick: "อนาล็อกซ้าย (Left Stick)",
-        rightStick: "อนาล็อกขวา (Right Stick)",
-        rotateHint: "หมุนขอบวงนอกช้าๆ 2-3 รอบ",
-        coordLabel: "พิกัด (X / Y)",
-        circErrLabel: "ค่าคลาดเคลื่อนวงกลม",
-        centerErrLabel: "ค่าคลาดเคลื่อนจุดศูนย์กลาง",
-        btnSecTitle: "🎮 ทดสอบไกปืนอนาล็อกและปุ่มกดทั้งหมด",
-        ltLabel: "แรงกดไกปืน LT / L2",
-        rtLabel: "แรงกดไกปืน RT / R2",
-        recTitle: "🏆 อนาล็อกเดินเองหรือคลาดเคลื่อนสูง? แนะนำจอยระดับท็อปจาก WISEPLAY",
-        compareLink: "⚔️ เปิดหน้าเปรียบเทียบจอย 1:1 →",
-        alertConnect: "กรุณาเชื่อมต่อจอยและกดปุ่มใดก็ได้ก่อน",
-        alertNoVibe: "เบราว์เซอร์หรือโหมดนี้ (D-Input) ไม่รองรับการทดสอบสั่น กรุณาเปลี่ยนเป็นโหมด X-Input",
-        btns: ['A / ×', 'B / ○', 'X / □', 'Y / △', 'LB / L1', 'RB / R1', 'LT / L2', 'RT / R2', 'Back / View', 'Start / Menu', 'L3', 'R3', 'D-Pad ↑', 'D-Pad ↓', 'D-Pad ←', 'D-Pad →']
-      }
-    };
-
-    function handleBrandClick(e) { e.preventDefault(); window.location.href = '/'; }
-    function switchTab(tab) { window.location.href = tab === 'pads' ? '/#controller' : '/#tactics'; }
-    function changeSort(tab, mode) { window.location.href = tab === 'pads' ? '/#controller' : '/#tactics'; }
-
-    function initButtonGrid() {
-      const t = I18N_TST[currentLang] || I18N_TST.ko;
-      const grid = document.getElementById('btnGrid');
-      grid.innerHTML = t.btns.map(function(label, idx) {
-        return '<div class="tst-key" id="padBtn_' + idx + '">' + label + '</div>';
-      }).join('');
-    }
-
-    function applyLangUi() {
-      const t = I18N_TST[currentLang] || I18N_TST.ko;
-      document.querySelectorAll('.lang-btn').forEach(function(btn) {
-        btn.classList.toggle('active', btn.id === 'btn-lang-' + currentLang);
-      });
-      const setTxt = function(id, val) { const el = document.getElementById(id); if (el) el.innerText = val; };
-      document.querySelectorAll('.t-contact-text').forEach(function(el) { el.innerText = t.contactText; });
-      setTxt('tabNavTactics', t.navTactics);
-      setTxt('tabNavPads', t.navController);
-      setTxt('tabNavMeta', t.navMeta);
-      setTxt('tabNavCompare', t.navCompare);
-      setTxt('tabNavTester', t.navTester);
-      setTxt('tstHeroTitle', t.heroTitle);
-      setTxt('tstHeroDesc', t.heroDesc);
-      setTxt('tstDeviceLabel', t.deviceLabel);
-      setTxt('tstResetBtn', t.resetBtn);
-      setTxt('tstWeakVibeBtn', t.weakVibe);
-      setTxt('tstStrongVibeBtn', t.strongVibe);
-      setTxt('tstLeftStickTitle', t.leftStick);
-      setTxt('tstRightStickTitle', t.rightStick);
-      setTxt('tstRotateHintL', t.rotateHint);
-      setTxt('tstRotateHintR', t.rotateHint);
-      setTxt('tstCoordL', t.coordLabel);
-      setTxt('tstCoordR', t.coordLabel);
-      setTxt('tstCircErrL', t.circErrLabel);
-      setTxt('tstCircErrR', t.circErrLabel);
-      setTxt('tstCenterErrL', t.centerErrLabel);
-      setTxt('tstCenterErrR', t.centerErrLabel);
-      setTxt('tstBtnSecTitle', t.btnSecTitle);
-      setTxt('tstLtLabel', t.ltLabel);
-      setTxt('tstRtLabel', t.rtLabel);
-      setTxt('tstRecTitle', t.recTitle);
-      setTxt('tstCompareLink', t.compareLink);
-      initButtonGrid();
-    }
-
-    function setLang(lang) {
-      currentLang = lang;
-      try { localStorage.setItem('wiseplay_lang', lang); } catch (e) {}
-      applyLangUi();
-    }
-
-    function resetStickTest() {
-      maxRadiusL = new Array(SECTORS).fill(0);
-      maxRadiusR = new Array(SECTORS).fill(0);
-      trailL = [];
-      trailR = [];
-      document.getElementById('lErrVal').innerText = '-';
-      document.getElementById('lErrVal').className = 'tst-stat-val';
-      document.getElementById('rErrVal').innerText = '-';
-      document.getElementById('rErrVal').className = 'tst-stat-val';
-    }
-
-    function getActiveGamepad() {
-      const t = I18N_TST[currentLang] || I18N_TST.ko;
-      const list = navigator.getGamepads ? navigator.getGamepads() : [];
-      const sel = document.getElementById('connectedPadSelect');
-      const connected = [];
-      for (let i = 0; i < list.length; i++) {
-        if (list[i]) connected.push(list[i]);
-      }
-
-      const statusPill = document.getElementById('padConnStatus');
-      const statusText = document.getElementById('padConnText');
-      if (connected.length === 0) {
-        statusPill.classList.remove('connected');
-        statusText.innerText = t.waitConn;
-        if (sel.options.length !== 1 || sel.value !== '-1') {
-          sel.innerHTML = '<option value="-1">' + t.noPadOpt + '</option>';
-        } else if (sel.options[0]) {
-          sel.options[0].text = t.noPadOpt;
-        }
-        return null;
-      }
-
-      statusPill.classList.add('connected');
-      statusText.innerText = t.connectedPrefix + connected[0].id.slice(0, 34);
-      const currentVal = sel.value;
-      const newOpts = connected.map(function(gp) {
-        return '<option value="' + gp.index + '">[' + gp.index + '] ' + gp.id + '</option>';
-      }).join('');
-      if (sel.innerHTML !== newOpts) {
-        sel.innerHTML = newOpts;
-        if (connected.some(function(g) { return String(g.index) === currentVal; })) sel.value = currentVal;
-      }
-      const chosenIdx = Number(sel.value);
-      return connected.find(function(g) { return g.index === chosenIdx; }) || connected[0];
-    }
-
-    function testVibration(weak, strong, duration) {
-      const t = I18N_TST[currentLang] || I18N_TST.ko;
-      const gp = getActiveGamepad();
-      if (!gp) { alert(t.alertConnect); return; }
-      if (gp.vibrationActuator && gp.vibrationActuator.playEffect) {
-        gp.vibrationActuator.playEffect('dual-rumble', {
-          startDelay: 0, duration: duration, weakMagnitude: weak, strongMagnitude: strong
-        });
-      } else {
-        alert(t.alertNoVibe);
-      }
-    }
-
-    function updateStickMetrics(x, y, maxArr, trailArr, axisElId, errElId, centerElId) {
-      const mag = Math.hypot(x, y);
-      document.getElementById(axisElId).innerText = x.toFixed(3) + ' / ' + y.toFixed(3);
-
-      const centerEl = document.getElementById(centerElId);
-      if (mag < 0.25) {
-        centerEl.innerText = mag.toFixed(3);
-        centerEl.className = 'tst-stat-val ' + (mag <= 0.05 ? 'good' : (mag <= 0.1 ? 'warn' : 'bad'));
-      }
-
-      if (mag > 0.72) {
-        let angle = Math.atan2(y, x);
-        if (angle < 0) angle += Math.PI * 2;
-        const sector = Math.min(SECTORS - 1, Math.floor((angle / (Math.PI * 2)) * SECTORS));
-        if (mag > maxArr[sector]) maxArr[sector] = mag;
-        trailArr.push({ x: x, y: y });
-        if (trailArr.length > 260) trailArr.shift();
-      }
-
-      const activeSectors = maxArr.filter(function(v) { return v > 0.72; });
-      if (activeSectors.length >= 12) {
-        const avgErr = (activeSectors.reduce(function(sum, r) { return sum + Math.abs(r - 1); }, 0) / activeSectors.length) * 100;
-        const errEl = document.getElementById(errElId);
-        errEl.innerText = avgErr.toFixed(1) + '%';
-        errEl.className = 'tst-stat-val ' + (avgErr <= 3.5 ? 'good' : (avgErr <= 8.0 ? 'warn' : 'bad'));
-      }
-    }
-
-    function drawStickCanvas(canvasId, x, y, maxArr, trailArr) {
-      const canvas = document.getElementById(canvasId);
-      const ctx = canvas.getContext('2d');
-      const w = canvas.width, h = canvas.height;
-      const cx = w / 2, cy = h / 2, radius = 96;
-
-      ctx.clearRect(0, 0, w, h);
-
-      ctx.strokeStyle = '#263044';
-      ctx.lineWidth = 1;
-      ctx.beginPath(); ctx.arc(cx, cy, radius, 0, Math.PI * 2); ctx.stroke();
-      ctx.beginPath(); ctx.arc(cx, cy, radius * 0.5, 0, Math.PI * 2); ctx.stroke();
-      ctx.beginPath(); ctx.moveTo(cx - radius - 10, cy); ctx.lineTo(cx + radius + 10, cy); ctx.stroke();
-      ctx.beginPath(); ctx.moveTo(cx, cy - radius - 10); ctx.lineTo(cx, cy + radius + 10); ctx.stroke();
-
-      ctx.strokeStyle = 'rgba(0, 255, 136, 0.55)';
-      ctx.lineWidth = 2;
-      ctx.beginPath();
-      let started = false;
-      for (let i = 0; i < SECTORS; i++) {
-        const r = maxArr[i];
-        if (r > 0.72) {
-          const a = ((i + 0.5) / SECTORS) * Math.PI * 2;
-          const px = cx + Math.cos(a) * r * radius;
-          const py = cy + Math.sin(a) * r * radius;
-          if (!started) { ctx.moveTo(px, py); started = true; }
-          else { ctx.lineTo(px, py); }
-        }
-      }
-      if (started) ctx.stroke();
-
-      ctx.fillStyle = 'rgba(0, 180, 216, 0.45)';
-      for (let i = 0; i < trailArr.length; i++) {
-        ctx.fillRect(cx + trailArr[i].x * radius - 1, cy + trailArr[i].y * radius - 1, 2, 2);
-      }
-
-      const curX = cx + x * radius;
-      const curY = cy + y * radius;
-      ctx.strokeStyle = '#00ff88';
-      ctx.lineWidth = 2;
-      ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(curX, curY); ctx.stroke();
-
-      ctx.fillStyle = '#00ff88';
-      ctx.beginPath(); ctx.arc(curX, curY, 6, 0, Math.PI * 2); ctx.fill();
-    }
-
-    function loop() {
-      const t = I18N_TST[currentLang] || I18N_TST.ko;
-      const gp = getActiveGamepad();
-      let lx = 0, ly = 0, rx = 0, ry = 0;
-
-      if (gp) {
-        lx = gp.axes[0] || 0;
-        ly = gp.axes[1] || 0;
-        rx = gp.axes[2] || 0;
-        ry = gp.axes[3] || 0;
-
-        updateStickMetrics(lx, ly, maxRadiusL, trailL, 'lAxisVal', 'lErrVal', 'lCenterVal');
-        updateStickMetrics(rx, ry, maxRadiusR, trailR, 'rAxisVal', 'rErrVal', 'rCenterVal');
-
-        for (let i = 0; i < t.btns.length; i++) {
-          const btnEl = document.getElementById('padBtn_' + i);
-          const pressed = gp.buttons[i] && gp.buttons[i].pressed;
-          if (btnEl) btnEl.classList.toggle('pressed', Boolean(pressed));
-        }
-
-        const ltVal = gp.buttons[6] ? Math.round((gp.buttons[6].value || 0) * 100) : 0;
-        const rtVal = gp.buttons[7] ? Math.round((gp.buttons[7].value || 0) * 100) : 0;
-        document.getElementById('ltPct').innerText = ltVal + '%';
-        document.getElementById('ltFill').style.width = ltVal + '%';
-        document.getElementById('rtPct').innerText = rtVal + '%';
-        document.getElementById('rtFill').style.width = rtVal + '%';
-      }
-
-      drawStickCanvas('canvasL', lx, ly, maxRadiusL, trailL);
-      drawStickCanvas('canvasR', rx, ry, maxRadiusR, trailR);
-      requestAnimationFrame(loop);
-    }
-
-    window.addEventListener('DOMContentLoaded', function() {
-      applyLangUi();
-      requestAnimationFrame(loop);
-    });
-  </script>
-</body>
-</html>`;
-
-  fs.writeFileSync(path.join(dir, 'index.html'), pageHeader + '\n' + mainHtml + '\n' + footerHtml + '\n' + testerScript, 'utf8');
-}
-
-// ==========================================
-// 5. 메인 페이지 카드 정적 생성
-// ==========================================
-function generateStaticTacticsCards(uniqueTactics) {
-  return uniqueTactics.map(item => {
-    const slug = cleanSlug(item.slug, item.playerName);
-    const pageUrl = `/tactics/${slug}/`;
-    const wScore = item.wiseScore || '85';
-    const tier = getScoreTier(wScore);
-
-    return `
-      <a href="${pageUrl}" class="card">
-        <div class="mc-top-cap ${tier.cls}">
-          <div class="card-img-wrapper">
-            <img src="${escapeHtml(item.imgFormation || '/logo.png')}" alt="${escapeHtml(item.playerName)} ${escapeHtml(item.formation)}">
-          </div>
-        </div>
-        <div class="card-body">
-          <span class="card-badge">${escapeHtml(item.formation)}</span>
-          <h3 class="card-title">${escapeHtml(item.playerName)} <small style="color:#8b949e; font-size:0.8rem;">(${escapeHtml(item.country)})</small></h3>
-          <div class="tactic-cta-box"><span>📋 개인·팀 전술 세팅 및 분석 보기 &rarr;</span></div>
-          <div class="mc-score-row">
-            <div class="mc-score-text">
-              <span class="mc-score-label">WISE SCORE</span>
-              <span class="mc-score-verdict">${tier.verdict}</span>
-              <span class="mc-score-sub">${escapeHtml(item.versionName || '-')}</span>
-            </div>
-            <div class="mc-score-box ${tier.cls}">${escapeHtml(wScore)}</div>
-          </div>
-          <div class="mc-bar-wrap">
-            <div class="${tier.barCls}" style="width:${tier.g}%"></div>
-            <div class="mc-bar-y" style="width:${tier.y}%"></div>
-            <div class="mc-bar-r" style="width:${tier.r}%"></div>
-          </div>
-        </div>
-      </a>`;
-  }).join('\n');
-}
-
-function generateStaticPadsCards(pads) {
-  return pads.map(pad => {
-    const pageUrl = `/controllers/${pad._resolvedSlug}/`;
-    const score = pad.metaScore || '80';
-    const tier = getScoreTier(score);
-    const cardThumb = getPadThumb(pad);
-
-    return `
-      <a href="${pageUrl}" class="card">
-        <div class="mc-top-cap ${tier.cls}">
-          <div class="card-img-wrapper"><img src="${escapeHtml(cardThumb)}" alt="${escapeHtml(pad.padName)}"></div>
-        </div>
-        <div class="card-body">
-          <h3 class="card-title">${escapeHtml(pad.padName)}</h3>
-          <div class="tactic-cta-box"><span>📊 정밀 벤치마크 및 상세 스펙 보기 &rarr;</span></div>
-          <div class="mc-score-row">
-            <div class="mc-score-text">
-              <span class="mc-score-label">WISE META SCORE</span>
-              <span class="mc-score-verdict">${tier.verdict}</span>
-              <span class="mc-score-sub">${escapeHtml(pad.specStick || pad.stickMech || 'HARDWARE BENCHMARK')}</span>
-            </div>
-            <div class="mc-score-box ${tier.cls}">${escapeHtml(score)}</div>
-          </div>
-          <div class="mc-bar-wrap">
-            <div class="${tier.barCls}" style="width:${tier.g}%"></div>
-            <div class="mc-bar-y" style="width:${tier.y}%"></div>
-            <div class="mc-bar-r" style="width:${tier.r}%"></div>
-          </div>
-        </div>
-      </a>`;
-  }).join('\n');
-}
-
-function generateSitemap(uniqueTactics, pads) {
-  const baseUrl = 'https://wiseplay.co.kr';
-  const urls = [
-    { loc: `${baseUrl}/`, priority: '1.0' },
-    { loc: `${baseUrl}/compare/`, priority: '0.9' },
-    { loc: `${baseUrl}/tester/`, priority: '0.9' },
-    { loc: `${baseUrl}/meta`, priority: '0.9' },
-    { loc: `${baseUrl}/about.html`, priority: '0.5' },
-    { loc: `${baseUrl}/privacy.html`, priority: '0.5' }
-  ];
-  uniqueTactics.forEach(t => urls.push({ loc: `${baseUrl}/tactics/${cleanSlug(t.slug, t.playerName)}/`, priority: '0.9' }));
-  pads.forEach(p => urls.push({ loc: `${baseUrl}/controllers/${p._resolvedSlug}/`, priority: '0.9' }));
-
-  const xml = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-    .concat(urls.map(u => `  <url><loc>${u.loc}</loc><priority>${u.priority}</priority></url>`))
-    .concat(['</urlset>']).join('\n');
-  fs.writeFileSync('sitemap.xml', xml, 'utf8');
-}
-
-async function runBuild() {
-  const [tacticsRes, padsRes] = await Promise.all([fetch(TACTICS_CSV_URL), fetch(PADS_CSV_URL)]);
-  const tactics = parseCSV(await tacticsRes.text());
-  const rawPads = parseCSV(await padsRes.text());
-
-  const tacticsBySlug = {};
-  const uniqueTactics = [];
-  tactics.forEach(t => {
-    const slug = cleanSlug(t.slug, t.playerName);
-    if (!tacticsBySlug[slug]) {
-      tacticsBySlug[slug] = [];
-      uniqueTactics.push(t);
-    }
-    tacticsBySlug[slug].push(t);
-  });
-
-  const usedPadSlugs = new Set();
-  const padUrlByName = {};
-  const pads = rawPads.map((p, idx) => {
-    let slug = cleanSlug(p.slug, p.padName);
-    if (usedPadSlugs.has(slug)) {
-      slug = cleanSlug('', p.padName);
-    }
-    if (usedPadSlugs.has(slug)) {
-      slug = `${slug}-${idx + 1}`;
-    }
-    usedPadSlugs.add(slug);
-    const enriched = { ...p, _resolvedSlug: slug };
-    if (p.padName) padUrlByName[p.padName.toLowerCase().trim()] = `/controllers/${slug}/`;
-    return enriched;
-  });
-
-  const rawTemplate = fs.readFileSync('index.html', 'utf8');
-  const mainStartIdx = rawTemplate.indexOf('<main>');
-  const footerStartIdx = rawTemplate.indexOf('<footer');
-  const scriptStartIdx = rawTemplate.lastIndexOf('<script>');
-  if (mainStartIdx === -1 || footerStartIdx === -1 || scriptStartIdx === -1) {
-    throw new Error('index.html layout markers not found');
-  }
-
-  const headerHtml = rawTemplate.substring(0, mainStartIdx).trimEnd();
-  const footerHtml = rawTemplate.substring(footerStartIdx, scriptStartIdx).trim();
-
-  ['tactics', 'controllers', 'compare', 'tester'].forEach(dir => {
-    if (fs.existsSync(dir)) fs.rmSync(dir, { recursive: true, force: true });
-  });
-
-  buildIndividualTacticPages(headerHtml, footerHtml, uniqueTactics, tacticsBySlug, padUrlByName);
-  buildIndividualPadPages(headerHtml, footerHtml, pads, uniqueTactics);
-  buildComparePage(headerHtml, footerHtml, pads);
-  buildTesterPage(headerHtml, footerHtml, pads);
-
-  let homeHtml = rawTemplate;
-  homeHtml = homeHtml.replace(
-    /<!-- SSG_TACTICS_START -->[\s\S]*?<!-- SSG_TACTICS_END -->/,
-    `<!-- SSG_TACTICS_START -->\n${generateStaticTacticsCards(uniqueTactics)}\n<!-- SSG_TACTICS_END -->`
-  );
-  homeHtml = homeHtml.replace(
-    /<!-- SSG_PADS_START -->[\s\S]*?<!-- SSG_PADS_END -->/,
-    `<!-- SSG_PADS_START -->\n${generateStaticPadsCards(pads)}\n<!-- SSG_PADS_END -->`
-  );
-
-  const dStart = '/* SSG_DATA_START */', dEnd = '/* SSG_DATA_END */';
-  if (homeHtml.includes(dStart) && homeHtml.includes(dEnd)) {
-    homeHtml = homeHtml.substring(0, homeHtml.indexOf(dStart) + dStart.length) +
-      `\n    window.__PRELOADED_TACTICS__ = ${safeJson(uniqueTactics)};\n    window.__PRELOADED_PADS__ = ${safeJson(pads)};\n    ` +
-      homeHtml.substring(homeHtml.indexOf(dEnd));
-  }
-
-  fs.writeFileSync('index.html', homeHtml, 'utf8');
-  generateSitemap(uniqueTactics, pads);
-  console.log(`Built ${uniqueTactics.length} tactics, ${pads.length} controllers, /compare/, and /tester/.`);
-}
-
-runBuild();
+      const b = document.getElementById
