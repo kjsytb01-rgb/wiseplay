@@ -96,6 +96,11 @@ function extractYoutubeId(url) {
   return match ? match[1] : null;
 }
 
+function getPadThumb(p) {
+  const ytId = extractYoutubeId(p.ytUrl);
+  return p.imgUrl || (ytId ? `https://img.youtube.com/vi/${ytId}/hqdefault.jpg` : '/logo.png');
+}
+
 function buildPadFallbackIntro(p) {
   const parts = [];
   const mech = p.specStick || p.stickMech || '표준 아날로그';
@@ -188,6 +193,43 @@ function buildIndividualTacticPages(headerHtml, footerHtml, uniqueTactics, tacti
         </a>
       </div>`;
 
+    const relatedTactics = uniqueTactics
+      .filter(other => cleanSlug(other.slug, other.playerName) !== slug)
+      .map(other => {
+        const sameForm = (other.formation || '').trim() === (first.formation || '').trim() ? 100 : 0;
+        const scoreDiff = Math.abs((Number(other.wiseScore) || 85) - (Number(first.wiseScore) || 85));
+        return { item: other, rank: sameForm - scoreDiff };
+      })
+      .sort((a, b) => b.rank - a.rank)
+      .slice(0, 3)
+      .map(x => x.item);
+
+    const relatedTacticsHtml = relatedTactics.length > 0 ? `
+      <div class="related-section">
+        <h4>⚽ 함께 보면 좋은 실전 프로 전술</h4>
+        <div class="related-grid">
+          ${relatedTactics.map(rt => {
+            const rSlug = cleanSlug(rt.slug, rt.playerName);
+            return `
+              <div class="related-card">
+                <a href="/tactics/${rSlug}/" class="related-card-link">
+                  <div class="related-thumb">
+                    <img src="${escapeHtml(rt.imgFormation || '/logo.png')}" alt="${escapeHtml(rt.playerName)} ${escapeHtml(rt.formation)}">
+                  </div>
+                  <div class="related-body">
+                    <div class="related-top">
+                      <span class="card-badge">${escapeHtml(rt.formation || 'Tactics')}</span>
+                      <span class="related-score">${escapeHtml(rt.wiseScore || '85')}점</span>
+                    </div>
+                    <div class="related-title">${escapeHtml(rt.playerName)} (${escapeHtml(rt.country || 'GLOBAL')})</div>
+                    <div class="related-sub">${escapeHtml(rt.versionName || '-')}</div>
+                  </div>
+                </a>
+              </div>`;
+          }).join('')}
+        </div>
+      </div>` : '';
+
     const mainHtml = `
   <main>
     <section id="detail-view-tactics" class="detail-view-container" style="display:block;">
@@ -253,6 +295,7 @@ function buildIndividualTacticPages(headerHtml, footerHtml, uniqueTactics, tacti
       </div>
 
       ${ytSectionHtml}
+      ${relatedTacticsHtml}
     </section>
   </main>`;
 
@@ -268,28 +311,28 @@ function buildIndividualTacticPages(headerHtml, footerHtml, uniqueTactics, tacti
 
     const I18N = {
       ko: {
-        contactText: "비즈니스 문의", navTactics: "Tactics (전술 DB) ▾", navController: "Controller (패드 벤치마크) ▾", navMeta: "🔥 Daily Meta",
+        contactText: "비즈니스 문의", navTactics: "Tactics (전술 DB) ▾", navController: "Controller (패드 벤치마크) ▾", navMeta: "🔥 Daily Meta", navCompare: "⚔️ 패드 1:1 비교기", navTester: "🕹️ 웹 패드 자가 테스트",
         backBtn: "목록으로 돌아가기", imgTab1: "포메이션 배치도", imgTab2: "개인 전술 세팅", imgTab3: "팀 전술 세팅", imgTab4: "훈련 코치", imgTab5: "특성",
         zoomHint: "🔍 클릭하면 원본 크기로 확대됩니다", descTitle: "📋 전술 분석 및 실전 코멘트", playerPadTitle: "🎮 선수가 사용하는 패드",
         viewSpecHint: "(벤치마크 스펙 보기 →)", reviewSecTitle: "⭐ 유저 실전 체감 평점 & 코멘트", submitBtn: "등록",
         ytBtn: "▶ 즐인권의 실전 전술 해설 유튜브 영상 보기"
       },
       en: {
-        contactText: "Contact & Partnership", navTactics: "Tactics DB ▾", navController: "Controller Benchmarks ▾", navMeta: "🔥 Daily Meta",
+        contactText: "Contact & Partnership", navTactics: "Tactics DB ▾", navController: "Controller Benchmarks ▾", navMeta: "🔥 Daily Meta", navCompare: "⚔️ 1:1 Pad Compare", navTester: "🕹️ Gamepad Tester",
         backBtn: "Back to List", imgTab1: "Formation Map", imgTab2: "Player Tactics", imgTab3: "Team Tactics", imgTab4: "Head Coach", imgTab5: "Traits",
         zoomHint: "🔍 Click to zoom full image", descTitle: "📋 Tactical Analysis & In-Game Notes", playerPadTitle: "🎮 Controller Used by Player",
         viewSpecHint: "(View Benchmark Specs →)", reviewSecTitle: "⭐ User Ratings & Practical Feedback", submitBtn: "Post",
         ytBtn: "▶ Watch Tactical Analysis on YouTube (즐인권 FIFA CAMPER)"
       },
       vi: {
-        contactText: "Liên hệ hợp tác", navTactics: "Chiến thuật (DB) ▾", navController: "Tay cầm (Benchmark) ▾", navMeta: "🔥 Daily Meta",
+        contactText: "Liên hệ hợp tác", navTactics: "Chiến thuật (DB) ▾", navController: "Tay cầm (Benchmark) ▾", navMeta: "🔥 Daily Meta", navCompare: "⚔️ So sánh tay cầm 1:1", navTester: "🕹️ Kiểm tra tay cầm Web",
         backBtn: "Quay lại danh sách", imgTab1: "Sơ đồ bố trí", imgTab2: "Chiến thuật đơn", imgTab3: "Chiến thuật đội", imgTab4: "HLV Kỹ Năng", imgTab5: "Đặc tính",
         zoomHint: "🔍 Nhấp để phóng to ảnh gốc", descTitle: "📋 Phân Tích Chiến Thuật & Lưu Ý", playerPadTitle: "🎮 Tay Cầm Tuyển Thủ Sử Dụng",
         viewSpecHint: "(Xem thông số Benchmark →)", reviewSecTitle: "⭐ Đánh Giá Thực Tế Từ Người Dùng", submitBtn: "Gửi",
         ytBtn: "▶ Xem Video Phân Tích Chiến Thuật (즐인권 FIFA CAMPER)"
       },
       th: {
-        contactText: "ติดต่อธุรกิจ", navTactics: "แผนการเล่น (DB) ▾", navController: "จอยคอนโทรลเลอร์ (Benchmark) ▾", navMeta: "🔥 Daily Meta",
+        contactText: "ติดต่อธุรกิจ", navTactics: "แผนการเล่น (DB) ▾", navController: "จอยคอนโทรลเลอร์ (Benchmark) ▾", navMeta: "🔥 Daily Meta", navCompare: "⚔️ เปรียบเทียบจอย 1:1", navTester: "🕹️ ทดสอบจอยบนเว็บ",
         backBtn: "กลับสู่หน้ารายการ", imgTab1: "ผังตำแหน่ง", imgTab2: "แทคติกส่วนตัว", imgTab3: "แทคติกทีม", imgTab4: "โค้ชฝึกซ้อม", imgTab5: "คุณสมบัติ",
         zoomHint: "🔍 คลิกเพื่อขยายภาพขนาดเต็ม", descTitle: "📋 วิเคราะห์แทคติกและข้อแนะนำการเล่น", playerPadTitle: "🎮 จอยที่นักแข่งคนนี้เลือกใช้",
         viewSpecHint: "(ดูสเปกผลทดสอบ →)", reviewSecTitle: "⭐ ความคิดเห็นและรีวิวจากผู้ใช้จริง", submitBtn: "ส่งความคิดเห็น",
@@ -330,6 +373,8 @@ function buildIndividualTacticPages(headerHtml, footerHtml, uniqueTactics, tacti
       setTxt('tabNavTactics', t.navTactics);
       setTxt('tabNavPads', t.navController);
       setTxt('tabNavMeta', t.navMeta);
+      setTxt('tabNavCompare', t.navCompare);
+      setTxt('tabNavTester', t.navTester);
       setCls('.t-back-btn', t.backBtn);
       setCls('.t-img-tab1', t.imgTab1);
       setCls('.t-img-tab2', t.imgTab2);
@@ -487,16 +532,14 @@ function buildIndividualPadPages(headerHtml, footerHtml, pads, uniqueTactics) {
     let pageHeader = headerHtml
       .replace(/<link rel="canonical" href="[^"]*">/, `<link rel="canonical" href="https://wiseplay.co.kr/controllers/${slug}/">`)
       .replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeHtml(p.padName)} 레이턴시·폴링레이트 실측 벤치마크 | WISEPLAY</title>`)
-      .replace(/<meta\s+name="description"[^>]*>/i, `<meta name="description" id="metaDesc" content="${escapeHtml(p.padName)} (${escapeHtml(p.stickMech || '')}) 유선·무선 폴링레이트 및 스틱·버튼 인풋랙 실측 벤치마크 리뷰 - WISEPLAY">`)
+      .replace(/<meta\s+name="description"[^>]*>/i, `<meta name="description" id="metaDesc" content="${escapeHtml(p.padName)} (${escapeHtml(p.stickMech || p.specStick || '')}) 유선·무선 폴링레이트 및 스틱·버튼 인풋랙 실측 벤치마크 리뷰 - WISEPLAY">`)
       .replace('id="controlsBar"', 'id="controlsBar" style="display:none;"')
       .replace('class="tab-btn active" id="tabNavTactics"', 'class="tab-btn" id="tabNavTactics"')
       .replace('class="tab-btn" id="tabNavPads"', 'class="tab-btn active" id="tabNavPads"');
 
     const ytId = extractYoutubeId(p.ytUrl);
     const hasVideo = Boolean(ytId || (p.ytUrl && p.ytUrl.trim() !== '' && p.ytUrl.trim() !== '-'));
-    const mainThumb = ytId
-      ? `https://img.youtube.com/vi/${ytId}/hqdefault.jpg`
-      : (p.imgUrl || '/logo.png');
+    const mainThumb = getPadThumb(p);
 
     const tiers = [
       { label: '스틱', val: p.gradeStick },
@@ -585,6 +628,44 @@ function buildIndividualPadPages(headerHtml, footerHtml, pads, uniqueTactics) {
         </div>
       </div>` : '';
 
+    const myMech = (p.specStick || p.stickMech || '').toUpperCase().trim();
+    const myScore = Number(p.metaScore) || 80;
+    const relatedPads = pads
+      .filter(other => other._resolvedSlug !== slug)
+      .map(other => {
+        const oMech = (other.specStick || other.stickMech || '').toUpperCase().trim();
+        const sameMech = myMech && oMech === myMech ? 30 : 0;
+        const scoreDiff = Math.abs((Number(other.metaScore) || 80) - myScore);
+        return { item: other, rank: sameMech - scoreDiff * 2 };
+      })
+      .sort((a, b) => b.rank - a.rank)
+      .slice(0, 3)
+      .map(x => x.item);
+
+    const relatedPadsHtml = relatedPads.length > 0 ? `
+      <div class="related-section">
+        <h4>🎮 함께 비교해 볼 만한 동급 컨트롤러</h4>
+        <div class="related-grid">
+          ${relatedPads.map(rp => `
+            <div class="related-card">
+              <a href="/controllers/${rp._resolvedSlug}/" class="related-card-link">
+                <div class="related-thumb">
+                  <img src="${escapeHtml(getPadThumb(rp))}" alt="${escapeHtml(rp.padName)}">
+                </div>
+                <div class="related-body">
+                  <div class="related-top">
+                    <span class="card-badge">${escapeHtml(rp.specStick || rp.stickMech || 'PAD')}</span>
+                    <span class="related-score">${escapeHtml(rp.metaScore || '80')}점</span>
+                  </div>
+                  <div class="related-title">${escapeHtml(rp.padName)}</div>
+                  <div class="related-sub">${rp.wStickLat ? `유선 스틱 ${escapeHtml(rp.wStickLat)}ms` : '상세 벤치마크 보기'}</div>
+                </div>
+              </a>
+              <a href="/compare/?a=${slug}&amp;b=${rp._resolvedSlug}" class="related-vs-btn">⚔️ ${escapeHtml(p.padName)} vs 바로 비교</a>
+            </div>`).join('')}
+        </div>
+      </div>` : '';
+
     const mainHtml = `
   <main>
     <section id="detail-view-pads" class="detail-view-container" style="display:block;">
@@ -593,7 +674,11 @@ function buildIndividualPadPages(headerHtml, footerHtml, pads, uniqueTactics) {
       <div class="detail-view-header">
         <span class="card-badge" style="background:rgba(0,180,216,0.2); color:var(--accent-blue);">BENCHMARK &amp; USER REVIEW</span>
         <h2 id="viewPadName">${escapeHtml(p.padName)}</h2>
-        <p id="viewPadSub">스틱 방식: ${escapeHtml(p.stickMech || '-')} | 키매핑: ${escapeHtml(p.keyMap || '-')} | 매크로: ${escapeHtml(p.macro || '-')}</p>
+        <p id="viewPadSub">스틱 방식: ${escapeHtml(p.specStick || p.stickMech || '-')} | 키매핑: ${escapeHtml(p.keyMap || '-')} | 매크로: ${escapeHtml(p.macro || '-')}</p>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <a href="/compare/?a=${slug}" class="compare-jump-btn">⚔️ 다른 패드와 1:1 스펙·인풋랙 비교하기 &rarr;</a>
+          <a href="/tester/" class="compare-jump-btn" style="border-color:rgba(0,180,216,0.45); color:var(--accent-blue); background:rgba(0,180,216,0.12);">🕹️ 내 패드 스틱·폴링레이트 테스트 &rarr;</a>
+        </div>
       </div>
 
       <div class="dual-dashboard" style="grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));">
@@ -679,6 +764,8 @@ function buildIndividualPadPages(headerHtml, footerHtml, pads, uniqueTactics) {
           <div class="comment-list" id="padCommentList"></div>
         </div>
       </div>
+
+      ${relatedPadsHtml}
     </section>
   </main>`;
 
@@ -701,7 +788,7 @@ function buildIndividualPadPages(headerHtml, footerHtml, pads, uniqueTactics) {
 
     const I18N = {
       ko: {
-        contactText: "비즈니스 문의", navTactics: "Tactics (전술 DB) ▾", navController: "Controller (패드 벤치마크) ▾", navMeta: "🔥 Daily Meta",
+        contactText: "비즈니스 문의", navTactics: "Tactics (전술 DB) ▾", navController: "Controller (패드 벤치마크) ▾", navMeta: "🔥 Daily Meta", navCompare: "⚔️ 패드 1:1 비교기", navTester: "🕹️ 웹 패드 자가 테스트",
         backBtn: "목록으로 돌아가기", dashSub1: "폴링/레이턴시 실측 종합 벤치", padIntroTitle: "📝 패드 실측 분석 및 소개",
         padUsersTitle: "🏆 이 패드를 사용하는 선수 / 프로게이머", benchTitle: "📊 3대 연결 모드 정밀 벤치마크",
         thMode: "연결 방식", thPoll: "폴링레이트 (Hz)", thSlat: "스틱 레이턴시 (ms)", thBlat: "버튼 레이턴시 (ms)",
@@ -709,7 +796,7 @@ function buildIndividualPadPages(headerHtml, footerHtml, pads, uniqueTactics) {
         reviewSecTitle: "🎮 유저 실사용 평점 & 리뷰 작성", submitBtn: "등록"
       },
       en: {
-        contactText: "Contact & Partnership", navTactics: "Tactics DB ▾", navController: "Controller Benchmarks ▾", navMeta: "🔥 Daily Meta",
+        contactText: "Contact & Partnership", navTactics: "Tactics DB ▾", navController: "Controller Benchmarks ▾", navMeta: "🔥 Daily Meta", navCompare: "⚔️ 1:1 Pad Compare", navTester: "🕹️ Gamepad Tester",
         backBtn: "Back to List", dashSub1: "Measured Polling & Latency Composite Bench", padIntroTitle: "📝 Controller Review & Analysis",
         padUsersTitle: "🏆 Pro Players Using This Pad", benchTitle: "📊 3-Mode Latency Benchmark",
         thMode: "Connection", thPoll: "Polling (Hz)", thSlat: "Stick Latency (ms)", thBlat: "Button Latency (ms)",
@@ -717,7 +804,7 @@ function buildIndividualPadPages(headerHtml, footerHtml, pads, uniqueTactics) {
         reviewSecTitle: "🎮 User Ratings & Practical Reviews", submitBtn: "Post"
       },
       vi: {
-        contactText: "Liên hệ hợp tác", navTactics: "Chiến thuật (DB) ▾", navController: "Tay cầm (Benchmark) ▾", navMeta: "🔥 Daily Meta",
+        contactText: "Liên hệ hợp tác", navTactics: "Chiến thuật (DB) ▾", navController: "Tay cầm (Benchmark) ▾", navMeta: "🔥 Daily Meta", navCompare: "⚔️ So sánh tay cầm 1:1", navTester: "🕹️ Kiểm tra tay cầm Web",
         backBtn: "Quay lại danh sách", dashSub1: "Điểm chuẩn đo đạc Polling & Độ trễ", padIntroTitle: "📝 Đánh Giá & Giới Thiệu Tay Cầm",
         padUsersTitle: "🏆 Tuyển Thủ Chuyên Nghiệp Dùng Tay Cầm Này", benchTitle: "📊 Đo Đạc 3 Chế Độ Kết Nối",
         thMode: "Kết nối", thPoll: "Polling (Hz)", thSlat: "Độ trễ cần (ms)", thBlat: "Độ trễ nút (ms)",
@@ -725,7 +812,7 @@ function buildIndividualPadPages(headerHtml, footerHtml, pads, uniqueTactics) {
         reviewSecTitle: "🎮 Đánh Giá Thực Tế Từ Người Dùng", submitBtn: "Gửi"
       },
       th: {
-        contactText: "ติดต่อธุรกิจ", navTactics: "แผนการเล่น (DB) ▾", navController: "จอยคอนโทรลเลอร์ (Benchmark) ▾", navMeta: "🔥 Daily Meta",
+        contactText: "ติดต่อธุรกิจ", navTactics: "แผนการเล่น (DB) ▾", navController: "จอยคอนโทรลเลอร์ (Benchmark) ▾", navMeta: "🔥 Daily Meta", navCompare: "⚔️ เปรียบเทียบจอย 1:1", navTester: "🕹️ ทดสอบจอยบนเว็บ",
         backBtn: "กลับสู่หน้ารายการ", dashSub1: "คะแนนทดสอบ Polling Rate และ Latency ตัวจริง", padIntroTitle: "📝 รีวิวและวิเคราะห์จอยคอนโทรลเลอร์",
         padUsersTitle: "🏆 นักแข่งมืออาชีพที่ใช้จอยรุ่นนี้", benchTitle: "📊 ผลทดสอบความเร็ว 3 โหมดการเชื่อมต่อ",
         thMode: "การเชื่อมต่อ", thPoll: "Polling (Hz)", thSlat: "ดีเลย์แกนอนาล็อก (ms)", thBlat: "ดีเลย์ปุ่มกด (ms)",
@@ -785,6 +872,8 @@ function buildIndividualPadPages(headerHtml, footerHtml, pads, uniqueTactics) {
       setTxt('tabNavTactics', t.navTactics);
       setTxt('tabNavPads', t.navController);
       setTxt('tabNavMeta', t.navMeta);
+      setTxt('tabNavCompare', t.navCompare);
+      setTxt('tabNavTester', t.navTester);
       setCls('.t-back-btn', t.backBtn);
       setTxt('t-dash-sub1', t.dashSub1);
       setTxt('t-pad-intro-title', t.padIntroTitle);
@@ -876,7 +965,1056 @@ function buildIndividualPadPages(headerHtml, footerHtml, pads, uniqueTactics) {
 }
 
 // ==========================================
-// 3. 메인 페이지 카드 정적 생성
+// 3. 패드 1:1 스펙·레이턴시 비교기 생성 (/compare/)
+// ==========================================
+function buildComparePage(headerHtml, footerHtml, pads) {
+  const dir = path.join('compare');
+  if (!fs.existsSync(dir)) fs.mkdirSync(dir, { recursive: true });
+
+  const compareStyle = `
+  <style>
+    .cmp-wrap { max-width: 1180px; margin: 0 auto; }
+    .cmp-hero {
+      background: linear-gradient(135deg, #141926 0%, #1b2234 100%);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    .cmp-hero h1 { font-size: 1.55rem; font-weight: 900; color: #fff; margin-bottom: 6px; }
+    .cmp-hero p { font-size: 0.9rem; color: var(--text-muted); }
+    .cmp-presets { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 14px; }
+    .cmp-preset-btn {
+      background: #10141d;
+      border: 1px solid #2d3548;
+      color: #cbd5e1;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .cmp-preset-btn:hover { border-color: var(--accent-color); color: var(--accent-color); }
+
+    .cmp-selector-bar {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr auto;
+      gap: 12px;
+      align-items: center;
+      background: #161a24;
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      padding: 16px;
+      margin-bottom: 20px;
+      position: sticky;
+      top: 76px;
+      z-index: 50;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.45);
+    }
+    .cmp-select {
+      width: 100%;
+      padding: 11px 14px;
+      background: #10131b;
+      border: 1px solid #353e54;
+      border-radius: 9px;
+      color: #fff;
+      font-size: 0.95rem;
+      font-weight: 800;
+      outline: none;
+      cursor: pointer;
+    }
+    .cmp-select:focus { border-color: var(--accent-color); }
+    .cmp-vs-badge {
+      background: var(--accent-gold);
+      color: #0b0d11;
+      font-weight: 900;
+      font-size: 0.85rem;
+      padding: 8px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      border: none;
+    }
+    .cmp-share-btn {
+      background: #232a3a;
+      color: #fff;
+      border: 1px solid #3a445d;
+      padding: 10px 14px;
+      border-radius: 9px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .cmp-share-btn:hover { border-color: var(--accent-color); color: var(--accent-color); }
+
+    .cmp-cards-row { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-bottom: 22px; }
+    .cmp-pad-card {
+      background: #181c26;
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .cmp-pad-card.winner { border-color: rgba(0, 255, 136, 0.55); box-shadow: 0 0 18px rgba(0, 255, 136, 0.08); }
+    .cmp-pad-top { display: flex; gap: 14px; align-items: center; }
+    .cmp-pad-thumb {
+      width: 120px;
+      height: 82px;
+      background: #0e1117;
+      border-radius: 8px;
+      overflow: hidden;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .cmp-pad-thumb img { width: 100%; height: 100%; object-fit: cover; }
+    .cmp-pad-meta { flex: 1; min-width: 0; }
+    .cmp-pad-name { font-size: 1.15rem; font-weight: 900; color: #fff; margin: 4px 0; }
+    .cmp-pad-score-row { display: flex; justify-content: space-between; align-items: center; padding-top: 10px; border-top: 1px solid #262c3b; }
+    .cmp-score-num { font-size: 1.8rem; font-weight: 900; color: var(--accent-color); }
+    .cmp-detail-link { color: var(--accent-blue); font-size: 0.82rem; font-weight: 700; text-decoration: none; }
+    .cmp-detail-link:hover { text-decoration: underline; }
+
+    .cmp-panel {
+      background: #161a23;
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+    .cmp-panel-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+    .cmp-panel h2 { font-size: 1.08rem; font-weight: 800; color: var(--accent-color); }
+    .cmp-summary-pill {
+      font-size: 0.8rem;
+      background: #10141d;
+      border: 1px solid #2c3448;
+      padding: 5px 12px;
+      border-radius: 999px;
+      color: #e2e8f0;
+      font-weight: 700;
+    }
+
+    .cmp-lat-group { margin-bottom: 16px; padding-bottom: 14px; border-bottom: 1px solid #242a38; }
+    .cmp-lat-group:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: none; }
+    .cmp-lat-title { font-size: 0.92rem; font-weight: 800; color: #fff; margin-bottom: 10px; }
+    .cmp-metric-row { display: grid; grid-template-columns: 150px 1fr; gap: 12px; align-items: center; margin-bottom: 10px; }
+    .cmp-metric-label { font-size: 0.82rem; color: var(--text-muted); font-weight: 700; }
+    .cmp-bars-stack { display: flex; flex-direction: column; gap: 6px; }
+    .cmp-bar-line { display: grid; grid-template-columns: 120px 1fr 84px; gap: 8px; align-items: center; }
+    .cmp-bar-name { font-size: 0.76rem; color: #cbd5e1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .cmp-bar-track { height: 10px; background: #0e1118; border-radius: 999px; overflow: hidden; }
+    .cmp-bar-fill { height: 100%; border-radius: 999px; background: #475569; transition: width 0.25s ease; }
+    .cmp-bar-fill.win { background: var(--accent-color); }
+    .cmp-bar-val { font-size: 0.8rem; font-weight: 800; color: #cbd5e1; text-align: right; }
+    .cmp-bar-val.win { color: var(--accent-color); }
+
+    .cmp-table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+    .cmp-table th, .cmp-table td { padding: 10px 12px; border-bottom: 1px solid #252b39; text-align: center; }
+    .cmp-table th { background: #1e2432; color: var(--text-muted); font-weight: 800; }
+    .cmp-table td:first-child, .cmp-table th:first-child { text-align: left; width: 24%; color: var(--text-muted); font-weight: 700; }
+    .cmp-cell-win { background: rgba(0, 255, 136, 0.09); color: var(--accent-color); font-weight: 900; }
+    .cmp-row-diff td:first-child { color: var(--accent-gold); }
+    .cmp-filter-label { display: inline-flex; align-items: center; gap: 6px; font-size: 0.82rem; color: #cbd5e1; cursor: pointer; font-weight: 700; }
+
+    .cmp-pros-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .cmp-pros-box { background: #11151e; border: 1px solid #252b39; border-radius: 10px; padding: 14px; }
+    .cmp-pros-box h3 { font-size: 0.95rem; font-weight: 800; color: #fff; margin-bottom: 10px; }
+    .cmp-pros-box p { font-size: 0.84rem; color: #cbd5e1; line-height: 1.6; white-space: pre-line; }
+
+    @media (max-width: 820px) {
+      .cmp-selector-bar { grid-template-columns: 1fr; position: static; }
+      .cmp-cards-row, .cmp-pros-grid { grid-template-columns: 1fr; }
+      .cmp-metric-row { grid-template-columns: 1fr; gap: 6px; }
+      .cmp-bar-line { grid-template-columns: 90px 1fr 72px; }
+    }
+  </style>`;
+
+  let pageHeader = headerHtml
+    .replace(/<link rel="canonical" href="[^"]*">/, '<link rel="canonical" href="https://wiseplay.co.kr/compare/">')
+    .replace(/<title>[\s\S]*?<\/title>/, '<title>게이밍 패드 1:1 스펙·인풋랙 정밀 비교기 | WISEPLAY</title>')
+    .replace(/<meta\s+name="description"[^>]*>/i, '<meta name="description" id="metaDesc" content="50여 종 게이밍 컨트롤러의 유선·무선 인풋랙(ms), 폴링레이트(Hz), 12개 티어 등급 및 16개 하드웨어 스펙을 1:1로 정밀 비교하세요 - WISEPLAY">')
+    .replace('id="controlsBar"', 'id="controlsBar" style="display:none;"')
+    .replace('class="tab-btn active" id="tabNavTactics"', 'class="tab-btn" id="tabNavTactics"')
+    .replace('class="tab-btn" id="tabNavPads"', 'class="tab-btn active" id="tabNavPads"')
+    .replace('</head>', compareStyle + '\n</head>');
+
+  const sortedPads = [...pads].sort((a, b) => (Number(b.metaScore) || 0) - (Number(a.metaScore) || 0));
+  const compactPads = sortedPads.map(p => ({
+    slug: p._resolvedSlug,
+    name: p.padName || '-',
+    score: Number(p.metaScore) || 80,
+    thumb: getPadThumb(p),
+    stickMech: p.specStick || p.stickMech || '-',
+    wPoll: p.wPoll || '', wStickLat: p.wStickLat || '', wBtnLat: p.wBtnLat || '',
+    dPoll: p.dPoll || '', dStickLat: p.dStickLat || '', dBtnLat: p.dBtnLat || '',
+    bPoll: p.bPoll || '', bStickLat: p.bStickLat || '', bBtnLat: p.bBtnLat || '',
+    grades: {
+      '스틱': p.gradeStick || '-', '버튼': p.gradeBtn || '-', 'D패드': p.gradeDpad || '-',
+      '범퍼': p.gradeBumper || '-', '트리거': p.gradeTrigger || '-', '백버튼': p.gradeBack || '-',
+      '내구성': p.gradeDurable || '-', '그립감': p.gradeGrip || '-', '자이로': p.gradeGyro || '-',
+      '진동': p.gradeVibe || '-', '인풋랙': p.gradeInputlag || '-', '가격': p.gradePrice || '-'
+    },
+    specs: {
+      '스틱 센서': p.specStick || p.stickMech || '-', '액션 버튼': p.specBtn || '-',
+      '트리거': p.specTrigger || '-', 'D패드': p.specDpad || '-',
+      '범퍼': p.specBumper || '-', '백버튼 스위치': p.specBack || '-',
+      '백버튼 수': p.specBackCount || '-', '추가 범퍼': p.specExtraBumper || '-',
+      '그립 진동': p.specGripVibe || '-', '트리거 진동': p.specTriggerVibe || '-',
+      '스틱 장력 조절': p.specTension || '-', '오디오 잭': p.specAudio || '-',
+      'PC 전용 앱': p.specApp || '-', '충전독': p.specDock || '-',
+      '매크로': p.specMacro || p.macro || '-', '스위치 호환': p.specHotSwap || '-'
+    },
+    pros: p.pros || '-',
+    cons: p.cons || '-'
+  }));
+
+  const slugSet = new Set(compactPads.map(p => p.slug));
+  const candidatePresets = [
+    { a: 'ttmax', b: 'g7pro8k', label: 'Gulikit TT Max vs G7 PRO 8K' },
+    { a: 'apex6pro', b: 'vader5pro', label: 'Apex 6 Pro vs Vader 5 Pro' },
+    { a: 'beitong-kunpeng-40e', b: 'kunpeng706d', label: 'Kunpeng 40E vs 70 6D' },
+    { a: 'xenoplus', b: 't3lite', label: '가성비 대결: Xeno Plus vs T3 Lite' },
+    { a: 'razer-wolverine-v4-pro', b: 'scuf-nemesis-pro-8k', label: '8K 플래그십: V4 Pro vs Nemesis 8K' }
+  ].filter(pr => slugSet.has(pr.a) && slugSet.has(pr.b));
+
+  const presetsHtml = candidatePresets.map(pr =>
+    `<button type="button" class="cmp-preset-btn" onclick="applyPreset('${pr.a}','${pr.b}')">⚔️ ${escapeHtml(pr.label)}</button>`
+  ).join('\n');
+
+  const mainHtml = `
+  <main class="cmp-wrap">
+    <section class="cmp-hero">
+      <h1>⚔️ 게이밍 패드 1:1 스펙·레이턴시 정밀 비교기</h1>
+      <p>WISEPLAY에서 직접 계측한 ${compactPads.length}종 컨트롤러의 유·무선 인풋랙(ms), 폴링레이트(Hz), 12개 티어 등급 및 16개 하드웨어 사양을 한눈에 비교하세요.</p>
+      <div class="cmp-presets">${presetsHtml}</div>
+    </section>
+
+    <div class="cmp-selector-bar">
+      <select id="padSelectA" class="cmp-select" onchange="onSelectChange()"></select>
+      <button type="button" class="cmp-vs-badge" onclick="swapPads()" title="좌우 패드 바꾸기">⇄ VS</button>
+      <select id="padSelectB" class="cmp-select" onchange="onSelectChange()"></select>
+      <button type="button" class="cmp-share-btn" id="copyCompareBtn" onclick="copyCompareUrl()">🔗 비교 링크 복사</button>
+    </div>
+
+    <div class="cmp-cards-row" id="cmpHeroCards"></div>
+
+    <section class="cmp-panel">
+      <div class="cmp-panel-head">
+        <h2>⚡ 3대 연결 모드 레이턴시 &amp; 폴링레이트 실측 대결</h2>
+        <span class="cmp-summary-pill">지연율(ms)은 낮을수록, 폴링레이트(Hz)는 높을수록 우수</span>
+      </div>
+      <div id="cmpLatencyBody"></div>
+    </section>
+
+    <section class="cmp-panel">
+      <div class="cmp-panel-head">
+        <h2>🏆 12개 세부 항목 티어 등급 비교 (S ~ F)</h2>
+        <span class="cmp-summary-pill" id="cmpTierSummary"></span>
+      </div>
+      <div style="overflow-x:auto;">
+        <table class="cmp-table" id="cmpTierTable"></table>
+      </div>
+    </section>
+
+    <section class="cmp-panel">
+      <div class="cmp-panel-head">
+        <h2>📊 16개 하드웨어 스펙 정밀 비교</h2>
+        <label class="cmp-filter-label">
+          <input type="checkbox" id="diffOnlyToggle" onchange="renderCompare()"> 다른 스펙만 보기
+        </label>
+      </div>
+      <div style="overflow-x:auto;">
+        <table class="cmp-table" id="cmpSpecTable"></table>
+      </div>
+    </section>
+
+    <section class="cmp-panel">
+      <div class="cmp-panel-head">
+        <h2>⚖️ 실측 기반 장단점 나란히 보기</h2>
+      </div>
+      <div class="cmp-pros-grid" id="cmpProsCons"></div>
+    </section>
+
+    <section class="editorial-guide-section" style="margin-top:28px;">
+      <div class="section-header-row" style="margin-bottom:12px;">
+        <h2 class="section-title">📘 게이밍 컨트롤러 1:1 비교 시 핵심 체크 포인트</h2>
+      </div>
+      <div class="editorial-guide-grid">
+        <article class="editorial-card">
+          <h3>1. 폴링레이트(Hz)보다 실제 스틱·버튼 레이턴시(ms)</h3>
+          <p>스펙표에 1,000Hz 또는 8,000Hz가 표기되어 있어도 내부 칩셋 처리 속도에 따라 실제 입력 지연(ms)은 2ms에서 20ms 이상까지 크게 벌어집니다. 경쟁형 축구·FPS 게임에서는 유선 및 2.4GHz 동글 기준 5ms 미만의 제품을 우선 비교하는 것이 체감에 가장 직접적입니다.</p>
+        </article>
+        <article class="editorial-card">
+          <h3>2. 스틱 센서(TMR·홀이펙트·정전식)와 버튼 스위치 성향</h3>
+          <p>내구성과 쏠림 방지 면에서는 TMR과 정전식, 홀이펙트 센서가 유리하며, 액션 버튼과 D패드는 손가락 피로도가 적은 멤브레인 방식과 즉각적인 클릭감을 주는 마이크로 스위치 방식 중 본인 플레이 스타일에 맞는 구성을 선택해야 합니다.</p>
+        </article>
+      </div>
+    </section>
+  </main>`;
+
+  const compareScript = `
+  <script>
+    const COMPARE_PADS = ${safeJson(compactPads)};
+    const PAD_BY_SLUG = {};
+    COMPARE_PADS.forEach(function(p) { PAD_BY_SLUG[p.slug] = p; });
+
+    const GRADE_RANK = { S: 6, A: 5, B: 4, C: 3, D: 2, F: 1 };
+    const GRADE_CLASS = { S: 'tier-s', A: 'tier-a', B: 'tier-b', C: 'tier-c', F: 'tier-f' };
+    let currentLang = 'ko';
+    try { currentLang = localStorage.getItem('wiseplay_lang') || 'ko'; } catch (e) {}
+
+    function esc(str) {
+      if (!str) return '';
+      return String(str).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    }
+
+    function handleBrandClick(e) { e.preventDefault(); window.location.href = '/'; }
+    function switchTab(tab) { window.location.href = tab === 'pads' ? '/#controller' : '/#tactics'; }
+    function changeSort(tab, mode) { window.location.href = tab === 'pads' ? '/#controller' : '/#tactics'; }
+    function setLang(lang) {
+      currentLang = lang;
+      try { localStorage.setItem('wiseplay_lang', lang); } catch (e) {}
+      document.querySelectorAll('.lang-btn').forEach(function(btn) {
+        btn.classList.toggle('active', btn.id === 'btn-lang-' + lang);
+      });
+    }
+
+    function initSelectors() {
+      const selA = document.getElementById('padSelectA');
+      const selB = document.getElementById('padSelectB');
+      const opts = COMPARE_PADS.map(function(p) {
+        return '<option value="' + esc(p.slug) + '">[' + p.score + '점] ' + esc(p.name) + ' (' + esc(p.stickMech) + ')</option>';
+      }).join('');
+      selA.innerHTML = opts;
+      selB.innerHTML = opts;
+
+      const params = new URLSearchParams(window.location.search);
+      const qA = params.get('a');
+      const qB = params.get('b');
+
+      let slugA = (qA && PAD_BY_SLUG[qA]) ? qA : (PAD_BY_SLUG['ttmax'] ? 'ttmax' : COMPARE_PADS[0].slug);
+      let slugB = (qB && PAD_BY_SLUG[qB]) ? qB : (PAD_BY_SLUG['g7pro8k'] ? 'g7pro8k' : (COMPARE_PADS[1] ? COMPARE_PADS[1].slug : COMPARE_PADS[0].slug));
+      if (slugA === slugB && COMPARE_PADS.length > 1) {
+        slugB = COMPARE_PADS.find(function(p) { return p.slug !== slugA; }).slug;
+      }
+
+      selA.value = slugA;
+      selB.value = slugB;
+      renderCompare();
+    }
+
+    function onSelectChange() {
+      const a = document.getElementById('padSelectA').value;
+      const b = document.getElementById('padSelectB').value;
+      try { history.replaceState(null, '', '/compare/?a=' + encodeURIComponent(a) + '&b=' + encodeURIComponent(b)); } catch (e) {}
+      renderCompare();
+    }
+
+    function applyPreset(slugA, slugB) {
+      document.getElementById('padSelectA').value = slugA;
+      document.getElementById('padSelectB').value = slugB;
+      onSelectChange();
+    }
+
+    function swapPads() {
+      const selA = document.getElementById('padSelectA');
+      const selB = document.getElementById('padSelectB');
+      const tmp = selA.value;
+      selA.value = selB.value;
+      selB.value = tmp;
+      onSelectChange();
+    }
+
+    function copyCompareUrl() {
+      const url = window.location.href;
+      const btn = document.getElementById('copyCompareBtn');
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function() {
+          btn.innerText = '✅ 링크 복사 완료!';
+          setTimeout(function() { btn.innerText = '🔗 비교 링크 복사'; }, 1800);
+        });
+      } else {
+        prompt('아래 비교 링크를 복사해 주세요:', url);
+      }
+    }
+
+    function renderBarMetric(label, valA, valB, nameA, nameB, unit, lowerIsBetter) {
+      const numA = parseFloat(valA);
+      const numB = parseFloat(valB);
+      const hasA = !isNaN(numA);
+      const hasB = !isNaN(numB);
+      if (!hasA && !hasB) return '';
+
+      let winA = false, winB = false;
+      if (hasA && hasB && numA !== numB) {
+        if (lowerIsBetter) { winA = numA < numB; winB = numB < numA; }
+        else { winA = numA > numB; winB = numB > numA; }
+      } else if (hasA && !hasB) { winA = true; }
+      else if (!hasA && hasB) { winB = true; }
+
+      const maxRef = Math.max(hasA ? numA : 0, hasB ? numB : 0, lowerIsBetter ? 10 : 1000);
+      const pctA = hasA ? Math.min(100, Math.max(6, (numA / maxRef) * 100)) : 0;
+      const pctB = hasB ? Math.min(100, Math.max(6, (numB / maxRef) * 100)) : 0;
+
+      return '<div class="cmp-metric-row">' +
+        '<div class="cmp-metric-label">' + label + '</div>' +
+        '<div class="cmp-bars-stack">' +
+          '<div class="cmp-bar-line">' +
+            '<span class="cmp-bar-name">' + esc(nameA) + '</span>' +
+            '<div class="cmp-bar-track"><div class="cmp-bar-fill ' + (winA ? 'win' : '') + '" style="width:' + pctA + '%"></div></div>' +
+            '<span class="cmp-bar-val ' + (winA ? 'win' : '') + '">' + (hasA ? numA + ' ' + unit : '미지원') + '</span>' +
+          '</div>' +
+          '<div class="cmp-bar-line">' +
+            '<span class="cmp-bar-name">' + esc(nameB) + '</span>' +
+            '<div class="cmp-bar-track"><div class="cmp-bar-fill ' + (winB ? 'win' : '') + '" style="width:' + pctB + '%"></div></div>' +
+            '<span class="cmp-bar-val ' + (winB ? 'win' : '') + '">' + (hasB ? numB + ' ' + unit : '미지원') + '</span>' +
+          '</div>' +
+        '</div>' +
+      '</div>';
+    }
+
+    function renderCompare() {
+      const a = PAD_BY_SLUG[document.getElementById('padSelectA').value];
+      const b = PAD_BY_SLUG[document.getElementById('padSelectB').value];
+      if (!a || !b) return;
+
+      const scoreWinA = a.score > b.score;
+      const scoreWinB = b.score > a.score;
+      document.getElementById('cmpHeroCards').innerHTML = [
+        { p: a, win: scoreWinA },
+        { p: b, win: scoreWinB }
+      ].map(function(obj) {
+        const p = obj.p;
+        return '<div class="cmp-pad-card ' + (obj.win ? 'winner' : '') + '">' +
+          '<div class="cmp-pad-top">' +
+            '<div class="cmp-pad-thumb"><img src="' + esc(p.thumb) + '" alt="' + esc(p.name) + '" onerror="this.src=\'/logo.png\'"></div>' +
+            '<div class="cmp-pad-meta">' +
+              '<span class="card-badge">' + esc(p.stickMech) + '</span>' +
+              '<div class="cmp-pad-name">' + esc(p.name) + '</div>' +
+              '<a href="/controllers/' + esc(p.slug) + '/" class="cmp-detail-link">상세 벤치마크 리뷰 보기 &rarr;</a>' +
+            '</div>' +
+          '</div>' +
+          '<div class="cmp-pad-score-row">' +
+            '<span style="font-size:0.8rem; color:var(--text-muted); font-weight:700;">WISE META SCORE ' + (obj.win ? '👑' : '') + '</span>' +
+            '<span class="cmp-score-num">' + p.score + ' <small style="font-size:0.85rem; color:#717b88;">/ 100</small></span>' +
+          '</div>' +
+        '</div>';
+      }).join('');
+
+      const modeDefs = [
+        { title: '🔌 유선 (Wired)', p: ['wPoll', 'wStickLat', 'wBtnLat'] },
+        { title: '📡 2.4GHz 동글 (Dongle)', p: ['dPoll', 'dStickLat', 'dBtnLat'] },
+        { title: '🔵 블루투스 (Bluetooth)', p: ['bPoll', 'bStickLat', 'bBtnLat'] }
+      ];
+      const latHtml = modeDefs.map(function(m) {
+        const r1 = renderBarMetric('폴링레이트', a[m.p[0]], b[m.p[0]], a.name, b.name, 'Hz', false);
+        const r2 = renderBarMetric('스틱 레이턴시', a[m.p[1]], b[m.p[1]], a.name, b.name, 'ms', true);
+        const r3 = renderBarMetric('버튼 레이턴시', a[m.p[2]], b[m.p[2]], a.name, b.name, 'ms', true);
+        if (!r1 && !r2 && !r3) return '';
+        return '<div class="cmp-lat-group"><div class="cmp-lat-title">' + m.title + '</div>' + r1 + r2 + r3 + '</div>';
+      }).join('');
+      document.getElementById('cmpLatencyBody').innerHTML = latHtml || '<p style="color:var(--text-muted);">비교 가능한 실측 데이터가 없습니다.</p>';
+
+      let winsA = 0, winsB = 0, ties = 0;
+      const gradeKeys = Object.keys(a.grades);
+      const tierRows = gradeKeys.map(function(k) {
+        const gA = (a.grades[k] || '-').trim().toUpperCase();
+        const gB = (b.grades[k] || '-').trim().toUpperCase();
+        const rA = GRADE_RANK[gA] || 0;
+        const rB = GRADE_RANK[gB] || 0;
+        let clsA = '', clsB = '';
+        if (rA > 0 && rB > 0) {
+          if (rA > rB) { winsA++; clsA = 'cmp-cell-win'; }
+          else if (rB > rA) { winsB++; clsB = 'cmp-cell-win'; }
+          else { ties++; }
+        }
+        return '<tr>' +
+          '<td>' + k + '</td>' +
+          '<td class="' + clsA + '"><span class="' + (GRADE_CLASS[gA] || '') + '" style="font-size:1.05rem; font-weight:900;">' + esc(gA) + '</span></td>' +
+          '<td class="' + clsB + '"><span class="' + (GRADE_CLASS[gB] || '') + '" style="font-size:1.05rem; font-weight:900;">' + esc(gB) + '</span></td>' +
+        '</tr>';
+      }).join('');
+      document.getElementById('cmpTierSummary').innerText = a.name + ' 우세 ' + winsA + ' · 동률 ' + ties + ' · ' + b.name + ' 우세 ' + winsB;
+      document.getElementById('cmpTierTable').innerHTML =
+        '<thead><tr><th>평가 항목</th><th>' + esc(a.name) + '</th><th>' + esc(b.name) + '</th></tr></thead><tbody>' + tierRows + '</tbody>';
+
+      const diffOnly = document.getElementById('diffOnlyToggle').checked;
+      const specKeys = Object.keys(a.specs);
+      const specRows = specKeys.map(function(k) {
+        const vA = (a.specs[k] || '-').trim();
+        const vB = (b.specs[k] || '-').trim();
+        const isDiff = vA !== vB;
+        if (diffOnly && !isDiff) return '';
+        return '<tr class="' + (isDiff ? 'cmp-row-diff' : '') + '">' +
+          '<td>' + k + (isDiff ? ' •' : '') + '</td>' +
+          '<td>' + esc(vA) + '</td>' +
+          '<td>' + esc(vB) + '</td>' +
+        '</tr>';
+      }).join('');
+      document.getElementById('cmpSpecTable').innerHTML =
+        '<thead><tr><th>스펙 항목</th><th>' + esc(a.name) + '</th><th>' + esc(b.name) + '</th></tr></thead>' +
+        '<tbody>' + (specRows || '<tr><td colspan="3" style="text-align:center; color:var(--text-muted);">두 패드의 모든 하드웨어 스펙이 동일합니다.</td></tr>') + '</tbody>';
+
+      document.getElementById('cmpProsCons').innerHTML = [a, b].map(function(p) {
+        return '<div class="cmp-pros-box">' +
+          '<h3>🎮 ' + esc(p.name) + '</h3>' +
+          '<p><b style="color:var(--accent-color);">[장점]</b>\\n' + esc(p.pros) + '</p>' +
+          '<p style="margin-top:12px;"><b style="color:#ff6b6b;">[단점]</b>\\n' + esc(p.cons) + '</p>' +
+        '</div>';
+      }).join('');
+    }
+
+    window.addEventListener('DOMContentLoaded', function() {
+      setLang(currentLang);
+      initSelectors();
+    });
+  </script>
+</body>
+</html>`;
+
+  fs.writeFileSync(path.join(dir, 'index.html'), pageHeader + '\n' + mainHtml + '\n' + footerHtml + '\n' + compareScript, 'utf8');
+}
+
+// ==========================================
+// 4. 웹 게임패드 자가 테스트기 생성 (/tester/)
+// ==========================================
+function buildTesterPage(headerHtml, footerHtml, pads) {
+  const dir = path.join('tester');
+  if (!fs.existsSync(dir)) fs.mkdirSync(dir, { recursive: true });
+
+  const testerStyle = `
+  <style>
+    .tst-wrap { max-width: 1180px; margin: 0 auto; }
+    .tst-hero {
+      background: linear-gradient(135deg, #131926 0%, #1a2336 100%);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .tst-hero h1 { font-size: 1.5rem; font-weight: 900; color: #fff; margin-bottom: 6px; }
+    .tst-hero p { font-size: 0.9rem; color: var(--text-muted); }
+    .tst-status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 16px;
+      border-radius: 999px;
+      background: #10141d;
+      border: 1px solid #2e374d;
+      font-size: 0.85rem;
+      font-weight: 800;
+      color: var(--accent-yellow);
+    }
+    .tst-status-pill.connected { border-color: rgba(0,255,136,0.45); color: var(--accent-color); }
+    .tst-dot { width: 9px; height: 9px; border-radius: 50%; background: currentColor; }
+
+    .tst-toolbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      background: #161a24;
+      border: 1px solid var(--card-border);
+      border-radius: 12px;
+      padding: 12px 16px;
+      margin-bottom: 20px;
+    }
+    .tst-pad-select {
+      padding: 8px 12px;
+      background: #10131b;
+      border: 1px solid #353e54;
+      border-radius: 8px;
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.86rem;
+    }
+    .tst-poll-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #0f131c;
+      border: 1px solid #2e384f;
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 0.84rem;
+      font-weight: 800;
+      color: #e2e8f0;
+    }
+    .tst-poll-num { color: var(--accent-color); font-size: 1rem; font-weight: 900; }
+    .tst-poll-sub { color: var(--text-muted); font-size: 0.78rem; font-weight: 700; }
+    .tst-btn-group { display: flex; gap: 8px; flex-wrap: wrap; }
+    .tst-btn {
+      background: #222838;
+      border: 1px solid #37415a;
+      color: #fff;
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .tst-btn:hover { border-color: var(--accent-color); color: var(--accent-color); }
+    .tst-btn.vibe { border-color: rgba(0,180,216,0.5); color: var(--accent-blue); }
+
+    .tst-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-bottom: 20px; }
+    .tst-panel {
+      background: #161a23;
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      padding: 20px;
+    }
+    .tst-panel h2 { font-size: 1.05rem; font-weight: 800; color: var(--accent-color); margin-bottom: 14px; display: flex; justify-content: space-between; align-items: center; }
+    .tst-stick-box { display: flex; flex-direction: column; align-items: center; gap: 14px; }
+    .tst-canvas {
+      background: #0d1017;
+      border: 1px solid #262e40;
+      border-radius: 50%;
+      width: 240px;
+      height: 240px;
+    }
+    .tst-readouts {
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+    .tst-stat {
+      background: #10141d;
+      border: 1px solid #242b3b;
+      border-radius: 8px;
+      padding: 10px;
+      text-align: center;
+    }
+    .tst-stat-label { font-size: 0.72rem; color: var(--text-muted); display: block; margin-bottom: 3px; }
+    .tst-stat-val { font-size: 0.98rem; font-weight: 900; color: #fff; }
+    .tst-stat-val.good { color: var(--accent-color); }
+    .tst-stat-val.warn { color: var(--accent-yellow); }
+    .tst-stat-val.bad { color: var(--accent-red); }
+
+    .tst-triggers { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 16px; }
+    .tst-trig-card { background: #10141d; border: 1px solid #242b3b; border-radius: 10px; padding: 12px; }
+    .tst-trig-top { display: flex; justify-content: space-between; font-size: 0.82rem; font-weight: 800; margin-bottom: 6px; }
+    .tst-trig-bar { height: 10px; background: #1c2230; border-radius: 999px; overflow: hidden; }
+    .tst-trig-fill { height: 100%; width: 0%; background: var(--accent-blue); transition: width 0.05s; }
+
+    .tst-buttons-grid {
+      display: grid;
+      grid-template-columns: repeat(8, 1fr);
+      gap: 8px;
+    }
+    .tst-key {
+      background: #10141d;
+      border: 1px solid #262e40;
+      border-radius: 8px;
+      padding: 10px 4px;
+      text-align: center;
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: var(--text-muted);
+      transition: all 0.06s;
+    }
+    .tst-key.pressed {
+      background: var(--accent-color);
+      color: #0b0d11;
+      border-color: var(--accent-color);
+      transform: scale(0.96);
+    }
+
+    @media (max-width: 820px) {
+      .tst-grid { grid-template-columns: 1fr; }
+      .tst-buttons-grid { grid-template-columns: repeat(4, 1fr); }
+    }
+  </style>`;
+
+  let pageHeader = headerHtml
+    .replace(/<link rel="canonical" href="[^"]*">/, '<link rel="canonical" href="https://wiseplay.co.kr/tester/">')
+    .replace(/<title>[\s\S]*?<\/title>/, '<title>웹 게임패드 자가 테스트기 (폴링레이트·서큘러티·쏠림·진동) | WISEPLAY</title>')
+    .replace(/<meta\s+name="description"[^>]*>/i, '<meta name="description" id="metaDesc" content="별도 설치 없이 브라우저에서 게임패드 폴링레이트(Hz), 스틱 서큘러티(원형성 오차율), 스틱 쏠림(드리프트), 버튼 및 진동을 무료로 테스트하세요 - WISEPLAY">')
+    .replace('id="controlsBar"', 'id="controlsBar" style="display:none;"')
+    .replace('class="tab-btn active" id="tabNavTactics"', 'class="tab-btn" id="tabNavTactics"')
+    .replace('class="tab-btn" id="tabNavPads"', 'class="tab-btn active" id="tabNavPads"')
+    .replace('</head>', testerStyle + '\n</head>');
+
+  const topPads = [...pads]
+    .sort((a, b) => (Number(b.metaScore) || 0) - (Number(a.metaScore) || 0))
+    .slice(0, 3);
+
+  const topPadsHtml = topPads.map(rp => `
+    <div class="related-card">
+      <a href="/controllers/${rp._resolvedSlug}/" class="related-card-link">
+        <div class="related-thumb"><img src="${escapeHtml(getPadThumb(rp))}" alt="${escapeHtml(rp.padName)}"></div>
+        <div class="related-body">
+          <div class="related-top">
+            <span class="card-badge">${escapeHtml(rp.specStick || rp.stickMech || 'TMR')}</span>
+            <span class="related-score">${escapeHtml(rp.metaScore || '90')}점</span>
+          </div>
+          <div class="related-title">${escapeHtml(rp.padName)}</div>
+          <div class="related-sub">${rp.wStickLat ? `유선 스틱 인풋랙 ${escapeHtml(rp.wStickLat)}ms` : '상세 실측 벤치마크 보기'}</div>
+        </div>
+      </a>
+    </div>`).join('');
+
+  const mainHtml = `
+  <main class="tst-wrap">
+    <section class="tst-hero">
+      <div>
+        <h1>🕹️ 웹 게임패드 자가 테스트기 (설치 불필요)</h1>
+        <p>컨트롤러를 연결한 뒤 <b>스틱을 빠르게 돌리면</b> 실시간 폴링레이트(Hz), 원형성 오차율, 스틱 쏠림, 버튼·진동을 한 번에 점검할 수 있습니다.</p>
+      </div>
+      <div class="tst-status-pill" id="padConnStatus">
+        <span class="tst-dot"></span>
+        <span id="padConnText">컨트롤러 연결 대기 중 (버튼을 눌러주세요)</span>
+      </div>
+    </section>
+
+    <div class="tst-toolbar">
+      <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+        <select id="connectedPadSelect" class="tst-pad-select">
+          <option value="-1">인식된 패드 없음</option>
+        </select>
+        <div class="tst-poll-badge" title="스틱을 계속 돌려야 정확한 폴링레이트가 측정됩니다 (브라우저 특성상 최대 ~1,000Hz까지 측정 가능)">
+          <span>⚡ 폴링레이트:</span>
+          <span class="tst-poll-num" id="pollHzVal">- Hz</span>
+          <span class="tst-poll-sub" id="pollMsVal">(스틱을 돌려주세요)</span>
+        </div>
+      </div>
+      <div class="tst-btn-group">
+        <button type="button" class="tst-btn" onclick="resetStickTest()">🔄 측정 초기화</button>
+        <button type="button" class="tst-btn vibe" onclick="testVibration(0.4, 0.4, 400)">📳 약한 진동</button>
+        <button type="button" class="tst-btn vibe" onclick="testVibration(1.0, 1.0, 600)">💥 강한 진동</button>
+      </div>
+    </div>
+
+    <div class="tst-grid">
+      <section class="tst-panel">
+        <h2><span>왼쪽 스틱 (Left Stick)</span><span style="font-size:0.78rem; color:var(--text-muted);">외곽을 2~3바퀴 돌려보세요</span></h2>
+        <div class="tst-stick-box">
+          <canvas id="canvasL" class="tst-canvas" width="240" height="240"></canvas>
+          <div class="tst-readouts">
+            <div class="tst-stat"><span class="tst-stat-label">좌표 (X / Y)</span><span class="tst-stat-val" id="lAxisVal">0.000 / 0.000</span></div>
+            <div class="tst-stat"><span class="tst-stat-label">원형성 평균 오차</span><span class="tst-stat-val" id="lErrVal">-</span></div>
+            <div class="tst-stat"><span class="tst-stat-label">중앙 복귀 오차</span><span class="tst-stat-val" id="lCenterVal">0.000</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="tst-panel">
+        <h2><span>오른쪽 스틱 (Right Stick)</span><span style="font-size:0.78rem; color:var(--text-muted);">외곽을 2~3바퀴 돌려보세요</span></h2>
+        <div class="tst-stick-box">
+          <canvas id="canvasR" class="tst-canvas" width="240" height="240"></canvas>
+          <div class="tst-readouts">
+            <div class="tst-stat"><span class="tst-stat-label">좌표 (X / Y)</span><span class="tst-stat-val" id="rAxisVal">0.000 / 0.000</span></div>
+            <div class="tst-stat"><span class="tst-stat-label">원형성 평균 오차</span><span class="tst-stat-val" id="rErrVal">-</span></div>
+            <div class="tst-stat"><span class="tst-stat-label">중앙 복귀 오차</span><span class="tst-stat-val" id="rCenterVal">0.000</span></div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section class="tst-panel" style="margin-bottom:20px;">
+      <h2><span>🎮 아날로그 트리거 &amp; 전체 버튼 입력 테스트</span></h2>
+      <div class="tst-triggers">
+        <div class="tst-trig-card">
+          <div class="tst-trig-top"><span>LT / L2 트리거 압력</span><span id="ltPct">0%</span></div>
+          <div class="tst-trig-bar"><div class="tst-trig-fill" id="ltFill"></div></div>
+        </div>
+        <div class="tst-trig-card">
+          <div class="tst-trig-top"><span>RT / R2 트리거 압력</span><span id="rtPct">0%</span></div>
+          <div class="tst-trig-bar"><div class="tst-trig-fill" id="rtFill"></div></div>
+        </div>
+      </div>
+      <div class="tst-buttons-grid" id="btnGrid"></div>
+      <p style="margin-top:12px; font-size:0.78rem; color:var(--text-muted);">
+        ※ 웹 브라우저 보안 정책상 폴링레이트 측정은 약 1,000Hz 대역까지 표시됩니다. 2,000Hz~8,000Hz 초고속 폴링 및 정밀 레이턴시(ms) 실측 수치는 각 패드 상세 벤치마크 페이지에서 확인하실 수 있습니다.
+      </p>
+    </section>
+
+    <section class="related-section" style="background:#161a23; border:1px solid var(--card-border); border-radius:14px; padding:20px; margin-top:0;">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:14px;">
+        <h4 style="margin:0;">🏆 쏠림이나 입력 오차가 심하다면? WISEPLAY 실측 1티어 추천 패드</h4>
+        <a href="/compare/" class="compare-jump-btn" style="margin-top:0;">⚔️ 패드 1:1 스펙 비교기 열기 &rarr;</a>
+      </div>
+      <div class="related-grid">${topPadsHtml}</div>
+    </section>
+  </main>`;
+
+  const testerScript = `
+  <script>
+    const BTN_LABELS = [
+      'A / ×', 'B / ○', 'X / □', 'Y / △',
+      'LB / L1', 'RB / R1', 'LT / L2', 'RT / R2',
+      'Back / View', 'Start / Menu', 'L3 (좌스틱)', 'R3 (우스틱)',
+      '십자 ↑', '십자 ↓', '십자 ←', '십자 →'
+    ];
+    const SECTORS = 36;
+    let maxRadiusL = new Array(SECTORS).fill(0);
+    let maxRadiusR = new Array(SECTORS).fill(0);
+    let trailL = [];
+    let trailR = [];
+    let currentLang = 'ko';
+    try { currentLang = localStorage.getItem('wiseplay_lang') || 'ko'; } catch (e) {}
+
+    let lastGpTimestamp = 0;
+    let lastPollTick = 0;
+    let pollDeltas = [];
+    let lastPollUiUpdate = 0;
+
+    function handleBrandClick(e) { e.preventDefault(); window.location.href = '/'; }
+    function switchTab(tab) { window.location.href = tab === 'pads' ? '/#controller' : '/#tactics'; }
+    function changeSort(tab, mode) { window.location.href = tab === 'pads' ? '/#controller' : '/#tactics'; }
+    function setLang(lang) {
+      currentLang = lang;
+      try { localStorage.setItem('wiseplay_lang', lang); } catch (e) {}
+      document.querySelectorAll('.lang-btn').forEach(function(btn) {
+        btn.classList.toggle('active', btn.id === 'btn-lang-' + lang);
+      });
+    }
+
+    function initButtonGrid() {
+      const grid = document.getElementById('btnGrid');
+      grid.innerHTML = BTN_LABELS.map(function(label, idx) {
+        return '<div class="tst-key" id="padBtn_' + idx + '">' + label + '</div>';
+      }).join('');
+    }
+
+    function resetStickTest() {
+      maxRadiusL = new Array(SECTORS).fill(0);
+      maxRadiusR = new Array(SECTORS).fill(0);
+      trailL = [];
+      trailR = [];
+      pollDeltas = [];
+      lastGpTimestamp = 0;
+      lastPollTick = 0;
+      document.getElementById('lErrVal').innerText = '-';
+      document.getElementById('lErrVal').className = 'tst-stat-val';
+      document.getElementById('rErrVal').innerText = '-';
+      document.getElementById('rErrVal').className = 'tst-stat-val';
+      document.getElementById('pollHzVal').innerText = '- Hz';
+      document.getElementById('pollMsVal').innerText = '(스틱을 돌려주세요)';
+    }
+
+    function getActiveGamepad() {
+      const list = navigator.getGamepads ? navigator.getGamepads() : [];
+      const sel = document.getElementById('connectedPadSelect');
+      const connected = [];
+      for (let i = 0; i < list.length; i++) {
+        if (list[i]) connected.push(list[i]);
+      }
+
+      const statusPill = document.getElementById('padConnStatus');
+      const statusText = document.getElementById('padConnText');
+      if (connected.length === 0) {
+        statusPill.classList.remove('connected');
+        statusText.innerText = '컨트롤러 연결 대기 중 (버튼을 눌러주세요)';
+        if (sel.options.length !== 1 || sel.value !== '-1') {
+          sel.innerHTML = '<option value="-1">인식된 패드 없음</option>';
+        }
+        return null;
+      }
+
+      statusPill.classList.add('connected');
+      statusText.innerText = '연결됨: ' + connected[0].id.slice(0, 34);
+      const currentVal = sel.value;
+      const newOpts = connected.map(function(gp) {
+        return '<option value="' + gp.index + '">[' + gp.index + '] ' + gp.id + '</option>';
+      }).join('');
+      if (sel.innerHTML !== newOpts) {
+        sel.innerHTML = newOpts;
+        if (connected.some(function(g) { return String(g.index) === currentVal; })) sel.value = currentVal;
+      }
+      const chosenIdx = Number(sel.value);
+      return connected.find(function(g) { return g.index === chosenIdx; }) || connected[0];
+    }
+
+    function samplePollingRate() {
+      const gp = getActiveGamepad();
+      if (!gp) return;
+      const now = performance.now();
+      const ts = gp.timestamp || 0;
+
+      if (ts > 0 && ts !== lastGpTimestamp) {
+        if (lastPollTick > 0) {
+          const dt = now - lastPollTick;
+          if (dt >= 0.4 && dt <= 40) {
+            pollDeltas.push(dt);
+            if (pollDeltas.length > 160) pollDeltas.shift();
+          }
+        }
+        lastGpTimestamp = ts;
+        lastPollTick = now;
+      }
+
+      if (now - lastPollUiUpdate > 180) {
+        lastPollUiUpdate = now;
+        const hzEl = document.getElementById('pollHzVal');
+        const msEl = document.getElementById('pollMsVal');
+        if (now - lastPollTick > 500 || pollDeltas.length < 15) {
+          if (pollDeltas.length >= 15) {
+            msEl.innerText = '(대기 중 · 스틱 회전 시 갱신)';
+          }
+        } else {
+          const sorted = pollDeltas.slice().sort(function(a, b) { return a - b; });
+          const trimmed = sorted.slice(Math.floor(sorted.length * 0.1), Math.ceil(sorted.length * 0.9));
+          const avgMs = trimmed.reduce(function(s, v) { return s + v; }, 0) / trimmed.length;
+          const hz = Math.round(1000 / avgMs);
+          hzEl.innerText = hz + ' Hz';
+          msEl.innerText = '(간격 ' + avgMs.toFixed(2) + ' ms)';
+        }
+      }
+    }
+
+    function testVibration(weak, strong, duration) {
+      const gp = getActiveGamepad();
+      if (!gp) { alert('먼저 컨트롤러를 연결하고 아무 버튼이나 눌러 인식시켜 주세요.'); return; }
+      if (gp.vibrationActuator && gp.vibrationActuator.playEffect) {
+        gp.vibrationActuator.playEffect('dual-rumble', {
+          startDelay: 0, duration: duration, weakMagnitude: weak, strongMagnitude: strong
+        });
+      } else {
+        alert('현재 브라우저 또는 연결 모드(D-Input 등)에서는 진동 테스트를 지원하지 않습니다. X-Input 모드로 확인해 주세요.');
+      }
+    }
+
+    function updateStickMetrics(x, y, maxArr, trailArr, axisElId, errElId, centerElId) {
+      const mag = Math.hypot(x, y);
+      document.getElementById(axisElId).innerText = x.toFixed(3) + ' / ' + y.toFixed(3);
+
+      const centerEl = document.getElementById(centerElId);
+      if (mag < 0.25) {
+        centerEl.innerText = mag.toFixed(3);
+        centerEl.className = 'tst-stat-val ' + (mag <= 0.05 ? 'good' : (mag <= 0.1 ? 'warn' : 'bad'));
+      }
+
+      if (mag > 0.72) {
+        let angle = Math.atan2(y, x);
+        if (angle < 0) angle += Math.PI * 2;
+        const sector = Math.min(SECTORS - 1, Math.floor((angle / (Math.PI * 2)) * SECTORS));
+        if (mag > maxArr[sector]) maxArr[sector] = mag;
+        trailArr.push({ x: x, y: y });
+        if (trailArr.length > 260) trailArr.shift();
+      }
+
+      const activeSectors = maxArr.filter(function(v) { return v > 0.72; });
+      if (activeSectors.length >= 12) {
+        const avgErr = (activeSectors.reduce(function(sum, r) { return sum + Math.abs(r - 1); }, 0) / activeSectors.length) * 100;
+        const errEl = document.getElementById(errElId);
+        errEl.innerText = avgErr.toFixed(1) + '%';
+        errEl.className = 'tst-stat-val ' + (avgErr <= 3.5 ? 'good' : (avgErr <= 8.0 ? 'warn' : 'bad'));
+      }
+    }
+
+    function drawStickCanvas(canvasId, x, y, maxArr, trailArr) {
+      const canvas = document.getElementById(canvasId);
+      const ctx = canvas.getContext('2d');
+      const w = canvas.width, h = canvas.height;
+      const cx = w / 2, cy = h / 2, radius = 96;
+
+      ctx.clearRect(0, 0, w, h);
+
+      ctx.strokeStyle = '#263044';
+      ctx.lineWidth = 1;
+      ctx.beginPath(); ctx.arc(cx, cy, radius, 0, Math.PI * 2); ctx.stroke();
+      ctx.beginPath(); ctx.arc(cx, cy, radius * 0.5, 0, Math.PI * 2); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(cx - radius - 10, cy); ctx.lineTo(cx + radius + 10, cy); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(cx, cy - radius - 10); ctx.lineTo(cx, cy + radius + 10); ctx.stroke();
+
+      ctx.strokeStyle = 'rgba(0, 255, 136, 0.55)';
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      let started = false;
+      for (let i = 0; i < SECTORS; i++) {
+        const r = maxArr[i];
+        if (r > 0.72) {
+          const a = ((i + 0.5) / SECTORS) * Math.PI * 2;
+          const px = cx + Math.cos(a) * r * radius;
+          const py = cy + Math.sin(a) * r * radius;
+          if (!started) { ctx.moveTo(px, py); started = true; }
+          else { ctx.lineTo(px, py); }
+        }
+      }
+      if (started) ctx.stroke();
+
+      ctx.fillStyle = 'rgba(0, 180, 216, 0.45)';
+      for (let i = 0; i < trailArr.length; i++) {
+        ctx.fillRect(cx + trailArr[i].x * radius - 1, cy + trailArr[i].y * radius - 1, 2, 2);
+      }
+
+      const curX = cx + x * radius;
+      const curY = cy + y * radius;
+      ctx.strokeStyle = '#00ff88';
+      ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(curX, curY); ctx.stroke();
+
+      ctx.fillStyle = '#00ff88';
+      ctx.beginPath(); ctx.arc(curX, curY, 6, 0, Math.PI * 2); ctx.fill();
+    }
+
+    function loop() {
+      const gp = getActiveGamepad();
+      let lx = 0, ly = 0, rx = 0, ry = 0;
+
+      if (gp) {
+        lx = gp.axes[0] || 0;
+        ly = gp.axes[1] || 0;
+        rx = gp.axes[2] || 0;
+        ry = gp.axes[3] || 0;
+
+        updateStickMetrics(lx, ly, maxRadiusL, trailL, 'lAxisVal', 'lErrVal', 'lCenterVal');
+        updateStickMetrics(rx, ry, maxRadiusR, trailR, 'rAxisVal', 'rErrVal', 'rCenterVal');
+
+        for (let i = 0; i < BTN_LABELS.length; i++) {
+          const btnEl = document.getElementById('padBtn_' + i);
+          const pressed = gp.buttons[i] && gp.buttons[i].pressed;
+          if (btnEl) btnEl.classList.toggle('pressed', Boolean(pressed));
+        }
+
+        const ltVal = gp.buttons[6] ? Math.round((gp.buttons[6].value || 0) * 100) : 0;
+        const rtVal = gp.buttons[7] ? Math.round((gp.buttons[7].value || 0) * 100) : 0;
+        document.getElementById('ltPct').innerText = ltVal + '%';
+        document.getElementById('ltFill').style.width = ltVal + '%';
+        document.getElementById('rtPct').innerText = rtVal + '%';
+        document.getElementById('rtFill').style.width = rtVal + '%';
+      }
+
+      drawStickCanvas('canvasL', lx, ly, maxRadiusL, trailL);
+      drawStickCanvas('canvasR', rx, ry, maxRadiusR, trailR);
+      requestAnimationFrame(loop);
+    }
+
+    window.addEventListener('DOMContentLoaded', function() {
+      setLang(currentLang);
+      initButtonGrid();
+      setInterval(samplePollingRate, 1);
+      requestAnimationFrame(loop);
+    });
+  </script>
+</body>
+</html>`;
+
+  fs.writeFileSync(path.join(dir, 'index.html'), pageHeader + '\n' + mainHtml + '\n' + footerHtml + '\n' + testerScript, 'utf8');
+}
+
+// ==========================================
+// 5. 메인 페이지 카드 정적 생성
 // ==========================================
 function generateStaticTacticsCards(uniqueTactics) {
   return uniqueTactics.map(item => {
@@ -919,8 +2057,7 @@ function generateStaticPadsCards(pads) {
     const pageUrl = `/controllers/${pad._resolvedSlug}/`;
     const score = pad.metaScore || '80';
     const tier = getScoreTier(score);
-    const ytId = extractYoutubeId(pad.ytUrl);
-    const cardThumb = pad.imgUrl || (ytId ? `https://img.youtube.com/vi/${ytId}/hqdefault.jpg` : '/logo.png');
+    const cardThumb = getPadThumb(pad);
 
     return `
       <a href="${pageUrl}" class="card">
@@ -934,7 +2071,7 @@ function generateStaticPadsCards(pads) {
             <div class="mc-score-text">
               <span class="mc-score-label">WISE META SCORE</span>
               <span class="mc-score-verdict">${tier.verdict}</span>
-              <span class="mc-score-sub">${escapeHtml(pad.stickMech || 'HARDWARE BENCHMARK')}</span>
+              <span class="mc-score-sub">${escapeHtml(pad.specStick || pad.stickMech || 'HARDWARE BENCHMARK')}</span>
             </div>
             <div class="mc-score-box ${tier.cls}">${escapeHtml(score)}</div>
           </div>
@@ -952,6 +2089,8 @@ function generateSitemap(uniqueTactics, pads) {
   const baseUrl = 'https://wiseplay.co.kr';
   const urls = [
     { loc: `${baseUrl}/`, priority: '1.0' },
+    { loc: `${baseUrl}/compare/`, priority: '0.9' },
+    { loc: `${baseUrl}/tester/`, priority: '0.9' },
     { loc: `${baseUrl}/meta`, priority: '0.9' },
     { loc: `${baseUrl}/about.html`, priority: '0.5' },
     { loc: `${baseUrl}/privacy.html`, priority: '0.5' }
@@ -970,7 +2109,6 @@ async function runBuild() {
   const tactics = parseCSV(await tacticsRes.text());
   const rawPads = parseCSV(await padsRes.text());
 
-  // 전술 중복 슬러그(다중 버전) 그룹화
   const tacticsBySlug = {};
   const uniqueTactics = [];
   tactics.forEach(t => {
@@ -982,7 +2120,6 @@ async function runBuild() {
     tacticsBySlug[slug].push(t);
   });
 
-  // 패드 중복 슬러그 자동 고유화 (예: Kunpeng 70 vs Kunpeng 70 6D 덮어쓰기 방지)
   const usedPadSlugs = new Set();
   const padUrlByName = {};
   const pads = rawPads.map((p, idx) => {
@@ -1010,12 +2147,14 @@ async function runBuild() {
   const headerHtml = rawTemplate.substring(0, mainStartIdx).trimEnd();
   const footerHtml = rawTemplate.substring(footerStartIdx, scriptStartIdx).trim();
 
-  ['tactics', 'controllers'].forEach(dir => {
+  ['tactics', 'controllers', 'compare', 'tester'].forEach(dir => {
     if (fs.existsSync(dir)) fs.rmSync(dir, { recursive: true, force: true });
   });
 
   buildIndividualTacticPages(headerHtml, footerHtml, uniqueTactics, tacticsBySlug, padUrlByName);
   buildIndividualPadPages(headerHtml, footerHtml, pads, uniqueTactics);
+  buildComparePage(headerHtml, footerHtml, pads);
+  buildTesterPage(headerHtml, footerHtml, pads);
 
   let homeHtml = rawTemplate;
   homeHtml = homeHtml.replace(
@@ -1036,7 +2175,7 @@ async function runBuild() {
 
   fs.writeFileSync('index.html', homeHtml, 'utf8');
   generateSitemap(uniqueTactics, pads);
-  console.log(`Built ${uniqueTactics.length} tactics pages and ${pads.length} controller pages.`);
+  console.log(`Built ${uniqueTactics.length} tactics, ${pads.length} controllers, /compare/, and /tester/.`);
 }
 
 runBuild();
