@@ -1557,7 +1557,7 @@ function buildComparePage(headerHtml, footerHtml, pads) {
         const p = obj.p;
         return '<div class="cmp-pad-card ' + (obj.win ? 'winner' : '') + '">' +
           '<div class="cmp-pad-top">' +
-            '<div class="cmp-pad-thumb"><img src="' + esc(p.thumb) + '" alt="' + esc(p.name) + '" onerror="this.src=\'/logo.png\'"></div>' +
+            '<div class="cmp-pad-thumb"><img src="' + esc(p.thumb) + '" alt="' + esc(p.name) + '"></div>' +
             '<div class="cmp-pad-meta">' +
               '<span class="card-badge">' + esc(p.stickMech) + '</span>' +
               '<div class="cmp-pad-name">' + esc(p.name) + '</div>' +
