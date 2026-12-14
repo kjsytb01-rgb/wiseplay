@@ -16,15 +16,11 @@ const HEADERS = {
 };
 
 function parseKoreanOrNumericBp(chunk) {
-  // 1) 1,000,000,000 이상 콤마 숫자
   const commaNums = (chunk.match(/[0-9]{1,3}(?:,[0-9]{3}){3,}/g) || [])
     .map((s) => Number(s.replace(/,/g, '')))
     .filter((n) => n >= 100000000 && n < 900000000000000);
-  if (commaNums.length > 0) {
-    return Math.max(...commaNums);
-  }
+  if (commaNums.length > 0) return Math.max(...commaNums);
 
-  // 2) 한글 단위 (예: 4조 8,500억 / 1,250억 / 8,500만)
   const joMatch = chunk.match(/([0-9,]+)\s*조/);
   const eokMatch = chunk.match(/([0-9,]+)\s*억/);
   const manMatch = chunk.match(/([0-9,]+)\s*만/);
@@ -35,46 +31,32 @@ function parseKoreanOrNumericBp(chunk) {
     if (manMatch) bp += Number(manMatch[1].replace(/,/g, '')) * 10000;
     if (bp > 0) return bp;
   }
-
-  // 3) 콤마 없는 9~15자리 숫자 (BP 속성값 등)
-  const rawNums = (chunk.match(/(?:value|price|bp)[^0-9]{0,10}([0-9]{9,15})/gi) || [])
-    .map((s) => Number(s.replace(/[^0-9]/g, '')))
-    .filter((n) => n >= 100000000);
-  if (rawNums.length > 0) return rawNums[0];
-
   return 0;
 }
 
 function parsePlayerListHtml(html, validSpids) {
   const rows = [];
   const seen = new Set();
-
-  // HTML 내 모든 9자리 숫자 중 실제 spid.json에 존재하는 선수 ID 탐색
   const idRegex = /[^0-9]([0-9]{9})[^0-9]/g;
   let match;
+
   while ((match = idRegex.exec(html)) !== null) {
     const spid = Number(match[1]);
     if (!validSpids.has(spid) || seen.has(spid)) continue;
     seen.add(spid);
 
-    const start = Math.max(0, match.index - 300);
-    const end = Math.min(html.length, match.index + 1800);
-    const chunk = html.slice(start, end);
-
+    const chunk = html.slice(Math.max(0, match.index - 300), Math.min(html.length, match.index + 1800));
     const bp = parseKoreanOrNumericBp(chunk);
     const ovrMatch = chunk.match(/class="[^"]*ovr[^"]*"[^>]*>\s*([0-9]{2,3})\s*</i)
       || chunk.match(/<span[^>]*>\s*(1[0-3][0-9])\s*<\/span>/);
     const ovr = ovrMatch ? Number(ovrMatch[1]) : 0;
 
-    if (bp > 0) {
-      rows.push({ spid, ovr, bp });
-    }
+    if (bp > 0) rows.push({ spid, ovr, bp });
   }
-
   return rows;
 }
 
-async function fetchSeasonGradeTop(seasonId, strong, validSpids, debug) {
+async function fetchSeasonGradeTop(seasonId, strong, validSpids) {
   const body = new URLSearchParams({
     n4SeasonId: String(seasonId),
     strSeasonId: String(seasonId),
@@ -83,26 +65,14 @@ async function fetchSeasonGradeTop(seasonId, strong, validSpids, debug) {
     n4PageNo: '1'
   }).toString();
 
-  const res = await fetch(DC_PLAYER_LIST_URL, {
-    method: 'POST',
-    headers: HEADERS,
-    body
-  });
+  const res = await fetch(DC_PLAYER_LIST_URL, { method: 'POST', headers: HEADERS, body });
+  if (!res.ok) return { blocked: true, rows: [] };
 
-  if (!res.ok) return [];
   const html = await res.text();
-  const parsed = parsePlayerListHtml(html, validSpids);
-
-  if (debug) {
-    console.log(`[DEBUG PlayerList] season=${seasonId}, strong=${strong}, len=${html.length}, parsed=${parsed.length}`);
-    if (parsed.length === 0) {
-      console.log(`[DEBUG RawSnippet] ${html.replace(/\s+/g, ' ').slice(0, 600)}`);
-    } else {
-      console.log(`[DEBUG FirstItem] spid=${parsed[0].spid}, ovr=${parsed[0].ovr}, bp=${parsed[0].bp}`);
-    }
+  if (html.includes('<title>넥슨 - www.nexon.com</title>') || html.includes('해외 IP')) {
+    return { blocked: true, rows: [] };
   }
-
-  return parsed;
+  return { blocked: false, rows: parsePlayerListHtml(html, validSpids) };
 }
 
 async function updateMarketPool() {
@@ -136,14 +106,20 @@ async function updateMarketPool() {
     }))
     .filter((s) => targetKeywords.some((kw) => s.shortName.toUpperCase() === kw || s.shortName.toUpperCase().includes(kw)));
 
-  const playerMap = new Map();
-  let isFirst = true;
+  // 해외 IP 차단 여부 사전 체크
+  const probe = await fetchSeasonGradeTop(targetSeasons[0]?.seasonId || 100, 11, validSpids);
+  if (probe.blocked) {
+    console.log('[NOTICE] Nexon DataCenter blocked non-KR runner IP. Preserving existing pack-data.json.');
+    if (!fs.existsSync('pack-data.json')) {
+      fs.writeFileSync('pack-data.json', JSON.stringify({ updatedAt, source: 'awaiting_kr_sync', players: [] }, null, 2), 'utf8');
+    }
+    return;
+  }
 
+  const playerMap = new Map();
   for (const s of targetSeasons) {
     for (const strong of [11, 10, 9, 8]) {
-      const rows = await fetchSeasonGradeTop(s.seasonId, strong, validSpids, isFirst);
-      isFirst = false;
-
+      const { rows } = await fetchSeasonGradeTop(s.seasonId, strong, validSpids);
       for (const r of rows) {
         if (!playerMap.has(r.spid)) {
           playerMap.set(r.spid, {
@@ -166,14 +142,13 @@ async function updateMarketPool() {
     (a, b) => (b.prices[11] || b.prices[10] || 0) - (a.prices[11] || a.prices[10] || 0)
   );
 
-  const output = {
-    updatedAt,
-    source: players.length > 0 ? 'nexon_datacenter_live' : 'nexon_datacenter_empty',
-    players
-  };
-
-  fs.writeFileSync('pack-data.json', JSON.stringify(output, null, 2), 'utf8');
-  console.log(`Saved pack-data.json (${output.source}, ${players.length} players) at ${updatedAt}`);
+  if (players.length > 0) {
+    const output = { updatedAt, source: 'nexon_datacenter_kr_live', players };
+    fs.writeFileSync('pack-data.json', JSON.stringify(output, null, 2), 'utf8');
+    console.log(`Synced ${players.length} live players from Nexon DataCenter at ${updatedAt}`);
+  } else {
+    console.log('[WARN] Parsed 0 players; keeping previous pack-data.json');
+  }
 }
 
 updateMarketPool();
