@@ -17,7 +17,7 @@
 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" id="metaDesc" content="50여 종 게이밍 컨트롤러의 유선·무선 인풋랙(ms), 폴링레이트(Hz), 12개 티어 등급 및 16개 하드웨어 스펙을 1:1로 정밀 비교하세요 - WISEPLAY">
+  <meta name="description" id="metaDesc" content="WISEPLAY - FC온라인 프로게이머 실전 전술 DB, 게이밍 컨트롤러 정밀 벤치마크, 이적시장 수수료 계산기 및 스페셜 상점 시뮬레이터">
   <link rel="canonical" href="https://wiseplay.co.kr/compare/">
   <title>게이밍 패드 1:1 스펙·인풋랙 정밀 비교기 | WISEPLAY</title>
   <style>
@@ -57,19 +57,19 @@
       z-index: 1000;
     }
     .header-inner {
-      max-width: 1260px;
+      max-width: 1280px;
       margin: 0 auto;
       height: 70px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 16px;
+      gap: 12px;
     }
 
     .header-left {
       display: flex;
       align-items: center;
-      gap: 20px;
+      gap: 16px;
       z-index: 10;
     }
     .brand-link {
@@ -79,16 +79,18 @@
       cursor: pointer;
     }
     .brand-logo {
-      height: 38px;
+      height: 36px;
       width: auto;
       object-fit: contain;
       filter: drop-shadow(0 4px 12px rgba(0, 255, 136, 0.25));
     }
 
-    .nav-tabs {
-      display: flex;
-      gap: 6px;
-    }
+.nav-tabs {
+   display: flex;
+   gap: 2px;
+   align-items: center;
+   flex-wrap: nowrap;
+ }
     .nav-item {
       position: relative;
     }
@@ -96,15 +98,16 @@
       background: transparent;
       border: none;
       color: var(--text-muted);
-      font-size: 0.92rem;
+      font-size: 0.88rem;
       font-weight: 800;
       cursor: pointer !important;
-      padding: 22px 10px;
+      padding: 22px 9px;
       position: relative;
       text-decoration: none;
       display: inline-flex;
       align-items: center;
       gap: 4px;
+      white-space: nowrap;
       transition: color 0.2s;
     }
     .tab-btn:hover { color: #fff; }
@@ -115,15 +118,14 @@
       content: "";
       position: absolute;
       bottom: 0;
-      left: 10px;
-      right: 10px;
+      left: 9px;
+      right: 9px;
       height: 3px;
       background: var(--accent-color);
       border-radius: 2px 2px 0 0;
     }
-    .tab-btn.meta-btn {
-      color: var(--accent-blue);
-    }
+    .tab-btn.tool-calc { color: var(--accent-gold); }
+    .tab-btn.tool-pack { color: var(--accent-blue); }
 
     .dropdown-menu {
       display: none;
@@ -162,21 +164,21 @@
     .header-right {
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 10px;
       z-index: 20;
     }
     .search-box {
       position: relative;
-      width: 200px;
+      width: 185px;
     }
     .search-box input {
       width: 100%;
-      padding: 8px 12px 8px 34px;
+      padding: 8px 12px 8px 32px;
       background: #1b202c;
       border: 1px solid var(--card-border);
       border-radius: 8px;
       color: #fff;
-      font-size: 0.85rem;
+      font-size: 0.83rem;
       outline: none;
     }
     .search-icon {
@@ -185,13 +187,13 @@
       top: 50%;
       transform: translateY(-50%);
       color: var(--text-muted);
-      font-size: 0.85rem;
+      font-size: 0.82rem;
       pointer-events: none;
     }
 
     .lang-selector-wrap {
       display: flex !important;
-      gap: 3px !important;
+      gap: 2px !important;
       background: #1a1e28 !important;
       padding: 4px !important;
       border-radius: 8px !important;
@@ -201,9 +203,9 @@
       background: transparent !important;
       border: none !important;
       color: var(--text-muted) !important;
-      padding: 5px 8px !important;
+      padding: 5px 7px !important;
       border-radius: 5px !important;
-      font-size: 0.74rem !important;
+      font-size: 0.72rem !important;
       font-weight: 700 !important;
       cursor: pointer !important;
       transition: all 0.15s ease !important;
@@ -220,9 +222,9 @@
     .contact-top-btn {
       background: var(--accent-gold);
       color: #0b0d11;
-      padding: 8px 12px;
+      padding: 8px 11px;
       border-radius: 8px;
-      font-size: 0.82rem;
+      font-size: 0.8rem;
       font-weight: 900;
       text-decoration: none;
       display: inline-flex;
@@ -232,10 +234,11 @@
       cursor: pointer !important;
     }
 
-    @media (max-width: 900px) {
-      .search-box { width: 140px; }
+    @media (max-width: 1080px) {
+      .search-box { width: 135px; }
+      .tab-btn { padding: 18px 7px; font-size: 0.82rem; }
     }
-    @media (max-width: 720px) {
+    @media (max-width: 820px) {
       .header-inner { height: auto; padding: 10px 0; flex-wrap: wrap; }
       .header-right { width: 100%; justify-content: space-between; }
       .search-box { width: 100%; }
@@ -355,17 +358,6 @@
       transition: transform 0.3s;
     }
     .card:hover .card-img-wrapper img { transform: scale(1.04); }
-    .card-hover-hint {
-      position: absolute;
-      bottom: 6px;
-      right: 6px;
-      background: rgba(0,0,0,0.75);
-      color: #fff;
-      font-size: 0.7rem;
-      padding: 2px 7px;
-      border-radius: 4px;
-      pointer-events: none;
-    }
 
     .card-body {
       padding: 16px;
@@ -677,7 +669,7 @@
       .rank-intro-box { width: 100%; flex: 0 0 100%; }
     }
 
-    /* 상세 페이지 및 비교기/테스터 공용 스타일 */
+    /* 상세 페이지 및 도구 페이지 공용 스타일 */
     .detail-view-container {
       background: #161920;
       border: 1px solid var(--card-border);
@@ -989,139 +981,32 @@
 
   <style>
     .cmp-wrap { max-width: 1180px; margin: 0 auto; }
-    .cmp-hero {
-      background: linear-gradient(135deg, #141926 0%, #1b2234 100%);
-      border: 1px solid var(--card-border);
-      border-radius: 16px;
-      padding: 24px;
-      margin-bottom: 20px;
-    }
+    .cmp-hero { background: linear-gradient(135deg, #141926 0%, #1b2234 100%); border: 1px solid var(--card-border); border-radius: 16px; padding: 24px; margin-bottom: 20px; }
     .cmp-hero h1 { font-size: 1.55rem; font-weight: 900; color: #fff; margin-bottom: 6px; }
     .cmp-hero p { font-size: 0.9rem; color: var(--text-muted); }
     .cmp-presets { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 14px; }
-    .cmp-preset-btn {
-      background: #10141d;
-      border: 1px solid #2d3548;
-      color: #cbd5e1;
-      padding: 6px 12px;
-      border-radius: 999px;
-      font-size: 0.78rem;
-      font-weight: 700;
-      cursor: pointer;
-      transition: all 0.15s;
-    }
+    .cmp-preset-btn { background: #10141d; border: 1px solid #2d3548; color: #cbd5e1; padding: 6px 12px; border-radius: 999px; font-size: 0.78rem; font-weight: 700; cursor: pointer; }
     .cmp-preset-btn:hover { border-color: var(--accent-color); color: var(--accent-color); }
-
-    .cmp-selector-bar {
-      display: grid;
-      grid-template-columns: 1fr auto 1fr auto;
-      gap: 12px;
-      align-items: center;
-      background: #161a24;
-      border: 1px solid var(--card-border);
-      border-radius: 14px;
-      padding: 16px;
-      margin-bottom: 20px;
-      position: sticky;
-      top: 76px;
-      z-index: 50;
-      box-shadow: 0 8px 24px rgba(0,0,0,0.45);
-    }
-    .cmp-select {
-      width: 100%;
-      padding: 11px 14px;
-      background: #10131b;
-      border: 1px solid #353e54;
-      border-radius: 9px;
-      color: #fff;
-      font-size: 0.95rem;
-      font-weight: 800;
-      outline: none;
-      cursor: pointer;
-    }
-    .cmp-select:focus { border-color: var(--accent-color); }
-    .cmp-vs-badge {
-      background: var(--accent-gold);
-      color: #0b0d11;
-      font-weight: 900;
-      font-size: 0.85rem;
-      padding: 8px 12px;
-      border-radius: 8px;
-      cursor: pointer;
-      border: none;
-    }
-    .cmp-share-btn {
-      background: #232a3a;
-      color: #fff;
-      border: 1px solid #3a445d;
-      padding: 10px 14px;
-      border-radius: 9px;
-      font-size: 0.82rem;
-      font-weight: 700;
-      cursor: pointer;
-      white-space: nowrap;
-    }
-    .cmp-share-btn:hover { border-color: var(--accent-color); color: var(--accent-color); }
-
+    .cmp-selector-bar { display: grid; grid-template-columns: 1fr auto 1fr auto; gap: 12px; align-items: center; background: #161a24; border: 1px solid var(--card-border); border-radius: 14px; padding: 16px; margin-bottom: 20px; position: sticky; top: 76px; z-index: 50; }
+    .cmp-select { width: 100%; padding: 11px 14px; background: #10131b; border: 1px solid #353e54; border-radius: 9px; color: #fff; font-size: 0.95rem; font-weight: 800; outline: none; cursor: pointer; }
+    .cmp-vs-badge { background: var(--accent-gold); color: #0b0d11; font-weight: 900; font-size: 0.85rem; padding: 8px 12px; border-radius: 8px; cursor: pointer; border: none; }
+    .cmp-share-btn { background: #232a3a; color: #fff; border: 1px solid #3a445d; padding: 10px 14px; border-radius: 9px; font-size: 0.82rem; font-weight: 700; cursor: pointer; white-space: nowrap; }
     .cmp-cards-row { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-bottom: 22px; }
-    .cmp-pad-card {
-      background: #181c26;
-      border: 1px solid var(--card-border);
-      border-radius: 14px;
-      padding: 18px;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-    .cmp-pad-card.winner { border-color: rgba(0, 255, 136, 0.55); box-shadow: 0 0 18px rgba(0, 255, 136, 0.08); }
+    .cmp-pad-card { background: #181c26; border: 1px solid var(--card-border); border-radius: 14px; padding: 18px; display: flex; flex-direction: column; gap: 12px; }
+    .cmp-pad-card.winner { border-color: rgba(0, 255, 136, 0.55); }
     .cmp-pad-top { display: flex; gap: 14px; align-items: center; }
-    .cmp-pad-thumb {
-      width: 120px;
-      height: 82px;
-      background: #0e1117;
-      border-radius: 8px;
-      overflow: hidden;
-      flex-shrink: 0;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
+    .cmp-pad-thumb { width: 120px; height: 82px; background: #0e1117; border-radius: 8px; overflow: hidden; flex-shrink: 0; display: flex; align-items: center; justify-content: center; }
     .cmp-pad-thumb img { width: 100%; height: 100%; object-fit: cover; }
     .cmp-pad-meta { flex: 1; min-width: 0; }
     .cmp-pad-name { font-size: 1.15rem; font-weight: 900; color: #fff; margin: 4px 0; }
     .cmp-pad-score-row { display: flex; justify-content: space-between; align-items: center; padding-top: 10px; border-top: 1px solid #262c3b; }
     .cmp-score-num { font-size: 1.8rem; font-weight: 900; color: var(--accent-color); }
     .cmp-detail-link { color: var(--accent-blue); font-size: 0.82rem; font-weight: 700; text-decoration: none; }
-    .cmp-detail-link:hover { text-decoration: underline; }
-
-    .cmp-panel {
-      background: #161a23;
-      border: 1px solid var(--card-border);
-      border-radius: 14px;
-      padding: 20px;
-      margin-bottom: 20px;
-    }
-    .cmp-panel-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 10px;
-      flex-wrap: wrap;
-      margin-bottom: 16px;
-    }
+    .cmp-panel { background: #161a23; border: 1px solid var(--card-border); border-radius: 14px; padding: 20px; margin-bottom: 20px; }
+    .cmp-panel-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 16px; }
     .cmp-panel h2 { font-size: 1.08rem; font-weight: 800; color: var(--accent-color); }
-    .cmp-summary-pill {
-      font-size: 0.8rem;
-      background: #10141d;
-      border: 1px solid #2c3448;
-      padding: 5px 12px;
-      border-radius: 999px;
-      color: #e2e8f0;
-      font-weight: 700;
-    }
-
+    .cmp-summary-pill { font-size: 0.8rem; background: #10141d; border: 1px solid #2c3448; padding: 5px 12px; border-radius: 999px; color: #e2e8f0; font-weight: 700; }
     .cmp-lat-group { margin-bottom: 16px; padding-bottom: 14px; border-bottom: 1px solid #242a38; }
-    .cmp-lat-group:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: none; }
     .cmp-lat-title { font-size: 0.92rem; font-weight: 800; color: #fff; margin-bottom: 10px; }
     .cmp-metric-row { display: grid; grid-template-columns: 150px 1fr; gap: 12px; align-items: center; margin-bottom: 10px; }
     .cmp-metric-label { font-size: 0.82rem; color: var(--text-muted); font-weight: 700; }
@@ -1129,30 +1014,21 @@
     .cmp-bar-line { display: grid; grid-template-columns: 120px 1fr 84px; gap: 8px; align-items: center; }
     .cmp-bar-name { font-size: 0.76rem; color: #cbd5e1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     .cmp-bar-track { height: 10px; background: #0e1118; border-radius: 999px; overflow: hidden; }
-    .cmp-bar-fill { height: 100%; border-radius: 999px; background: #475569; transition: width 0.25s ease; }
+    .cmp-bar-fill { height: 100%; border-radius: 999px; background: #475569; }
     .cmp-bar-fill.win { background: var(--accent-color); }
     .cmp-bar-val { font-size: 0.8rem; font-weight: 800; color: #cbd5e1; text-align: right; }
     .cmp-bar-val.win { color: var(--accent-color); }
-
     .cmp-table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
     .cmp-table th, .cmp-table td { padding: 10px 12px; border-bottom: 1px solid #252b39; text-align: center; }
     .cmp-table th { background: #1e2432; color: var(--text-muted); font-weight: 800; }
     .cmp-table td:first-child, .cmp-table th:first-child { text-align: left; width: 24%; color: var(--text-muted); font-weight: 700; }
     .cmp-cell-win { background: rgba(0, 255, 136, 0.09); color: var(--accent-color); font-weight: 900; }
     .cmp-row-diff td:first-child { color: var(--accent-gold); }
-    .cmp-filter-label { display: inline-flex; align-items: center; gap: 6px; font-size: 0.82rem; color: #cbd5e1; cursor: pointer; font-weight: 700; }
-
     .cmp-pros-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
     .cmp-pros-box { background: #11151e; border: 1px solid #252b39; border-radius: 10px; padding: 14px; }
     .cmp-pros-box h3 { font-size: 0.95rem; font-weight: 800; color: #fff; margin-bottom: 10px; }
     .cmp-pros-box p { font-size: 0.84rem; color: #cbd5e1; line-height: 1.6; white-space: pre-line; }
-
-    @media (max-width: 820px) {
-      .cmp-selector-bar { grid-template-columns: 1fr; position: static; }
-      .cmp-cards-row, .cmp-pros-grid { grid-template-columns: 1fr; }
-      .cmp-metric-row { grid-template-columns: 1fr; gap: 6px; }
-      .cmp-bar-line { grid-template-columns: 90px 1fr 72px; }
-    }
+    @media (max-width: 820px) { .cmp-selector-bar, .cmp-cards-row, .cmp-pros-grid, .cmp-metric-row { grid-template-columns: 1fr; position: static; } }
   </style>
 </head>
 <body>
@@ -1189,7 +1065,11 @@
           </div>
 
           <div class="nav-item">
-            <a href="/meta" class="tab-btn meta-btn" id="tabNavMeta">🔥 Daily Meta</a>
+            <a href="/calc/" class="tab-btn tool-calc" id="tabNavCalc">💰 수수료 계산기</a>
+          </div>
+
+          <div class="nav-item">
+            <a href="/pack/" class="tab-btn tool-pack" id="tabNavPack">🎁 스페셜 상점</a>
           </div>
         </nav>
       </div>
@@ -1216,15 +1096,10 @@
 
   <main class="cmp-wrap">
     <section class="cmp-hero">
-      <h1 id="cmpHeroTitle">⚔️ 게이밍 패드 1:1 스펙·레이턴시 정밀 비교기</h1>
-      <p id="cmpHeroDesc">WISEPLAY에서 직접 계측한 56종 컨트롤러의 유·무선 인풋랙(ms), 폴링레이트(Hz), 12개 티어 등급 및 16개 하드웨어 사양을 한눈에 비교하세요.</p>
-      <div class="cmp-presets"><button type="button" class="cmp-preset-btn" onclick="applyPreset('ttmax','g7pro8k')">⚔️ Gulikit TT Max vs G7 PRO 8K</button>
-<button type="button" class="cmp-preset-btn" onclick="applyPreset('apex6pro','vader5pro')">⚔️ Apex 6 Pro vs Vader 5 Pro</button>
-<button type="button" class="cmp-preset-btn" onclick="applyPreset('beitong-kunpeng-40e','kunpeng706d')">⚔️ Kunpeng 40E vs 70 6D</button>
-<button type="button" class="cmp-preset-btn" onclick="applyPreset('xenoplus','t3lite')">⚔️ Xeno Plus vs T3 Lite</button>
-<button type="button" class="cmp-preset-btn" onclick="applyPreset('razer-wolverine-v4-pro','scuf-nemesis-pro-8k')">⚔️ V4 Pro vs Nemesis 8K</button></div>
+      <h1>⚔️ 게이밍 패드 1:1 스펙·레이턴시 정밀 비교기</h1>
+      <p>WISEPLAY에서 직접 계측한 56종 컨트롤러의 유·무선 인풋랙(ms), 폴링레이트(Hz), 12개 티어 등급 및 16개 하드웨어 사양을 비교하세요.</p>
+      <div class="cmp-presets"><button type="button" class="cmp-preset-btn" onclick="applyPreset('ttmax','g7pro8k')">⚔️ Gulikit TT Max vs G7 PRO 8K</button><button type="button" class="cmp-preset-btn" onclick="applyPreset('apex6pro','vader5pro')">⚔️ Apex 6 Pro vs Vader 5 Pro</button><button type="button" class="cmp-preset-btn" onclick="applyPreset('beitong-kunpeng-40e','kunpeng706d')">⚔️ Kunpeng 40E vs 70 6D</button><button type="button" class="cmp-preset-btn" onclick="applyPreset('xenoplus','t3lite')">⚔️ Xeno Plus vs T3 Lite</button><button type="button" class="cmp-preset-btn" onclick="applyPreset('razer-wolverine-v4-pro','scuf-nemesis-pro-8k')">⚔️ V4 Pro vs Nemesis 8K</button></div>
     </section>
-
     <div class="cmp-selector-bar">
       <select id="padSelectA" class="cmp-select" onchange="onSelectChange()"><option value="xenoplus">[92] Leadjoy Xeno Plus (TMR)</option>
 <option value="ttmax" selected>[92] Gulikit TT Max (TMR)</option>
@@ -1282,7 +1157,7 @@
 <option value="g80ultra">[70] Thunderobot G80 Ultra (MODULAR)</option>
 <option value="raijuv3">[67] Razer Raiju V3 (TMR)</option>
 <option value="xbox-nano">[65] XBOX Nano (ALPS)</option></select>
-      <button type="button" class="cmp-vs-badge" onclick="swapPads()" title="Swap">⇄ VS</button>
+      <button type="button" class="cmp-vs-badge" onclick="swapPads()">⇄ VS</button>
       <select id="padSelectB" class="cmp-select" onchange="onSelectChange()"><option value="xenoplus">[92] Leadjoy Xeno Plus (TMR)</option>
 <option value="ttmax">[92] Gulikit TT Max (TMR)</option>
 <option value="beitong-kunpeng-40e">[91] Beitong Kunpeng 40E (TMR)</option>
@@ -1341,61 +1216,11 @@
 <option value="xbox-nano">[65] XBOX Nano (ALPS)</option></select>
       <button type="button" class="cmp-share-btn" id="copyCompareBtn" onclick="copyCompareUrl()">🔗 비교 링크 복사</button>
     </div>
-
     <div class="cmp-cards-row" id="cmpHeroCards"></div>
-
-    <section class="cmp-panel">
-      <div class="cmp-panel-head">
-        <h2 id="cmpSecLatTitle">⚡ 3대 연결 모드 레이턴시 &amp; 폴링레이트 실측 대결</h2>
-        <span class="cmp-summary-pill" id="cmpSecLatHint">지연율(ms)은 낮을수록, 폴링레이트(Hz)는 높을수록 우수</span>
-      </div>
-      <div id="cmpLatencyBody"></div>
-    </section>
-
-    <section class="cmp-panel">
-      <div class="cmp-panel-head">
-        <h2 id="cmpSecTierTitle">🏆 12개 세부 항목 티어 등급 비교 (S ~ F)</h2>
-        <span class="cmp-summary-pill" id="cmpTierSummary"></span>
-      </div>
-      <div style="overflow-x:auto;">
-        <table class="cmp-table" id="cmpTierTable"></table>
-      </div>
-    </section>
-
-    <section class="cmp-panel">
-      <div class="cmp-panel-head">
-        <h2 id="cmpSecSpecTitle">📊 16개 하드웨어 스펙 정밀 비교</h2>
-        <label class="cmp-filter-label">
-          <input type="checkbox" id="diffOnlyToggle" onchange="renderCompare()"> <span id="cmpDiffOnlyText">다른 스펙만 보기</span>
-        </label>
-      </div>
-      <div style="overflow-x:auto;">
-        <table class="cmp-table" id="cmpSpecTable"></table>
-      </div>
-    </section>
-
-    <section class="cmp-panel">
-      <div class="cmp-panel-head">
-        <h2 id="cmpSecProsTitle">⚖️ 실측 기반 장단점 나란히 보기</h2>
-      </div>
-      <div class="cmp-pros-grid" id="cmpProsCons"></div>
-    </section>
-
-    <section class="editorial-guide-section" style="margin-top:28px;">
-      <div class="section-header-row" style="margin-bottom:12px;">
-        <h2 class="section-title" id="cmpGuideTitle">📘 게이밍 컨트롤러 1:1 비교 시 핵심 체크 포인트</h2>
-      </div>
-      <div class="editorial-guide-grid">
-        <article class="editorial-card">
-          <h3 id="cmpGuideH1">1. 폴링레이트(Hz)보다 실제 스틱·버튼 레이턴시(ms)</h3>
-          <p id="cmpGuideP1">스펙표에 1,000Hz 또는 8,000Hz가 표기되어 있어도 내부 칩셋 처리 속도에 따라 실제 입력 지연(ms)은 2ms에서 20ms 이상까지 크게 벌어집니다. 경쟁형 축구·FPS 게임에서는 유선 및 2.4GHz 동글 기준 5ms 미만의 제품을 우선 비교하는 것이 체감에 가장 직접적입니다.</p>
-        </article>
-        <article class="editorial-card">
-          <h3 id="cmpGuideH2">2. 스틱 센서(TMR·홀이펙트·정전식)와 버튼 스위치 성향</h3>
-          <p id="cmpGuideP2">내구성과 쏠림 방지 면에서는 TMR과 정전식, 홀이펙트 센서가 유리하며, 액션 버튼과 D패드는 손가락 피로도가 적은 멤브레인 방식과 즉각적인 클릭감을 주는 마이크로 스위치 방식 중 본인 플레이 스타일에 맞는 구성을 선택해야 합니다.</p>
-        </article>
-      </div>
-    </section>
+    <section class="cmp-panel"><div class="cmp-panel-head"><h2>⚡ 3대 연결 모드 레이턴시 &amp; 폴링레이트 실측 대결</h2><span class="cmp-summary-pill">지연율(ms)은 낮을수록, 폴링레이트(Hz)는 높을수록 우수</span></div><div id="cmpLatencyBody"></div></section>
+    <section class="cmp-panel"><div class="cmp-panel-head"><h2>🏆 12개 세부 항목 티어 등급 비교 (S ~ F)</h2><span class="cmp-summary-pill" id="cmpTierSummary"></span></div><div style="overflow-x:auto;"><table class="cmp-table" id="cmpTierTable"></table></div></section>
+    <section class="cmp-panel"><div class="cmp-panel-head"><h2>📊 16개 하드웨어 스펙 정밀 비교</h2><label><input type="checkbox" id="diffOnlyToggle" onchange="renderCompare()"> 다른 스펙만 보기</label></div><div style="overflow-x:auto;"><table class="cmp-table" id="cmpSpecTable"></table></div></section>
+    <section class="cmp-panel"><div class="cmp-panel-head"><h2>⚖️ 실측 기반 장단점 나란히 보기</h2></div><div class="cmp-pros-grid" id="cmpProsCons"></div></section>
   </main>
 <footer style="max-width: 1200px; margin: 40px auto 0; padding: 24px 16px; border-top: 1px solid var(--card-border); text-align: center; font-size: 0.85rem; color: var(--text-muted);">
     <p style="margin-bottom: 8px;">WISEPLAY &copy; 2026 즐인권(FIFA CAMPER) X LJ Lee. All rights reserved.</p>
@@ -1413,379 +1238,81 @@
   <script>
     const COMPARE_PADS = [{"slug":"xenoplus","name":"Leadjoy Xeno Plus","score":92,"thumb":"https://img.youtube.com/vi/n--XLPiG5eE/hqdefault.jpg","stickMech":"TMR","wPoll":"1000","wStickLat":"2.57","wBtnLat":"2.49","dPoll":"1000","dStickLat":"6.51","dBtnLat":"5.44","bPoll":"213","bStickLat":"9.84","bBtnLat":"7.4","grades":{"stick":"S","btn":"A","dpad":"B","bumper":"B","trigger":"B","back":"S","durable":"A","grip":"S","gyro":"S","vibe":"B","inputlag":"S","price":"S"},"specs":{"stick":"TMR","btn":"마이크로 스위치","trigger":"아날로그 / 디지털","dpad":"택타일","bumper":"택타일","back":"택타일 + 마이크로 스위치","backCount":"4개","extraBumper":"없음","gripVibe":"ERM","triggerVibe":"없음","tension":"없음","audio":"없음","app":"있음","dock":"있음","macro":"있음","hotSwap":"가능"},"pros":"3만 원대 최상위 JS13 Pro TMR 센서 탑재\n서드파티 최정상급 자이로 성능: 블리츠 2 설계자의 노하우가 집약되어 오차 없는 신속한 모션 에이밍 지원\n슬림 충전독 기본 동봉 및 방대한 매크로: 책상 공간을 차지하지 않는 슬림 거치형 충전독 제공 및 최대 500키 매크로 녹화 지원\n쫀득한 마이크로 스위치 액션 버튼: 큼직한 버튼 크기와 내부 실리콘 레이어를 결합해 120gf의 명확하고 쫄깃한 클릭감 구현","cons":"D-패드 대각선 입력 조작감 저하: 내부 기판 스위치가 중앙으로 쏠려 있어 외곽을 누를 때 뻑뻑함과 오입력 발생\n다소 밋밋한 숄더 버튼 클릭감: 텍타일 스위치를 사용했으나 반발력과 쫄깃한 피드백이 다소 부족함\n몸통 중심의 럼블 진동: 그립이 아닌 하우징 중앙 몸통에서 진동이 발생해 햅틱 대비 손끝 전달력과 몰입감은 평범한 수준"},{"slug":"ttmax","name":"Gulikit TT Max","score":92,"thumb":"https://img.youtube.com/vi/MQyBT3Qh-tc/hqdefault.jpg","stickMech":"TMR","wPoll":"1000","wStickLat":"2.03","wBtnLat":"2.54","dPoll":"","dStickLat":"","dBtnLat":"","bPoll":"800","bStickLat":"2.41","bBtnLat":"3.22","grades":{"stick":"A","btn":"A","dpad":"S","bumper":"S","trigger":"B","back":"S","durable":"A","grip":"A","gyro":"B","vibe":"A","inputlag":"S","price":"A"},"specs":{"stick":"TMR","btn":"멤브레인","trigger":"아날로그 / 디지털","dpad":"멤브레인","bumper":"멤브레인","back":"택타일","backCount":"4개","extraBumper":"없음","gripVibe":"LRA","triggerVibe":"없음","tension":"있음","audio":"없음","app":"없음","dock":"없음","macro":"있음","hotSwap":"가능"},"pros":"스위치 환경 11ms 초저지연: 타사 패드(30ms대) 대비 닌텐도 스위치에서 스틱·버튼 모두 11ms대의 압도적인 반응 속도 구현\n블루투스 1,000Hz 무선 폴링레이트: 유선(993Hz) 및 블루투스(970Hz) 환경 모두 1,000Hz 대역을 완벽 지원하는 극강의 무선 안정성\n격투 게임 종결급 멤브레인 D-패드: 높게 솟은 플로팅 십자키 설계를 통해 대각선, 연타, 360도 회전 커맨드 오입력 제로 달성\n온보드 하드웨어 제어 및 APG 매크로: 별도 소프트웨어 설치 없이 기어 버튼으로 온보드 튜닝 가능 및 무한 반복 APG 기능 탑재\nTMR 스틱 및 물리 장력 조절: 쏠림 없는 TMR 센서와 40~97gf 텐션 조절, 내부 마모 방지 링 채택\n풍부한 정발 패키지: 10만 원대 가격에 전용 하드 케이스, 엘리트 스타일 메탈 백패들 4구, 교체용 엑스박스 키캡 및 썸스틱 기본 동봉","cons":"HD/리니어 진동의 기계적 노이즈: 리니어 모터 및 보이스 코일 구동 시 내부 부품이 떨리는 듯한 이질적인 잡소리 발생\n햅틱(Maglev) 모드의 완성도 미흡: 로터리 모터의 회전 진동 질감과 큰 차별점을 느끼기 힘든 뭉툭한 피드백\n스틱 중앙 복귀(리센터링) 편차: 썸스틱을 미세하게 천천히 놨을 때 원점으로 완벽하게 복귀하지 못하는 미세 드리프트 잔존\n트리거 진동 및 추가 범퍼 부재: 엑스박스 규격 임펄스 트리거 모터와 상단 C/Z 추가 범퍼 미지원\n스틱 장력 조절 시 캡 탈착 번거로움: 하우징 외부 조절 링이 아닌 썸스틱 캡을 강하게 뽑아낸 뒤 전용 툴로 조여야 하는 구조적 불편함"},{"slug":"beitong-kunpeng-40e","name":"Beitong Kunpeng 40E","score":91,"thumb":"https://img.youtube.com/vi/UsTNEUGk_MY/hqdefault.jpg","stickMech":"TMR","wPoll":"1000","wStickLat":"2.65","wBtnLat":"2.45","dPoll":"1000","dStickLat":"7.08","dBtnLat":"6.19","bPoll":"200","bStickLat":"13.52","bBtnLat":"13.68","grades":{"stick":"S","btn":"S","dpad":"A","bumper":"A","trigger":"A","back":"B","durable":"A","grip":"S","gyro":"B","vibe":"B","inputlag":"S","price":"A"},"specs":{"stick":"TMR","btn":"마이크로 스위치","trigger":"아날로그 / 디지털","dpad":"택타일","bumper":"택타일","back":"택타일","backCount":"4개","extraBumper":"있음","gripVibe":"ERM","triggerVibe":"LRA","tension":"있음","audio":"없음","app":"있음","dock":"있음","macro":"있음","hotSwap":"가능"},"pros":"5,000대 초고해상도 \u0026 유무선 2ms대 S티어 인풋렉: 동글 무선 기준 스틱 2.65ms, 버튼 2.45ms의 압도적인 반응 속도와 0.002 정밀도의 5,000대 해상도 유지\n리니어 모터 기반 AI 듀얼 트리거 햅틱: 게임 내 드리프트, 총기 발사 타이밍에 맞춰 찌릿하고 섬세한 펄스를 전달하는 독립 트리거 진동 탑재\n엄지를 떼지 않는 터치 스틱 (총 8개 확장 입력): 스틱 접촉만으로 FPS 저격 시 데드존 즉시 해제, 자이로 활성화, 매크로 호출 가능\n트리거 진동 시에도 1,000Hz 풀링레이트 방어: 전용 소프트웨어 오버클럭킹 모드를 통해 진동 구동 중 폴링레이트 반토막(500Hz) 현상 원천 차단\n유저 한국어 패치 지원 \u0026 인앱 사격 훈련장: PC 전용 소프트웨어의 완벽한 한글화 적용 및 앱 내 에이밍·자이로 미니게임 테스트 환경 제공\n전작 대비 1만 원 차이에 2g 감량된 무게(264g): 리니어 트리거 진동 모터가 추가되었음에도 전작(266g)보다 오히려 가벼워진 무게 밸런스","cons":"스틱 캡 분리 및 높이 교체 불가: 터치 스틱 센서 내장으로 인해 기존 40D에서 가능했던 스틱 캡 탈부착 커스텀 불가능\n전작 대비 높아진 썸스틱 높이: 터치 모듈 탑재로 스틱이 위로 솟아 있어 엄지손가락을 다소 높이 들어 파지해야 함\n전작과 동일한 백버튼 위치: 손가락 동선 개선 없이 기존 40D의 후면 백버튼 배치를 그대로 계승\n최대 스틱 장력 소폭 하향(80gf): 장력 조절 노브 최대 체결 시 93gf까지 조여지던 40D와 달리 약 80gf 수준에서 마감\n기존 40D 보유자 기준 애매한 체감 격차: 핵심 입력 성능이 동일하므로 트리거 진동이 꼭 필요한 경우가 아니라면 기변 메리트 부족"},{"slug":"kunpeng706d","name":"Beitong Kunpeng 70 6D","score":91,"thumb":"https://img.youtube.com/vi/1Qi9GvM8PSo/hqdefault.jpg","stickMech":"CAPACITIVE","wPoll":"2000","wStickLat":"1.16","wBtnLat":"1.27","dPoll":"2000","dStickLat":"3.72","dBtnLat":"4.18","bPoll":"125","bStickLat":"13","bBtnLat":"16.3","grades":{"stick":"A","btn":"A","dpad":"A","bumper":"S","trigger":"A","back":"B","durable":"A","grip":"A","gyro":"B","vibe":"S","inputlag":"S","price":"A"},"specs":{"stick":"CAPACITIVE","btn":"마이크로 스위치","trigger":"아날로그 / 디지털","dpad":"택타일","bumper":"택타일","back":"택타일","backCount":"4개","extraBumper":"있음","gripVibe":"ERM","triggerVibe":"어댑티브","tension":"있음","audio":"없음","app":"있음","dock":"있음","macro":"있음","hotSwap":"가능"},"pros":"세계 최초 숄더 햅틱 피드백: 어댑티브 트리거와 연동되어 손끝에 섬세한 스프링 반발 질감을 전달하는 범퍼 햅틱 모터 탑재\n혁신적인 썸스틱 터치 센서: 엄지를 얹었을 때만 자이로 에이밍이 켜지거나 데드존이 풀리는 독창적인 터치 매핑 기능 지원\n극적인 인풋렉 개선: 전작의 12ms 지연을 단축해 유선 스틱 1.61ms, 액션 버튼 1.27ms의 초저지연 달성\n실시간 그래픽 장력 연동: 스틱 장력 링(40~100gf) 회전 시 모니터 화면에 퍼센티지로 조절 단계가 실시간 표기\n광축(옵티컬) 버튼 및 그립 개선: 60gf 압력의 가볍고 빠른 옵티컬 ABXY 스위치 적용 및 표준 손 크기에 맞춰 슬림해진 하우징 밸런스","cons":"구형 로터리 모터 고수: 숄더 햅틱과 어댑티브 트리거의 진보에도 불구하고 손바닥 그립 진동은 여전히 좌우 편차가 심한 편심 회전(ERM) 방식 유지\n축소된 스틱 해상도: 전작 쿵펑 70의 3,000~5,000대 해상도 대비 12비트 기준 1,060 수준으로 스틱 해상도 축소\n복잡한 소프트웨어 진입장벽: 중국어 위주의 전용 프로그램 구조와 지나치게 많은 세부 옵션으로 인한 초기 적응 난도"},{"slug":"chitu2","name":"Mobapad Chitu 2","score":91,"thumb":"https://img.youtube.com/vi/0htqUEPcMJ0/hqdefault.jpg","stickMech":"TMR","wPoll":"1000","wStickLat":"16.7","wBtnLat":"6.14","dPoll":"","dStickLat":"","dBtnLat":"","bPoll":"800","bStickLat":"9.02","bBtnLat":"14.5","grades":{"stick":"A","btn":"S","dpad":"A","bumper":"A","trigger":"A","back":"B","durable":"A","grip":"A","gyro":"S","vibe":"A","inputlag":"B","price":"S"},"specs":{"stick":"TMR","btn":"마이크로 스위치","trigger":"디지털","dpad":"마이크로 스위치","bumper":"마이크로 스위치","back":"택타일","backCount":"2개","extraBumper":"없음","gripVibe":"VCA","triggerVibe":"없음","tension":"없음","audio":"없음","app":"있음","dock":"있음","macro":"있음","hotSwap":"가능"},"pros":"블루투스 800Hz 돌파: 무선 대역폭 제한을 뚫어내고 블루투스 연결 시 800Hz 폴링레이트 및 9~13ms 저지연 달성\n극상의 쿠셔닝 디지털 트리거: 숏 스트로크 디지털 트리거 내부에 완충 쿠션을 삽입해 소음 없는 부드럽고 쫀득한 클릭감 구현\n네이티브 스위치 최적화: 스위치 기본 ABXY 각인 배열, 스위치 2 원격 깨우기 및 보이스 코일 연동 HD 리니어 진동 지원\nTMR 센서 및 내부 갈림 방지 링: 쏠림 없는 TMR 스틱 탑재, 1,000대 초반 해상도와 내부 마모 방지 구조 적용\n부드러운 하이브리드 액션 버튼: 마이크로 스위치 위에 전도성 실리콘 레이어를 결합해 명확한 클릭음과 부드러운 타건감을 동시 구현","cons":"백버튼 위치 및 멤브레인 조작감: 후면 백버튼이 2개에 불과하며, 다소 하단에 위치해 즉각적인 클릭을 위해 파지 적응 필요\n아날로그 트리거 미지원: 레이싱 게임 등 가변 스로틀 조절이 불가능한 순수 스위치/FPS용 온·오프 디지털 트리거 구조\n스틱 캡 자체 교체 불가: 썸스틱 기둥과 캡이 일체형으로 고정되어 있어 타사 썸스틱으로 탈부착 교체 불가\nPC 전용 소프트웨어의 부재: 세부 다중 매핑 및 매크로 제어를 위해 모바일 전용 앱 설치 필수"},{"slug":"t3lite","name":"Gamesir T3 Lite","score":91,"thumb":"https://img.youtube.com/vi/ueKfMohPqaA/hqdefault.jpg","stickMech":"HALL","wPoll":"1000","wStickLat":"1.92","wBtnLat":"2.82","dPoll":"","dStickLat":"","dBtnLat":"","bPoll":"","bStickLat":"","bBtnLat":"","grades":{"stick":"B","btn":"S","dpad":"S","bumper":"B","trigger":"B","back":"B","durable":"S","grip":"S","gyro":"-","vibe":"B","inputlag":"S","price":"S"},"specs":{"stick":"HALL","btn":"멤브레인","trigger":"아날로그","dpad":"멤브레인","bumper":"멤브레인","back":"택타일","backCount":"2개","extraBumper":"없음","gripVibe":"ERM","triggerVibe":"없음","tension":"없음","audio":"없음","app":"없음","dock":"없음","macro":"있음","hotSwap":"불가능"},"pros":"2만 원대 압도적인 2ms대 초저지연: 유선 1,000Hz 환경에서 스틱과 버튼 모두 2.4~2.8ms를 기록\n2만 원대에 후면 백버튼 탑재: 동가격대에서 찾아보기 힘든 후면 2구 백버튼과 최대 12키 온보드 매크로/키 매핑 완벽 지원\n185g 초경량 대칭형 쉘: 듀얼쇼크 스타일의 익숙한 파지감과 초경량 하우징으로 손목 부담 최소화\n온보드 하드웨어 핫키 제어: 별도 프로그램 없이 M 버튼 조합으로 스위치/Xbox 배열 전환, 스틱 데드존 해제, 십자키-스틱 스왑 즉시 실행\n정숙하고 부드러운 전면 멤브레인: 액션 버튼과 D-패드에 푹신한 멤브레인을 적용해 장시간 플레이 시 손가락 관절 피로 방지\n국내 정발 및 로켓 배송 가성비: 직구 대비 차이 없는 2만 원대 정발가로 익일 배송 및 간편한 접근성 확보","cons":"일체형 유선 케이블 방식: 케이블 분리가 불가능하고 선이 다소 굵고 뻣뻣하여 휴대 및 보관 시 걸리적거림 발생\n150~300대 수준의 낮은 스틱 해상도: 기본 보정 모드 150, 로(Raw) 모드 317 해상도에 머물러 정밀 FPS 에이밍 시 아쉬움\n레이싱에 불리한 멤브레인 트리거: 풀 스트로크 시 저항이 150gf까지 급증하며, 아날로그와 디지털의 중간에 걸친 모호한 깊이감\n자이로 센서 미지원: 닌텐도 스위치 및 PC 연결을 지원하지만 모션 에이밍 자이로 센서 누락\nPC 전용 세부 소프트웨어 부재: PC 프로그램은 단순 펌웨어 업데이트만 지원하며 세밀한 곡선 튜닝 불가"},{"slug":"apex6pro","name":"Flydigi Apex 6 Pro","score":90,"thumb":"https://img.youtube.com/vi/KW52FvjcXTA/hqdefault.jpg","stickMech":"TMR","wPoll":"1000","wStickLat":"2.06","wBtnLat":"3.32","dPoll":"1000","dStickLat":"3.47","dBtnLat":"4.66","bPoll":"125","bStickLat":"12.8","bBtnLat":"17","grades":{"stick":"S","btn":"A","dpad":"A","bumper":"A","trigger":"A","back":"A","durable":"A","grip":"A","gyro":"C","vibe":"S","inputlag":"S","price":"B"},"specs":{"stick":"TMR","btn":"마이크로 스위치","trigger":"아날로그 / 디지털","dpad":"택타일","bumper":"택타일","back":"택타일","backCount":"4개","extraBumper":"택타일","gripVibe":"VCA","triggerVibe":"VCA","tension":"있음","audio":"없음","app":"있음","dock":"있음","macro":"있음","hotSwap":"가능"},"pros":"완성형 TMR 스틱 \u0026 2,000 해상도: 전작 대비 해상도 대폭 복구 및 최상급 선형성 확보\n안전한 장력 조절 시스템: 끝점을 알 수 없던 텐션 링에 최소·최대 스토퍼 피드백 추가\n4개 VCM 햅틱 모터: 구형 회전식 모터를 전면 배제하고 음향 스피커 수준의 섬세한 질감 구현\nFPS 최적화 하드웨어: 마이크로 스위치 트리거 락 탑재 및 5ms 미만의 인풋렉 달성","cons":"어댑티브 트리거 부재: 듀얼센스 특유의 당기는 저항감을 기대하는 유저에겐 역체감\n소프트웨어(엑스햅틱) 조율 필요: 순정 상태에선 BGM·대사까지 진동해 산만하고, 보정(퓨어 모드) 단독 적용 시 진동 강도가 급감해 커스텀 필수\n블루투스 성능 한계: 유선/동글과 달리 블루투스 환경에선 125Hz 및 10ms 중후반 지연율 기록"},{"slug":"saberplus","name":"Leadjoy Saber Plus","score":90,"thumb":"https://img.youtube.com/vi/Y2tOyHuhS20/hqdefault.jpg","stickMech":"TMR","wPoll":"1000","wStickLat":"2.96","wBtnLat":"2.59","dPoll":"1000","dStickLat":"6.42","dBtnLat":"5.11","bPoll":"100","bStickLat":"10.1","bBtnLat":"10.1","grades":{"stick":"S","btn":"A","dpad":"C","bumper":"B","trigger":"A","back":"B","durable":"A","grip":"S","gyro":"S","vibe":"B","inputlag":"S","price":"S"},"specs":{"stick":"TMR","btn":"마이크로 스위치","trigger":"아날로그 / 디지털","dpad":"멤브레인","bumper":"택타일","back":"마이크로 스위치","backCount":"2개","extraBumper":"마이크로 스위치","gripVibe":"ERM","triggerVibe":"없음","tension":"없음","audio":"없음","app":"있음","dock":"없음","macro":"있음","hotSwap":"가능"},"pros":"JS13Pro TMR 센서 \u0026 2,000 해상도: 최고 수준의 선형성을 지닌 정밀 스틱과 0.005 스텝 레솔루션의 고해상도 구현\n대칭형 피로도 개선 설계: 듀얼센스 대비 스틱 간격을 좁혀 엄지 관절 부담을 줄이고 손에 밀착되는 쫀득한 고무 썸스틱 캡 적용\n서드파티 최상급 6축 자이로: 넓은 가동 반경과 빠른 반응성으로 프로콘에 필적하는 모션 에이밍 성능 제공\n방대한 매크로 지원: 일반적인 24키 제한을 넘어 약 500개 조합까지 지정 가능한 압도적인 매핑 자유도","cons":"백버튼 오입력 가능성: 듀얼쇼크 형태의 그립 구조상 손가락이 닿는 위치에 백버튼이 있어 파지법에 따라 의도치 않은 클릭 발생\n액션(ABXY) 버튼 간격 협소: 스틱과 마찬가지로 버튼 간 간격이 다소 좁아 손이 큰 유저에게는 오입력 유발 가능\n닌텐도 스위치 환경의 진동 튜닝 미흡: PC와 달리 스위치 연결 시 진동 타이밍과 피드백 호환성이 다소 거칠고 둔탁함\n충전독 접점 부재: 후면 포고핀 단자가 없어 전용 충전독 활용이 불가능하며 C타입 유선 케이블 충전만 지원"},{"slug":"kunpeng40d","name":"Beitong Kunpeng 40D","score":90,"thumb":"https://img.youtube.com/vi/kSSKRhg7YK8/hqdefault.jpg","stickMech":"TMR","wPoll":"1000","wStickLat":"2.25","wBtnLat":"2.24","dPoll":"1000","dStickLat":"7.35","dBtnLat":"6.3","bPoll":"200","bStickLat":"12.2","bBtnLat":"13.9","grades":{"stick":"S","btn":"A","dpad":"A","bumper":"A","trigger":"A","back":"B","durable":"A","grip":"S","gyro":"B","vibe":"B","inputlag":"S","price":"A"},"specs":{"stick":"TMR","btn":"마이크로 스위치","trigger":"아날로그 / 디지털","dpad":"택타일","bumper":"택타일","back":"택타일","backCount":"4개","extraBumper":"마이크로 스위치","gripVibe":"ERM","triggerVibe":"있음","tension":"있음","audio":"없음","app":"있음","dock":"있음","macro":"있음","hotSwap":"가능"},"pros":"동급 파괴급 스틱 정밀도: 스틱 해상도 4,100대 및 0.002 스텝 레솔루션으로 정밀한 미세 에이밍 지원\n초저지연 인풋렉 달성: 유선 스틱 2.1ms, 액션 버튼 2.54ms로 10만 원대 경쟁작들을 압도하는 최상급 반응 속도\n최상급 물리 장력 조절 링: 40~100gf 범위를 단계별로 견고하게 조절할 수 있는 텐션 링 탑재 (L3/R3 클릭 간섭 없음)\n트리거 진동 시 1,000Hz 유지: 타사 패드와 달리 오버클럭 모드를 통해 임펄스 트리거 구동 중에도 1,000Hz 폴링레이트 방어\n60gf 초경량 액션 버튼: 쿵펑 70 수준의 가볍고 빠른 반응을 제공하는 마이크로 스위치(옵티컬 추정) 채택","cons":"심한 좌우 비대칭 진동: PC 연결 시 좌측 진동이 우측보다 과도하게 강해 전용 소프트웨어로 세부 강도 조절 필수\n높게 배치된 후면 백버튼: 기본 파지 시 백버튼이 다소 상단에 위치해 4개 동시 조작 시 적응 기간 및 파지법 변경 필요\n평범한 자이로 성능: 자이로 반응성은 무난하나 모션 가동 범위에 제약이 있어 전문 자이로 패드(블리츠, 모어패드 등) 대비 평이함"},{"slug":"zdlegend","name":"ZD Ultimate Legend (Black)","score":89,"thumb":"https://img.youtube.com/vi/nsQrvFaBBkA/hqdefault.jpg","stickMech":"모듈식","wPoll":"8000","wStickLat":"0.56","wBtnLat":"2.36","dPoll":"838.22","dStickLat":"13.1","dBtnLat":"8.07","bPoll":"210","bStickLat":"22","bBtnLat":"11","grades":{"stick":"S","btn":"S","dpad":"S","bumper":"B","trigger":"A","back":"B","durable":"D","grip":"S","gyro":"A","vibe":"A","inputlag":"A","price":"A"},"specs":{"stick":"모듈식","btn":"마이크로 스위치","trigger":"아날로그 / 디지털","dpad":"마이크로 스위치","bumper":"마이크로 스위치","back":"마이크로 스위치","backCount":"4개","extraBumper":"마이크로 스위치","gripVibe":"LRA","triggerVibe":"있음","tension":"모듈식","audio":"없음","app":"있음","dock":"있음","macro":"있음","hotSwap":"가능"},"pros":"모듈 교체형 스틱: 납땜 없이 스틱 교체가 가능한 모듈식 게임패드\n동급 유일 수준의 HD 진동 \u0026 트리거 진동: 경쟁작들이 여전히 회전식(로터리) 모터를 쓰는 반면 섬세한 HD 진동 탑재\n독보적인 마이크로 스위치 D-패드: 명확한 피드백과 오입력 없는 대각선 입력으로 격투 및 정밀 조작에서 최고 수준의 완성도 제공\n압도적인 추가 입력 버튼: 백 버튼 4개와 추가 숄더 범퍼 4개를 포함해 총 8개의 엑스트라 버튼 지원\n그립감 : 손에 착 감기는 상위급 그립감","cons":"내구성 : 아직 미완성적인 모듈식 (불량 발생 가능)\n300g에 달하는 묵직한 무게: 다기능 모듈 부품과 스위치가 집약되어 장시간 플레이 시 손목에 가해지는 피로감\n정발 부재 및 AS 진입장벽: 중국 직구 의존도가 높아 초기 불량이나 고장 발생 시 국내 사후 지원이 매우 취약함"},{"slug":"zdsuper8k","name":"ZD Super Legend Excellence 8K","score":89,"thumb":"https://img.youtube.com/vi/Qky5m1PNTZY/hqdefault.jpg","stickMech":"TMR","wPoll":"8000","wStickLat":"0.57","wBtnLat":"2.53","dPoll":"1000","dStickLat":"9.97","dBtnLat":"8.04","bPoll":"268","bStickLat":"12.6","bBtnLat":"7.29","grades":{"stick":"S","btn":"A","dpad":"S","bumper":"B","trigger":"A","back":"S","durable":"B","grip":"A","gyro":"C","vibe":"B","inputlag":"A","price":"S"},"specs":{"stick":"TMR","btn":"마이크로 스위치","trigger":"아날로그 / 디지털","dpad":"마이크로 스위치","bumper":"마이크로 스위치","back":"마이크로 스위치","backCount":"2개","extraBumper":"마이크로 스위치","gripVibe":"ERM","triggerVibe":"없음","tension":"없음","audio":"없음","app":"있음","dock":"있음","macro":"있음","hotSwap":"가능"},"pros":"세계 1위급 초저지연 스틱 인풋렉: 유선 0.43ms(평균 0.5ms 미만)를 기록하며 기계적 지연이 사실상 제로에 수렴하는 극한의 반응 속도\nJS13 Pro 기반 최상급 스틱 성능: 완벽한 원형 비대칭성과 97% 이상의 선형성, 8,000Hz 폴링레이트 완벽 구동\n명품급 십자키(D-패드): 마이크로 스위치 기반 다이아몬드 형태로 오입력 없는 완벽한 대각선 및 커맨드 입력 지원\n소프트웨어 튜닝을 통한 고해상도: 기본 300대 수준의 초기 세팅을 내부 스텝 수치 조정을 통해 2,000대 고해상도로 정상 복구 가능","cons":"실게임 진동 먹통(버그/불량 의심): 테스트 환경(PC 및 스위치)에서 그립 및 트리거 진동이 인게임 내 전혀 발동하지 않는 치명적 결함 노출\n미완성 소프트웨어의 높은 진입장벽: 중국어 병기와 UI 멈춤 버그가 빈번하며, 유저가 직접 수치를 만져야 해상도가 복구되는 등 극심한 튜닝 피로도 유발\n저가형 플라스틱 재질감: 모듈 및 스틱 캡 하부, 백버튼의 플라스틱 마감이 다소 조잡하여 장기적인 내구성 및 파손 우려 상존\n좌우 트리거 진동 모터 QC 편차: 진동 테스트 시 좌측 모터에서 플라스틱 부품이 심하게 부딪히는 불균형 소음 발생\n극도로 민감한 숄더 버튼: 마이크로 스위치가 지나치게 가볍게 눌려 손가락을 얹기만 해도 클릭되는 오입력 리스크 존재"},{"slug":"zdoexcellence","name":"ZD O+ Excellence","score":89,"thumb":"https://img.youtube.com/vi/fmEzvXMisdk/hqdefault.jpg","stickMech":"MODULAR","wPoll":"800","wStickLat":"9.94","wBtnLat":"9","dPoll":"250","dStickLat":"19.3","dBtnLat":"14.9","bPoll":"165","bStickLat":"40.8","bBtnLat":"25.6","grades":{"stick":"S","btn":"C","dpad":"S","bumper":"S","trigger":"A","back":"S","durable":"S","grip":"A","gyro":"C","vibe":"B","inputlag":"C","price":"S"},"specs":{"stick":"MODULAR","btn":"MODULAR","trigger":"아날로그 / 디지털","dpad":"마이크로 스위치","bumper":"마이크로 스위치","back":"마이크로 스위치","backCount":"4개","extraBumper":"마이크로 스위치","gripVibe":"ERM","triggerVibe":"있음","tension":"없음","audio":"있음","app":"있음","dock":"있음","macro":"있음","hotSwap":"가능"},"pros":"10만 원대 유일무이한 풀 모듈러 시스템: 도구 없이 스틱과 버튼 모듈을 맞바꿔 대칭형(PS) 및 비대칭형(Xbox) 레이아웃 즉시 전환 가능\n엘리트 패드 백패들 규격 호환: 엑스박스 엘리트 2의 서드파티 메탈 패들을 그대로 장착할 수 있는 후면 4구 백패들 및 상단 추가 범퍼 2구 지원\n방대한 스틱 모듈 선택지: 기본 홀이펙트 외 K-Silver TMR, 진풀 TMR, 알프스 가변저항 등 취향에 맞는 센서·장력 모듈 자가 교체 가능\n격투 게임 특화 마이크로 스위치 D-패드: 0.8mm 숏 스트로크와 전용 아날로그 스틱형 노브 등 다채로운 교체용 십자키 파츠 제공\n단품 수리 편의성: 스틱 쏠림이나 버튼 고장 시 컨트롤러 전체를 버릴 필요 없이 해당 모듈만 1만 원대에 저렴하게 교체 가능","cons":"TMR 센서 모듈 별도 구매: 기본 패키지에는 홀이펙트 스틱만 제공되어, 최상위 정밀도를 얻으려면 K-Silver TMR 모듈을 추가 지출해야 함\n스틱 해상도 및 폴링레이트 편차: 1,000Hz 표기 대비 실측 700~850Hz 수준에 머물며, 스틱 해상도가 255에 묶여 정밀 에이밍 시 평이함\nPC 전용 소프트웨어 미제공: 매핑, 매크로, 세부 데드존 조절을 위해 모바일 전용 앱에만 의존해야 하는 조작 번거로움\n볼록한 기계식 버튼의 피로감: 액션 버튼이 하우징 위로 다소 높게 돌출되어 있어 110gf 키압 대비 장시간 플레이 시 엄지손가락 피로 누적\n누적 추가 지출 비용: 본체(약 10만 원) 외에 충전독(약 2만 원), TMR 모듈, 교체용 커버 등을 더할 경우 총비용이 15만 원 이상으로 상승"},{"slug":"razer-wolverine-v4-pro","name":"Razer Wolverine V4 Pro","score":88,"thumb":"https://img.youtube.com/vi/jHnMD0OsSFc/hqdefault.jpg","stickMech":"CAPACITIVE","wPoll":"8000","wStickLat":"0.41","wBtnLat":"1.23","dPoll":"8000","dStickLat":"1.15","dBtnLat":"1.76","bPoll":"","bStickLat":"","bBtnLat":"","grades":{"stick":"S","btn":"A","dpad":"A","bumper":"C","trigger":"A","back":"S","durable":"S","grip":"A","gyro":"-","vibe":"A","inputlag":"S","price":"F"},"specs":{"stick":"CAPACITIVE","btn":"마이크로 스위치","trigger":"아날로그 / 디지털","dpad":"마이크로 스위치","bumper":"택타일","back":"마이크로 스위치","backCount":"4개","extraBumper":"있음","gripVibe":"ERM","triggerVibe":"있음","tension":"없음","audio":"있음","app":"있음","dock":"없음","macro":"없음","hotSwap":"불가능"},"pros":"유무선 0.4~1.1ms대 경이로운 초저지연: 8K 보드 탑재로 유선 스틱 0.41ms, 무선 동글 1.15ms(버튼 1.76ms)의 프로급 e스포츠 스피드 달성\n2,500 해상도 정전식 스틱 \u0026 고성능 ADC: 14,000~15,000 데이터 포인트와 균형 잡힌 원형성으로 FPS 조준 정밀도 극대화\n키압을 낮춘 메카-택타일 액션 버튼: 기존 174gf에서 145gf로 클릭 압력을 경감해 쫀득한 손맛은 유지하면서 장시간 손가락 피로 방지\n로터리 최상급 진동 \u0026 임펄스 트리거: 레이싱과 스토리 게임 몰입감을 극대화하는 묵직한 햅틱과 엑스박스 인풋 연동 트리거 진동 지원\n마그네틱 탈부착 4구 백패들 \u0026 추가 범퍼: 취향에 따라 백패들 파츠 교체 및 제거가 자유로우며 총 6개의 확장 버튼 제공\n성능과 손맛을 겸비한 완성형 폼팩터: 진동이 빠진 V3 8K와 달리 경쟁전 스피드와 콘솔 햅틱 경험을 단일 패드에 통합","cons":"높은 가격 진입장벽: 성능과 마감은 최상급이나 레이저 플래그십 특유의 고가 포지셔닝으로 가성비 관점에서는 부담 존재\n물리 스틱 장력 조절 링 미지원: 동급 하이엔드 경쟁작들이 기본 탑재하는 스틱 텐션 조절 노브가 빠져 장력 커스텀 불가\n매크로 부재 및 트리거 진동 모드 제약: 엑스박스 라이선스 정책상 매크로가 불가하며, 트리거 진동은 엑스박스 인풋 모드에서만 작동\n305g의 묵직한 무게와 늘어난 트리거 저항: 진동 모터 탑재로 무게가 증가했으며, V3 8K 대비 트리거 입력 저항감이 다소 강해짐\n레이저 시냅스 소프트웨어 의존: 컨트롤러 전용 경량 앱이 아닌 통합 주변기기 프로그램(Synapse)을 거쳐야 하는 번거로움"},{"slug":"xenopro","name":"Leadjoy Xeno Pro","score":88,"thumb":"https://img.youtube.com/vi/3OPe9oNMsd4/hqdefault.jpg","stickMech":"TMR","wPoll":"1000","wStickLat":"2.26","wBtnLat":"2.44","dPoll":"1000","dStickLat":"6.79","dBtnLat":"6.01","bPoll":"125","bStickLat":"8.08","bBtnLat":"8.05","grades":{"stick":"B","btn":"S","dpad":"B","bumper":"B","trigger":"A","back":"B","durable":"A","grip":"A","gyro":"S","vibe":"B","inputlag":"A","price":"S"},"specs":{"stick":"TMR","btn":"마이크로 스위치","trigger":"아날로그 / 디지털","dpad":"마이크로 스위치","bumper":"마이크로 스위치","back":"마이크로 스위치","backCount":"4개","extraBumper":"없음","gripVibe":"ERM","triggerVibe":"있음","tension":"있음","audio":"없음","app":"있음","dock":"있음","macro":"있음","hotSwap":"가능"},"pros":"5만 원대 트리거 진동 탑재: 레이싱 게임 등에서 몰입감을 높여주는 임펄스 트리거 기능을 파괴적인 가격대에 구현\n마이크로 스위치 업그레이드: 숄더 범퍼와 D-패드를 기계식 스위치로 교체해 경쾌하고 빠른 클릭 반응 확보\n퍼스트 파티급 자이로 센서: 서드파티 최고 수준의 자이로 반응 속도와 민감도를 제공해 스위치 모션 에이밍에 최적화\n단계별 텐션 조절 링 \u0026 스틱 개선: 수치 확인이 가능한 견고한 장력 링 추가 및 전작의 고질병이던 스틱 튕김(스냅백) 현상 대폭 완화","cons":"제한적인 장력 조절 범위: 30~100gf 범위를 지원하는 타사 패드와 달리 50~90gf로 최소 장력이 다소 묵직하게 세팅됨\n정체된 스틱 해상도 및 선형성: 해상도가 약 730 수준(10~11비트)에 머물며, 최상위 TMR(Js13 Pro 등) 센서 대비 조준 정확도에서 2% 부족\n로터리 모터 기반 그립 진동: 햅틱이 아닌 구형 편심 회전(ERM) 모터를 미세하게 튜닝한 방식이라 고급스러운 진동 질감에는 한계\nD-패드 반발력(피드백)의 아쉬움: 마이크로 스위치 특유의 오입력 방지는 개선되었으나 튀어나오는 클릭 피드백이 다소 약함"},{"slug":"g7pro8k","name":"Gamesir G7 PRO 8K","score":88,"thumb":"https://img.youtube.com/vi/o1ExlNwUieE/hqdefault.jpg","stickMech":"TMR","wPoll":"8000","wStickLat":"0.69","wBtnLat":"1.38","dPoll":"8000","dStickLat":"3.56","dBtnLat":"3.47","bPoll":"798","bStickLat":"3.45","bBtnLat":"3.58","grades":{"stick":"S","btn":"A","dpad":"C","bumper":"B","trigger":"A","back":"B","durable":"A","grip":"A","gyro":"B","vibe":"B","inputlag":"S","price":"S"},"specs":{"stick":"TMR","btn":"마이크로 스위치","trigger":"아날로그 / 디지털","dpad":"마이크로 스위치","bumper":"마이크로 스위치","back":"택타일","backCount":"2개","extraBumper":"마이크로 스위치","gripVibe":"ERM","triggerVibe":"없음","tension":"없음","audio":"있음","app":"있음","dock":"있음","macro":"있음","hotSwap":"가능"},"pros":"8K 답게 빠른 반응속도를 지닌 패드","cons":"조금 강한 스틱 장력"},{"slug":"vader5pro","name":"Flydigi Vader 5 Pro","score":88,"thumb":"https://img.youtube.com/vi/rsTf8z-Rc-4/hqdefault.jpg","stickMech":"HALL","wPoll":"1000","wStickLat":"2.38","wBtnLat":"3.04","dPoll":"1000","dStickLat":"3.22","dBtnLat":"3.98","bPoll":"115","bStickLat":"21.1","bBtnLat":"19.8","grades":{"stick":"A","btn":"A","dpad":"A","bumper":"A","trigger":"A","back":"A","durable":"B","grip":"A","gyro":"B","vibe":"B","inputlag":"S","price":"B"},"specs":{"stick":"HALL","btn":"마이크로 스위치","trigger":"택타일","dpad":"택타일","bumper":"택타일","back":"택타일","backCount":"4개","extraBumper":"택타일","gripVibe":"ERM","triggerVibe":"있음","tension":"있음","audio":"없음","app":"있음","dock":"있음","macro":"있음","hotSwap":"가능"},"pros":"총 8개의 압도적인 추가 버튼: 전면 C/Z 버튼, 상단 추가 숄더 2개, 후면 4구 백패들을 탑재\n장력 조절: 40~100gf 구간을 부드럽게 조절 가능한 텐션 노브 탑재\n스페이스 스테이션 소프트웨어 생태계: 직관적인 PC 전용 앱을 통해 8개 추가 키 매핑, 스틱 데드존, 트리거 진동 커스텀 완벽 지원\n블랙 \u0026 골드 프리미엄 하우징: 아펙스급 고무 그립 마감과 골드 펄 포인트, 290g의 묵직하고 안정적인 밸런스","cons":"백패들 파손 이슈: 후면 패들 구조의 내구도 취약점이 보고되어 강한 클릭 시 크랙 및 파손 위험 존재\nTMR 센서 및 광축 스위치 미탑재: 최신 패드들이 TMR 및 옵티컬 스위치로 전환하는 추세 속에서 기존 홀이펙트와 마이크로 스위치 고수\n스위치 편의 기능 부재: 스위치 2 깨우기 및 HD 리니어 진동을 미지원하며, 진동 모터가 일반 비대칭 로터리(ERM) 방식에 머무름\n평범한 6축 자이로 센서: 모션 에이밍 시 딜레이는 적으나 가동 범위와 감도가 평이하여 전문 자이로 패드(블리츠 등) 대비 체감 성능 부족"},{"slug":"rainbow3","name":"Mojhon Rainbow 3","score":88,"thumb":"https://img.youtube.com/vi/g2hw2OnPaD0/hqdefault.jpg","stickMech":"CAPACITIVE","wPoll":"2000","wStickLat":"4.08","wBtnLat":"2.95","dPoll":"2000","dStickLat":"5.27","dBtnLat":"3.83","bPoll":"115","bStickLat":"14.1","bBtnLat":"17.2","grades":{"stick":"S","btn":"C","dpad":"-","bumper":"S","trigger":"A","back":"S","durable":"B","grip":"A","gyro":"S","vibe":"B","inputlag":"A","price":"B"},"specs":{"stick":"CAPACITIVE","btn":"마이크로 스위치","trigger":"아날로그 / 디지털","dpad":"마이크로 스위치","bumper":"마이크로 스위치","back":"마이크로 스위치","backCount":"2개","extraBumper":"마이크로 스위치","gripVibe":"ERM","triggerVibe":"없음","tension":"없음","audio":"있음","app":"있음","dock":"있음","macro":"있음","hotSwap":"가능"},"pros":"2,000Hz 초고속 폴링레이트 \u0026 초저지연: 유선 스틱 3.78ms, 액션 버튼 2.8ms로 블리츠 2를 능가하는 S급 입력 반응 속도\n정전식 스틱 기반 2,800대 해상도: 화웨이 니어링크 칩셋과 정전식 센서를 결합해 2,800대 고해상도 및 6,800개 이상의 정밀 데이터 포인트 확보\n서드파티 최정상급 자이로 \u0026 듀얼센스 엣지 모드: PC 유선 직결 시 듀얼센스 엣지로 인식되어 스팀 인풋 자이로 에이밍 완벽 연동\n화려한 14구역 커스텀 RGB LED: 전면 14개 LED의 색상 및 애니메이션을 소프트웨어로 세밀하게 튜닝 가능 (원터치 OFF 지원)","cons":"다소 불안정안 액션 버튼 키압 : 실리콘 완충 돔이 결합된 마이크로 스위치 구조로 인해 오입력은 적으나 장시간 조작 시 손가락 피로 누적\n회색 플라스틱 파츠의 마감 아쉬움: D-패드, 액션 버튼, 숄더 범퍼 등에 사용된 회색 부품의 재질감이 10만 원대 플래그십 대비 다소 저렴함\n파이팅 게임에 부적합한 D-패드: 4방향 및 8방향 교체형 십자키 모두 끝부분이 뾰족하고 대각선 오입력이 발생해 격투 커맨드 조작 한계\nHD 햅틱/리니어 진동 미지원: 햅틱이나 HD 진동이 아닌 일반 편심 회전(ERM) 듀얼 로터리 모터에 머물러 진동 섬세함 부족"},{"slug":"beitong-kunpeng-70","name":"Beitong Kunpeng 70","score":88,"thumb":"https://img.youtube.com/vi/TR0Gt4PqcSk/hqdefault.jpg","stickMech":"CAPACITIVE","wPoll":"2000","wStickLat":"12.4","wBtnLat":"1.55","dPoll":"2000","dStickLat":"14.9","dBtnLat":"4.43","bPoll":"250","bStickLat":"17.2","bBtnLat":"11.9","grades":{"stick":"S","btn":"S","dpad":"A","bumper":"A","trigger":"S","back":"B","durable":"A","grip":"A","gyro":"C","vibe":"A","inputlag":"B","price":"B"},"specs":{"stick":"CAPACITIVE","btn":"마이크로 스위치","trigger":"아날로그 / 디지털","dpad":"택타일","bumper":"택타일","back":"택타일","backCount":"4개","extraBumper":"마이크로 스위치","gripVibe":"ERM","triggerVibe":"어댑티브","tension":"있음","audio":"없음","app":"있음","dock":"있음","macro":"있음","hotSwap":"가능"},"pros":"1.5ms 초고속 옵티컬(광축) 액션 버튼: 60gf 초경량 키압과 광축 스위치를 결합해 유선 1.5ms, 동글 4.43ms의 압도적인 버튼 반응 속도 달성\n정전식 센서 기반 4,000대 고해상도 스틱: 3,600~4,000대의 방대한 해상도와 0.1% 서클 에러로 초정밀 에이밍 궤적 구현\n물리 장력 조절 \u0026 각도 가변형 4구 백버튼: 30~100gf 스틱 텐션 노브 탑재 및 하단 백버튼의 각도를 사용자 손가락 길이에 맞게 조절 가능\n어댑티브 트리거 \u0026 숏 스트로크 락: 레이싱/슈팅 피드백을 전달하는 트리거 진동과 기계식 클릭 락(헤어 트리거) 동시 지원\n온게임 HUD AI 어시스턴트 \u0026 마우스 모드: 소프트웨어 창을 띄울 필요 없이 인게임 오버레이로 즉각 세팅 변경 가능 및 마우스 포인터 제어 지원\n레트로 피드백 텍타일 D-패드: 두터운 실리콘 레이어를 덧대어 2000년대 피쳐폰 키패드를 연상시키는 명확하고 쫀득한 십자키 손맛","cons":"스틱 인풋렉의 아쉬움(12~14ms): 버튼 인풋렉(1.5ms) 대비 스틱 지연율이 12.42ms(동글 14.86ms)로 측정되어 초저지연을 요하는 프로급 FPS에는 평이함\n324g의 묵직한 하우징 중량: 모터와 부품 집약으로 인해 300g을 훌쩍 넘겨 장시간 플레이 시 손목 피로 누적 가능성\n최대 장력 시 L3/R3 클릭 간섭: 스틱 텐션을 최대로 조일 경우 아날로그 스틱 수직 클릭 압력이 과도하게 뻑뻑해지는 구조적 한계\n스위치 2 깨우기 미지원: 닌텐도 스위치 플랫폼 연결은 지원하나 콘솔 원격 웨이크업 기능 누락\n글로벌 소프트웨어 최적화 부족: 초기 전용 PC 앱이 중국어 위주로 구성되어 접근성이 낮음"},{"slug":"apex5","name":"Flydigi Apex 5","score":88,"thumb":"https://img.youtube.com/vi/9sJJK5WX8KI/hqdefault.jpg","stickMech":"HALL","wPoll":"1000","wStickLat":"2.82","wBtnLat":"3.01","dPoll":"1000","dStickLat":"5.54","dBtnLat":"4.9","bPoll":"100","bStickLat":"23","bBtnLat":"22.3","grades":{"stick":"A","btn":"A","dpad":"A","bumper":"A","trigger":"S","back":"A","durable":"B","grip":"B","gyro":"C","vibe":"S","inputlag":"S","price":"B"},"specs":{"stick":"HALL","btn":"마이크로 스위치","trigger":"아날로그","dpad":"택타일","bumper":"택타일","back":"택타일","backCount":"4개","extraBumper":"택타일","gripVibe":"ERM","triggerVibe":"어댑티브","tension":"있음","audio":"없음","app":"있음","dock":"있음","macro":"있음","hotSwap":"가능"},"pros":"3ms대 초저지연 유무선 인풋렉: 전작의 지연율을 완전히 갈아엎고 유선 및 무선 동글 모두 3ms(버튼 4ms)의 최정상급 반응 속도 달성\n총 6개의 확장 버튼 \u0026 엘리트형 탈착 백패들: 상단 추가 숄더 2개와 탈부착 가능한 하단 백패들 4구를 배치해 조작 편의성 및 그립감 극대화\n독보적인 포스 피드백(어댑티브) 트리거: 실시간 가변 저항과 게임별 맞춤 진동을 제공하는 서드파티 최상위 트리거 햅틱 시스템\n내장 툴 기반 30~100gf 물리 장력 조절: 전면 플레이트 내부의 자석 결합식 조절 툴을 사용해 스틱 장력을 정밀하게 커스텀 가능\nRGB \u0026 디스플레이 충전독 지원: GIF 애니메이션 및 배터리 잔량 표시가 가능한 스마트 스크린과 USB 허브 기능을 겸비한 전용 거치독 제공\n프리미엄 하우징 빌드 퀄리티: 묵직한 고무 그립과 324g의 안정적인 무게 중심, 고급 마감재를 통한 듬직한 조작 안정감","cons":"물리 하드웨어 트리거 락 미지원: 기계식 마이크로 스위치 단축 락이 없어 FPS 플레이 시 소프트웨어 가상 헤어 트리거에만 의존해야 함\nTMR 센서 미탑재 및 해상도 하향: TMR 대신 구형 홀이펙트 스틱을 고수했으며, 12비트 환경에서도 실측 해상도가 약 580 수준에 머무름\n스틱 튕김(디바운스/스냅백) 현상 잔존: 중앙 복귀 시 반대 방향으로 미세하게 튕기는 현상이 소프트웨어 보정 후에도 일부 발생 (레이싱 감속 시 주의)\n2,000Hz 폴링레이트 미지원: 우콩 에디션 등 한정판과 달리 기본 1,000Hz 폴링레이트에 고정\n높은 가격 진입장벽: 본체와 전용 충전독(약 6만 원 상당)을 함께 구성할 경우 20만 원 안팎에 달해 가성비 관점에서의 부담 존재"},{"slug":"blitz2tmr","name":"Mojhon Blitz 2 TMR","score":88,"thumb":"https://img.youtube.com/vi/9i7XyuP_AsQ/hqdefault.jpg","stickMech":"TMR","wPoll":"2000","wStickLat":"2.68","wBtnLat":"5.23","dPoll":"2000","dStickLat":"4.35","dBtnLat":"6.88","bPoll":"125","bStickLat":"16.6","bBtnLat":"15","grades":{"stick":"A","btn":"S","dpad":"B","bumper":"S","trigger":"S","back":"A","durable":"S","grip":"C","gyro":"S","vibe":"B","inputlag":"A","price":"D"},"specs":{"stick":"TMR","btn":"마이크로 스위치","trigger":"디지털","dpad":"택타일","bumper":"마이크로 스위치","back":"마이크로 스위치","backCount":"2개","extraBumper":"마이크로 스위치","gripVibe":"ERM","triggerVibe":"없음","tension":"없음","audio":"없음","app":"있음","dock":"있음","macro":"있음","hotSwap":"가능"},"pros":"극상의 기계식 고정 디지털 트리거: 쫀득한 마우스 클릭감과 반발력을 갖춘 숏 트리거로 FPS 격발 및 연타 피로도 최소화\n마우스 클릭 규격의 전면 스위치: 액션 버튼, 범퍼, 백버튼 전반에 균일하고 빠른 피드백의 마이크로 스위치 적용","cons":"아날로그 트리거 미지원 (레이싱 불가): 기계식 숏 트리거 고정 설계로 가변 스트로크가 불가능해 레이싱 게임용으로 부적합\n호불호 갈리는 11자형 그립감: 엑스박스 쉘에 익숙한 유저에게는 손목 파지 시 일정 수준의 적응(러닝 커브) 필요"},{"slug":"gamesir-tegenaria-pro","name":"Gamesir Tegenaria Pro","score":87,"thumb":"https://img.youtube.com/vi/IOsu6QTlahs/hqdefault.jpg","stickMech":"TMR","wPoll":"2000","wStickLat":"2.42","wBtnLat":"1.1","dPoll":"2000","dStickLat":"3.75","dBtnLat":"2.49","bPoll":"784","bStickLat":"9.23","bBtnLat":"8.89","grades":{"stick":"S","btn":"A","dpad":"B","bumper":"B","trigger":"B","back":"B","durable":"A","grip":"B","gyro":"A","vibe":"B","inputlag":"S","price":"A"},"specs":{"stick":"TMR","btn":"멤브레인","trigger":"아날로그 / 디지털","dpad":"멤브레인","bumper":"마이크로 스위치","back":"택타일","backCount":"2개","extraBumper":"없음","gripVibe":"ERM","triggerVibe":"없음","tension":"없음","audio":"없음","app":"있음","dock":"없음","macro":"있음","hotSwap":"가능"},"pros":"JS13 Pro TMR 스틱 \u0026 2,000대 고해상도: 6,000 데이터 포인트와 0.003~0.004 스텝 해상도, 정교한 선형성으로 정밀한 FPS 에이밍 지원\n유무선 1~3ms대 S티어 초저지연: 2,000Hz 폴링레이트 기반 유선 버튼 1.10ms(스틱 2.4ms), 무선 동글 버튼 2.49ms(스틱 3.75ms)의 쾌적한 스피드 확보\n마이크로 스위치 트리거 락 \u0026 222g 초경량 바디: 즉각적인 클릭감의 물리 숏 트리거 스탑과 가벼운 무게로 장시간 교전 시 피로도 최소화\nFPS 연사에 최적화된 진동 튜닝: ERM 로터리 모터임에도 총기 발사 시 묵직하고 짧게 끊어지는 타이트한 햅틱 구현\n탈부착 D-패드 커버 \u0026 긴 2구 백버튼: 동봉된 십자키 커버 장착 시 회전 조작감이 대폭 향상되며, 중지와 약지 모두 걸리는 긴 백버튼 채택","cons":"레이싱 게임에 부적합한 짧은 트리거 스트로크: 트리거 이동 거리가 매우 짧고 입력 곡선이 가팔라 정밀한 가속·감속 제어 불가\n손이 작은 유저에게 부담스러운 와이드 그립: 상단이 평평하고 좌우 폭이 넓은 대칭형 설계로 인해 스틱 및 숄더 버튼 도달 거리가 다소 김\n상단 추가 숄더 버튼 미지원: 경쟁 모델(세이버 플러스 등)과 달리 후면 백버튼 2구만 제공하여 확장 키 구성 제한적\nD-패드 조작 시 미세한 찌걱거림: 멤브레인 십자키 구조상 눌렀다 뗄 때 약간의 마찰음이 발생하며 기본 상태에서는 회전 걸림 존재\n고음역대 진동 밀도 저하 \u0026 스위치 자이로 지터: 약한 진동 구간에서 질감이 다소 느슨해지며, 스위치 모션 자이로 사용 시 미세한 떨림 잔존"},{"slug":"machenikef1","name":"Machenike F1 (Black)","score":87,"thumb":"https://img.youtube.com/vi/bE39qVpnr3Y/hqdefault.jpg","stickMech":"TMR","wPoll":"8000","wStickLat":"3.22","wBtnLat":"1.79","dPoll":"8000","dStickLat":"2.19","dBtnLat":"1.23","bPoll":"","bStickLat":"","bBtnLat":"","grades":{"stick":"S","btn":"B","dpad":"D","bumper":"S","trigger":"B","back":"A","durable":"B","grip":"A","gyro":"B","vibe":"S","inputlag":"S","price":"B"},"specs":{"stick":"TMR","btn":"마이크로 스위치","trigger":"디지털","dpad":"마이크로 스위치","bumper":"마이크로 스위치","back":"마이크로 스위치","backCount":"2개","extraBumper":"있음","gripVibe":"LRA","triggerVibe":"없음","tension":"없음","audio":"없음","app":"있음","dock":"출시 전","macro":"있음","hotSwap":"가능"},"pros":"PC 환경 독보적 3D 믹스 진동: HD 리니어 햅틱과 묵직한 로터리 모터를 결합한 믹스 모드로 압도적인 손맛과 입체적 질감 제공\nJS13 Pro+ TMR 센서 탑재: 최고 수준의 수평 선형성과 비대칭 오차 없는 정밀 조준 지원 (스틱 이탈 내구성 개선)\n스위치 핫스왑(Hot-swap) 지원: 액션 버튼의 마이크로 스위치를 취향에 맞게 분리·교체 가능한 독창적 커스텀 기믹\n3단계 압력 조절 디지털 트리거: 클릭 압력을 130~165gf 3단계로 조절 가능해 FPS 반응속도 극대화\n명품급 프리미엄 외관 마감: 변색 걱정 없는 블랙 컬러 및 플라스틱 특유의 저가형 느낌을 배제한 고급 TPU 코팅 적용","cons":"스틱 장력 조절 링 제거: 텐션 조절 링처럼 보이는 외관 링이 존재하나 실제 회전하지 않는 고정형으로 다운그레이드\n정체된 스틱 해상도: 상위급 TMR 센서 교체에도 불구하고 내부 해상도는 전작과 동일한 1,000 수준(11비트)에 머무름\n손이 작은 유저에게 불리한 쉘 크기: 묵직하고 큼직한 쉘 규격으로 인해 D-패드와 액션 버튼 간 엄지 이동 반경이 넓음\n평범한 자이로 및 스피커 완성도: 스위치 연결 시 자이로 반응성에 미세한 딜레이가 있으며 보이스 코일 스피커 음질의 한계 노출\n비싼 초기 직구 진입장벽: 국내 정식 발매 전 프리미엄이 붙어 직구 시 18만 원대에 육박하는 높은 가격대 형성"},{"slug":"kunpeng20e","name":"Beitong Kunpeng 20E","score":86,"thumb":"https://img.youtube.com/vi/bcRW61UqNxI/hqdefault.jpg","stickMech":"TMR","wPoll":"1000","wStickLat":"2.01","wBtnLat":"2.5","dPoll":"1000","dStickLat":"6.86","dBtnLat":"7.86","bPoll":"125","bStickLat":"7.84","bBtnLat":"12.19","grades":{"stick":"A","btn":"A","dpad":"B","bumper":"A","trigger":"B","back":"A","durable":"A","grip":"A","gyro":"C","vibe":"C","inputlag":"A","price":"S"},"specs":{"stick":"TMR","btn":"마이크로 스위치","trigger":"아날로그 / 디지털","dpad":"택타일","bumper":"택타일","back":"택타일","backCount":"2개","extraBumper":"마이크로 스위치","gripVibe":"ERM","triggerVibe":"있음","tension":"있음","audio":"없음","app":"있음","dock":"있음","macro":"있음","hotSwap":"가능"},"pros":"동급 파괴급 스틱 해상도: 3,800대에 달하는 스틱 해상도와 13비트 지원으로 정밀한 에이밍 데이터 포인트 제공\n초저지연 인풋렉: 유선 2ms 초반대, 블루투스 환경에서도 8.1ms대를 유지하는 S티어 반응 속도\n상위급 하드웨어 구성: 40~100gf 장력 조절 링, 마이크로 스위치 트리거 락, 추가 숄더 범퍼 기본 탑재\n가벼운 무게와 내부 갈림 방지: 228g의 가벼운 무게로 손목 부담을 줄이고 내부 링 구조로 부드러운 스틱 회전감 제공\n트리거 진동(임펄스) 지원: 5만 원대 가격대에서 블루투스 연결을 통한 임펄스 트리거 기능 호환","cons":"그립 모터의 심한 좌우 비대칭: 왼쪽 모터는 묵직하나 오른쪽 진동이 지나치게 약해 전용 소프트웨어로 강도 밸런스 수동 튜닝 필수\n스틱 선형성 및 조준 정밀도 한계: 압도적인 해상도 대비 스틱의 직선 추종성(선형성)은 다소 떨어져 탑티어(JS13 Pro 등) 센서 대비 아쉬움 존재\n스틱 캡 일체형 구조: 제노프로 등 경쟁작과 달리 썸스틱 캡 분리 교체가 불가능해 별도 커버 장착 필요\n평범한 자이로 성능: 자이로 센서 반응성과 감도가 다소 제한적이라 자이로 전용 게임 플레이에는 부적합\n직구 중심의 소프트웨어 편의성: 현재 전용 소프트웨어가 중국어 위주이며 글로벌 언어 지원 미흡"},{"slug":"tarantula8k","name":"Gamesir Tarantula 8K","score":86,"thumb":"https://img.youtube.com/vi/UUV2sUiAfp0/hqdefault.jpg","stickMech":"TMR","wPoll":"8000","wStickLat":"0.49","wBtnLat":"1.04","dPoll":"","dStickLat":"","dBtnLat":"","bPoll":"","bStickLat":"","bBtnLat":"","grades":{"stick":"S","btn":"A","dpad":"A","bumper":"B","trigger":"B","back":"C","durable":"B","grip":"B","gyro":"-","vibe":"-","inputlag":"S","price":"A"},"specs":{"stick":"TMR","btn":"마이크로 스위치","trigger":"아날로그 / 디지털","dpad":"마이크로 스위치","bumper":"택타일","back":"택타일","backCount":"2개","extraBumper":"마이크로 스위치","gripVibe":"없음","triggerVibe":"없음","tension":"없음","audio":"있음","app":"있음","dock":"없음","macro":"있음","hotSwap":"불가능"},"pros":"0.5ms대 극한의 초저지연: 8,000Hz 폴링레이트 기반 스틱 0.59ms, 버튼 1.49ms로 e스포츠 최상위급 입력 속도 구현\nJS13 계열 TMR 정밀 스틱: 로우(Raw) 인풋 기준 완벽에 가까운 비대칭 원형성(선형성 93% 이상)과 2,000대 해상도 제공\n182g 초경량 설계: 내부 모터 배제로 장시간 경쟁전 플레이 시 손목 피로도 제로에 수렴\n완벽에 가까운 D-패드 조작감: 기계식 스위치 위에 전도성 레이어를 얹어 멤브레인의 부드러움과 택타일의 명확한 피드백을 동시 구현 (오입력 제로)\n방대한 조작 버튼: 전면 C1~C4 매핑 키, 후면 백버튼, 상단 추가 범퍼를 포함해 총 11개의 넉넉한 버튼 확장성","cons":"진동 기능 전면 제거: 그립 진동 및 임펄스 트리거 모터가 일절 탑재되지 않아 몰입형 싱글 패키지 게임에 부적합\n유선 전용 및 플랫폼 한계: 2.4GHz 무선 동글, 블루투스, 콘솔(스위치/Xbox) 연결을 미지원하는 순수 PC 유선 전용 패드\n노이즈가 심한 내장 오디오 잭: 3.5mm 이어폰 단자 연결 시 심한 화이트 노이즈와 과도한 프리앰프 볼륨 튜닝 결함 노출\n호불호 갈리는 백버튼 클릭감: 후면 백버튼이 헐렁한 느낌의 텍타일 스위치로 마감되어 조작 반발력이 다소 밋밋함\n스펙 대비 애매한 가격대: 진동과 무선이 빠졌음에도 초기 직구 기준 8만 원대(정가 10만 원대)에 형성되어 가성비 측면의 아쉬움 존재"},{"slug":"g7pro","name":"Gamesir G7 Pro","score":86,"thumb":"https://img.youtube.com/vi/27szdt3fRXY/hqdefault.jpg","stickMech":"TMR","wPoll":"1000","wStickLat":"2.7","wBtnLat":"2.43","dPoll":"1000","dStickLat":"15","dBtnLat":"5.69","bPoll":"400","bStickLat":"5.82","bBtnLat":"5.37","grades":{"stick":"A","btn":"A","dpad":"D","bumper":"B","trigger":"A","back":"B","durable":"A","grip":"S","gyro":"-","vibe":"B","inputlag":"S","price":"A"},"specs":{"stick":"TMR","btn":"마이크로 스위치","trigger":"아날로그 / 디지털","dpad":"마이크로 스위치","bumper":"마이크로 스위치","back":"택타일","backCount":"2개","extraBumper":"마이크로 스위치","gripVibe":"ERM","triggerVibe":"있음","tension":"없음","audio":"있음","app":"있음","dock":"있음","macro":"없음","hotSwap":"불가능"},"pros":"TMR 센서 기반 3,000대 고해상도 스틱: 쏠림 없는 TMR 센서와 실측 2,750~3,230대 해상도, 0% 서클 에러의 극상 부드러움 확보\n옵티컬(광축) 마이크로 액션 버튼: 115gf 키압과 극도로 짧은 스트로크를 갖춘 광축 스위치로 더블 클릭 방지 및 빠른 연타 지원\n4모터 입체 임펄스(트리거) 진동: 그립과 트리거 진동 모터를 소프트웨어로 연동해 레이싱/슈팅 시 뛰어난 몰입감 전달","cons":"엑스박스 유선 전용 연결: 공식 라이선스 규격상 PC/모바일은 무선 동글이 지원되나 엑스박스 콘솔은 유선 케이블 연결 강제\n매크로 및 터보 기능 미지원: 엑스박스 라이선스 보안 규정으로 인해 전용 소프트웨어 내 매크로/터보 세팅 불가\n트리거 진동 시 500Hz 강제 다운: 임펄스 트리거 모터 구동 시 1,000Hz 폴링레이트가 500Hz로 자동 하향\n후면 백버튼 2구 제한 및 밋밋한 텍타일감: 상단 추가 숄더(M1/M2)를 포함해도 총 확장 키가 4개에 불과하며, 백버튼의 튀어나오는 클릭 피드백이 다소 둔탁함\nD패드 실수 입력 : 마이크로 스위치와 돔 사이 실리콘 부족으로 더블클릭 발생\n닌텐도 스위치 플랫폼 미지원: PC, 모바일, 엑스박스만 지원하며 닌텐도 스위치 호환 불가"},{"slug":"scuf-nemesis-pro-8k","name":"Scuf Nemesis Pro 8K","score":85,"thumb":"https://img.youtube.com/vi/pXZ3q2bwmo4/hqdefault.jpg","stickMech":"TMR","wPoll":"8000","wStickLat":"0.32","wBtnLat":"0.73","dPoll":"4000","dStickLat":"0.88","dBtnLat":"1.02","bPoll":"","bStickLat":"","bBtnLat":"","grades":{"stick":"A","btn":"S","dpad":"B","bumper":"B","trigger":"B","back":"C","durable":"A","grip":"A","gyro":"-","vibe":"-","inputlag":"S","price":"C"},"specs":{"stick":"TMR","btn":"마이크로 스위치","trigger":"아날로그","dpad":"택타일","bumper":"마이크로 스위치","back":"택타일","backCount":"4개","extraBumper":"없음","gripVibe":"없음","triggerVibe":"없음","tension":"없음","audio":"없음","app":"있음","dock":"없음","macro":"없음","hotSwap":"불가능"},"pros":"0.32~0.37ms 현존 세계 1위 초저지연 인풋렉: 8,000Hz 폴링레이트 기반으로 스틱 0.32~0.37ms, 액션 버튼 0.74ms대의 경이로운 프로급 반응 속도 달성\n경쾌한 복원력의 110gf 마이크로 스위치 ABXY: 입력 후 버튼이 튀어 오르는 반발 속도가 매우 빨라 연타 시 씹힘 없는 마우스 클릭형 손맛 제공\nHallpi TMR 스틱 \u0026 안정적인 원형 선형성: 1,100~1,200대 해상도와 27,000 데이터 포인트를 확보해 축구(FC/피파) 및 경쟁전 정밀 조작에 최적화\n마그네틱 커스텀 파츠 (페이스플레이트·십자키·백버튼): 취향에 따라 전면 플레이트와 D-패드 교체, 후면 4구 백패들의 2구 축소 또는 제거 가능\n경량화된 210g 유선 옵션 및 국내 정발 접근성: 무선(235~240g)과 동일한 8K 스펙을 갖춘 210g 초경량 유선 버전 선택 가능 및 공식 정발로 AS·할인 혜택 용이","cons":"진동 모터 전면 삭제: 경쟁전 경량화를 위해 럼블 및 트리거 진동을 완전히 배제하여 레이싱·스토리 게임 몰입감 저하\nPC 전용 단일 플랫폼 \u0026 자이로·매크로 미지원: 블루투스 및 스위치 연결 불가, 모션 자이로 센서 부재, 소프트웨어 내 매크로 설정 차단\n비대칭 하우징에 다소 어색한 4구 백버튼 동선: 대칭형 오메가와 달리 안쪽 패들을 누를 때 손가락 이동 동선이 다소 불편함\n상단 추가 숄더 버튼 부재 \u0026 작은 D-패드 크기: 상단 엑스트라 범퍼가 없으며 자석식 십자키 면적이 작아 큰 손 유저에게 다소 협소함\n후면 수동 유무선 전환 스위치 및 트라이모드 부재: 유선 케이블 연결 시 자동 전환되지 않고 후면 스위치를 직접 조작해야 하며, 무선 모델 기준 다소 높은 가격대"},{"slug":"8bitdo-ultimate-3c","name":"8Bitdo Ultimate 3C+","score":85,"thumb":"https://img.youtube.com/vi/BU5oARMoZsQ/hqdefault.jpg","stickMech":"TMR","wPoll":"1000","wStickLat":"3.78","wBtnLat":"2.77","dPoll":"1000","dStickLat":"5.1","dBtnLat":"3.26","bPoll":"133","bStickLat":"23.6","bBtnLat":"16.2","grades":{"stick":"B","btn":"A","dpad":"A","bumper":"C","trigger":"A","back":"B","durable":"B","grip":"B","gyro":"-","vibe":"A","inputlag":"A","price":"A"},"specs":{"stick":"TMR","btn":"멤브레인","trigger":"아날로그 / 디지털","dpad":"택타일","bumper":"택타일","back":"택타일","backCount":"2개","extraBumper":"택타일","gripVibe":"ERM","triggerVibe":"있음","tension":"있음","audio":"없음","app":"있음","dock":"없음","macro":"있음","hotSwap":"불가능"},"pros":"에잇비또 최초 마이크로 스위치 트리거 락: 단순 이동 거리 제동(하드스톱)을 넘어 마우스 클릭처럼 즉각 반응하는 기계식 숏 트리거 탑재\n\n5만 원대 최상위급 독립 임펄스 트리거 진동: 얇고 가벼운 모기 소리 진동을 벗어나 부품 마찰음 없이 묵직한 타격감을 전달하는 4모터 햅틱\n\n40~80gf 스틱 장력 조절 링 \u0026 글라이딩 TMR 스틱: 썸스틱 외곽 링을 돌려 텐션을 맞춤 조절 가능하며, 내부 갈림 방지 링으로 극상의 부드러움 확보\n\n2~3ms대 S티어 초저지연 인풋렉: 유선 1,000Hz 환경에서 스틱 3.78ms, 액션 버튼 2.77ms를 기록해 PC 경쟁전에 완벽 부합\n\n극저소음 액션 버튼 \u0026 개선된 십자키: 전작의 시끄러운 버튼 소음을 잡은 쫀득한 저소음 멤브레인 ABXY와 손가락을 떼지 않고 회전 조작이 가능한 부드러운 텍타일 D-패드\n\n하단 마그네틱 동글 수납: 하우징 하단에 2.4GHz 무선 리시버를 자석으로 깔끔하게 고정 보관 가능","cons":"전용 플라스틱 충전독 누락 (종이 거치대 동봉): 정식 충전 거치대 대신 조립식 카드보드 스탠드를 기본 제공해 거치 편의성 및 원가 절감의 아쉬움 노출\n\n닌텐도 스위치 및 자이로 미지원: 블루투스 모드가 D-Input에 한정되어 스위치 콘솔 직결 불가 및 자이로 모션 에이밍 센서 부재\n\n스틱 선형성 및 비대칭 편차 잔존: JS13 Pro 계열 대비 스틱 원형성이 완벽하지 않고 입력 궤적이 살짝 눌린 사각형을 띰\n\n대각선 단독 입력 시 D-패드 오입력 가능성: 360도 휠 회전은 매우 부드러우나, 격투 게임 등에서 대각선 방향만 딱딱 끊어 누를 때 구분감 부족\n\n초기 전용 소프트웨어 인식 불안정: 출시 초기 PC 및 모바일 전용 앱에서 제품 모델 인식이 즉각 지원되지 않는 최적화 딜레이"},{"slug":"3e","name":"8Bitdo Ultimate 3E","score":85,"thumb":"https://img.youtube.com/vi/Bj6NOE71DCg/hqdefault.jpg","stickMech":"TMR","wPoll":"1000","wStickLat":"1.39","wBtnLat":"2.56","dPoll":"1000","dStickLat":"3.27","dBtnLat":"4.11","bPoll":"200","bStickLat":"15.6","bBtnLat":"16.6","grades":{"stick":"B","btn":"B","dpad":"A","bumper":"B","trigger":"A","back":"A","durable":"B","grip":"A","gyro":"-","vibe":"A","inputlag":"S","price":"D"},"specs":{"stick":"TMR","btn":"MODULAR","trigger":"아날로그 / 디지털","dpad":"멤브레인","bumper":"택타일","back":"택타일","backCount":"2개","extraBumper":"택타일","gripVibe":"ERM","triggerVibe":"임펄스","tension":"없음","audio":"있음","app":"있음","dock":"있음","macro":"없음","hotSwap":"불가능"},"pros":"용이 튀어나오는 듯한 압도적 임펄스 트리거: G7 프로의 가벼운 진동을 압도하는 강력한 모터 파워로 엑스박스 레이싱·액션 타이틀에서 극상의 몰입감 선사\n유무선 1~3ms대 최상위 S급 저지연: 유선 스틱 1.39ms(버튼 2.56ms), 동글 무선 3.27ms(버튼 4.1ms)의 경이로운 반응 속도 달성\nABXY 모듈러 스위치 교체 지원: 멤브레인(110gf)과 마이크로 스위치(120gf) 모듈을 기본 동봉해 취향에 맞는 클릭감 커스텀 가능\n완성도 높은 마그네틱 무선 충전독: 흔들림 없이 착 달라붙는 자석 도킹 구조와 무선 리시버 수납 및 은은한 하단 LED 인디케이터 지원\n호평받는 후면 2구 백버튼 위치: 억지로 쥐지 않아도 중지 손가락이 자연스럽게 안착하는 인체공학적 백버튼 배치\n정밀한 TMR 스틱 및 부드러운 십자키: 쏠림 없는 TMR 센서 탑재 및 360도 휠 회전 커맨드가 매끄럽게 연결되는 텍타일 D-패드","cons":"버튼 뭉침 및 초기 QC 이슈: 상단 숄더와 엑스트라 범퍼, 트리거가 한곳에 과도하게 밀착되어 오입력 위험이 크며, 숄더 버튼 불량 사례 잔존\n유격이 존재하는 하드스톱 트리거 락: 마우스 클릭형 즉시 반응이 아닌 물리적 이동 거리만 막아두는 방식이라 락 상태에서도 입력 지연 발생\n다소 뻑뻑한 초기 버튼 타건감: 마이크로 스위치 및 액션 버튼 전반이 길들이기 전까지 다소 뻑뻑하고 단단한 키감을 지님\n스틱 장력 조절 링 미지원: 동 브랜드 타 버전이나 경쟁 플래그십과 달리 아날로그 스틱 물리 텐션 조절 기능 제외\n286g의 묵직한 하우징 무게: 장시간 연속 플레이 시 손목에 다소 부담을 줄 수 있는 중량감 및 11자형 하우징에 따른 적응 필요"},{"slug":"c2lite","name":"Mobapad C2 Lite","score":85,"thumb":"https://img.youtube.com/vi/xeWJzpWKhgM/hqdefault.jpg","stickMech":"HALL","wPoll":"1000","wStickLat":"21.38","wBtnLat":"7.03","dPoll":"","dStickLat":"","dBtnLat":"","bPoll":"798","bStickLat":"29.75","bBtnLat":"8.58","grades":{"stick":"B","btn":"S","dpad":"B","bumper":"B","trigger":"B","back":"A","durable":"B","grip":"A","gyro":"A","vibe":"B","inputlag":"C","price":"S"},"specs":{"stick":"HALL","btn":"멤브레인","trigger":"디지털","dpad":"멤브레인","bumper":"멤브레인","back":"택타일","backCount":"2개","extraBumper":"없음","gripVibe":"ERM","triggerVibe":"없음","tension":"없음","audio":"없음","app":"있음","dock":"없음","macro":"있음","hotSwap":"가능"},"pros":"3만 원대 파괴적 가격: 상위 기종의 편의성을 대거 유지하면서 3만 원대 초반에 진입 가능한 압도적인 가성비\n최상급 스틱 회전감: 센서가 홀이펙트로 변경되었음에도 글라이드 스틱 설계를 계승해 걸림 없이 매끄러운 조작감 제공\n프로콘급 정밀 6축 자이로: 상위 모델과 동급의 자이로 센서를 유지하여 스위치 모션 에이밍 및 자이로 전용 게임을 완벽 소화\n개선된 후면 백 버튼 위치: 상위 모델 대비 손가락이 자연스럽게 닿는 최적의 위치로 백 버튼(2개) 재배치\n215g 초경량 설계: 내부 진동 모터 및 부품 최적화로 장시간 플레이 시 손목 부담 최소화","cons":"HD 진동 및 보이스 코일 제외: 상위 기종의 리니어 HD 진동 대신 일반 편심 회전(ERM) 로터리 모터로 다운그레이드\n아미보(NFC) 기능 미지원: 프로콘의 주요 편의 기능인 NFC 센서가 제거되어 피규어 인식 불가\n충전독 접점 및 페이스플레이트 교체 불가: 후면 포고핀 단자가 빠져 케이블 충전만 지원하며, 상단 커버 교체 기믹 미제공\n일부 버튼 부품의 원가 절감: D-패드가 다소 딱딱해지고 숄더 버튼 클릭 시 내부 빈 소리가 나는 등 조작 피드백의 아쉬움"},{"slug":"scufomega","name":"Scuf Omega","score":85,"thumb":"https://img.youtube.com/vi/mhsFmjvwpLo/hqdefault.jpg","stickMech":"TMR","wPoll":"1000","wStickLat":"3.73","wBtnLat":"2.11","dPoll":"1000","dStickLat":"4.74","dBtnLat":"4.44","bPoll":"","bStickLat":"","bBtnLat":"","grades":{"stick":"A","btn":"S","dpad":"A","bumper":"A","trigger":"S","back":"B","durable":"S","grip":"S","gyro":"-","vibe":"-","inputlag":"S","price":"F"},"specs":{"stick":"TMR","btn":"마이크로 스위치","trigger":"아날로그 / 디지털","dpad":"마이크로 스위치","bumper":"택타일","back":"택타일","backCount":"4개","extraBumper":"마이크로 스위치","gripVibe":"없음","triggerVibe":"없음","tension":"없음","audio":"있음","app":"있음","dock":"없음","macro":"있음","hotSwap":"불가능"},"pros":"공식 PS5 라이선스 및 완벽한 무선 호환: PS5 콘솔 무선 연결과 PC(X-Input) 환경을 모두 지원하는 공식 인증 패드\n유무선 전 구간 5ms 미만 초저지연: 유선 3ms대, 무선 동글 4ms대의 S급 인풋렉으로 경쟁전 FPS 환경 최적화\nTMR 센서 스틱 탑재: 마모 및 쏠림(드리프트) 걱정 없는 TMR 센서 채택 및 1,200대 해상도(0.0078 스텝 레솔루션) 제공\n풀 모듈러 커스텀 시스템: 자석식 액션 버튼 및 분리 교체형 후면 백버튼, 페이스플레이트 지원\n총 8개의 방대한 매핑 버튼: 측면 범퍼 2개, 전면 하단 2개, 후면 4개로 구성된 넉넉한 추가 입력 키 지원\n하드웨어 볼륨 컨트롤러 내장: 패드 하단에 헤드셋 볼륨 조절 및 원터치 음소거 버튼 탑재로 인게임 조작 편의성 극대화","cons":"진동 모터 전면 배제: 햅틱 피드백 및 트리거 진동이 일절 들어가지 않아 싱글 패키지 게임 몰입감 부재\nD-패드 회전 커맨드 제약: 마이크로 스위치 기반 십자키로 대각선 및 개별 입력은 정확하나, 격투 게임용 휠 회전 커맨드 조작이 어려움\n비싼 가격대: 소니 공식 라이선스 및 프리미엄 브랜드 비용이 반영되어 일반 유저가 접근하기에 부담스러운 고가 형성\n바깥쪽 백버튼 접근성: 안쪽 백버튼 대비 바깥쪽 백버튼의 위치가 다소 아래쪽에 치우쳐 파지법에 따라 손가락 이동 반경이 넓어짐\n클릭 압력이 다소 가벼운 터치패드: 전면 터치패드(PC 마우스 지원)의 클릭감이 다소 가벼워 간헐적 오입력 가능성 존재"},{"slug":"pangu","name":"Beitong Pangu","score":85,"thumb":"https://img.youtube.com/vi/yI-toViUXKg/hqdefault.jpg","stickMech":"MODULAR","wPoll":"1000","wStickLat":"5.48","wBtnLat":"4.43","dPoll":"1000","dStickLat":"11.8","dBtnLat":"8.81","bPoll":"125","bStickLat":"22.4","bBtnLat":"10.3","grades":{"stick":"-","btn":"-","dpad":"-","bumper":"B","trigger":"A","back":"-","durable":"A","grip":"B","gyro":"B","vibe":"A","inputlag":"A","price":"B"},"specs":{"stick":"MODULAR","btn":"MODULAR","trigger":"아날로그 / 디지털","dpad":"택타일","bumper":"택타일","back":"택타일","backCount":"MODULAR","extraBumper":"MODULAR","gripVibe":"MODULAR","triggerVibe":"있음","tension":"없음","audio":"없음","app":"있음","dock":"있음","macro":"있음","hotSwap":"가능"},"pros":"완성도 높은 풀 모듈러 아키텍처: 스틱, 버튼, D-패드, 진동 모터를 납땜이나 도구 없이 원터치로 교체 가능하며, 접점 불량 없는 견고한 결합력 구현\n대칭/비대칭 자유로운 레이아웃 전환: 취향에 따라 플레이스테이션(대칭형)과 엑스박스(비대칭형) 스틱 배열을 즉시 변경 가능\n명품급 십자키(D-패드): 텍타일 및 마이크로 스위치 모듈 모두 오입력 없는 최고 수준의 격투 커맨드 조작성 제공\n스위치 환경 트리거 진동 지원: PC뿐만 아니라 닌텐도 스위치 연결 환경에서도 트리거 진동이 활성화되는 독특한 편의성\n하우징 내구성 및 교체형 백그립: 후면 그립 파츠를 별도 교체할 수 있어 변색 방지 및 장기적인 외관 유지보수 용이","cons":"실망스러운 고가 업그레이드 모듈:\n정전식 스틱: TMR 센서 대비 선형성 붕괴, 심한 드리프트 발생 및 기본 500Hz 폴링레이트 저하\n4구 백버튼 팩: 헐렁하고 조잡한 플라스틱 클릭감과 부자연스러운 버튼 간격으로 오입력 다발\n크고 묵직한 하우징 규격: 300g 이상의 무게와 다소 높게 솟은 스틱 위치로 인해 손이 작은 유저에게 극심한 손목 피로도 유발\n협소한 액션(ABXY) 버튼 사이즈: 조이콘 수준으로 작게 설계된 버튼 크기와 높은 클릭 압력(170gf)으로 인한 장시간 조작 피로감\n과도한 풀세트 진입장벽: 기본형(12~14만 원) 외에 필수 모듈을 추가할 경우 20만 원을 훌쩍 넘는 비합리적인 가격 구조"},{"slug":"espro","name":"Gulikit ES Pro","score":85,"thumb":"https://img.youtube.com/vi/to0vzZHzMQM/hqdefault.jpg","stickMech":"TMR","wPoll":"1000","wStickLat":"3.45","wBtnLat":"1.75","dPoll":"","dStickLat":"","dBtnLat":"","bPoll":"717","bStickLat":"3.7","bBtnLat":"3.53","grades":{"stick":"B","btn":"A","dpad":"B","bumper":"A","trigger":"B","back":"-","durable":"A","grip":"A","gyro":"C","vibe":"C","inputlag":"S","price":"B"},"specs":{"stick":"TMR","btn":"멤브레인","trigger":"아날로그","dpad":"멤브레인","bumper":"멤브레인","back":"없음","backCount":"없음","extraBumper":"없음","gripVibe":"ERM","triggerVibe":"없음","tension":"없음","audio":"없음","app":"없음","dock":"없음","macro":"있음","hotSwap":"가능"},"pros":"최상급 블루투스 레이턴시: 블루투스 무선 환경에서 스틱 3.7ms, 버튼 3.53ms를 기록하며 듀얼센스·엑박 패드를 압도하는 반응 속도 달성\n3만 원대 정발 TMR 스틱 탑재: 39,000원 정발가에 쏠림 없는 TMR 스틱과 긁힘 방지 내부 링 적용\n228g 초경량 바디: 엑스박스 순정(270g대) 대비 가벼운 무게로 장시간 플레이 시 손목 피로도 최소화","cons":"백버튼 및 트리거 락 전면 부재: 후면 추가 매핑 버튼과 물리 숏 스트로크 락이 없어 FPS 다중 조작 및 복합 커맨드 입력 제약\n제한된 스틱 해상도: 11비트 세팅으로 인해 실측 해상도가 950 수준에 머물러 초정밀 미세 에이밍 시 아쉬움\n클릭감이 밋밋한 숄더 버튼: 텍타일 스위치를 채택했으나 클릭 피드백이 약해 멤브레인에 가까운 둔탁한 조작감 제공\n다소 미끄러운 하우징 텍스처: 고무 그립이 적용되지 않은 일반 플라스틱 마감으로 손에 땀이 많을 경우 파지력 저하"},{"slug":"v3pro8k","name":"Razer Wolverine V3 Pro 8K","score":85,"thumb":"https://img.youtube.com/vi/2RQ_4b12xaQ/hqdefault.jpg","stickMech":"TMR","wPoll":"5600","wStickLat":"2.33","wBtnLat":"1.87","dPoll":"4000","dStickLat":"2.75","dBtnLat":"1.87","bPoll":"","bStickLat":"","bBtnLat":"","grades":{"stick":"B","btn":"A","dpad":"A","bumper":"C","trigger":"B","back":"S","durable":"S","grip":"A","gyro":"-","vibe":"-","inputlag":"S","price":"F"},"specs":{"stick":"TMR","btn":"마이크로 스위치","trigger":"아날로그 / 디지털","dpad":"마이크로 스위치","bumper":"마이크로 스위치","back":"마이크로 스위치","backCount":"4개","extraBumper":"마이크로 스위치","gripVibe":"없음","triggerVibe":"없음","tension":"없음","audio":"없음","app":"있음","dock":"없음","macro":"없음","hotSwap":"불가능"},"pros":"초저지연 인풋렉: 스틱 2.33ms, 버튼 1.87ms로 경쟁전 및 e스포츠 환경에 최적화된 극한의 반응 속도\n초경량 설계: 진동 모터 전면 배제로 프로 220g, 토너먼트 198g이라는 압도적으로 가벼운 무게 달성\n기계식 기반 메카택타일 조작감: 특유의 쫄깃한 반발력을 갖춘 버튼 및 물리 마이크로 스위치 기반 헤어 트리거 락 탑재","cons":"프로 모델의 낮은 스틱 해상도: 무선 프로 버전의 스틱 해상도가 200 수준에 불과해 미세 조준이 중요한 장르에서 한계 노출\n높은 가격 진입장벽: 프로 모델 기준 국내 정발가 약 30만 원대에 달해 일반 게이머에게는 과도한 비용 부담\n극단적인 플랫폼 제약: 콘솔(Xbox/PS/스위치) 및 블루투스 미지원, 3.5mm 이어폰 잭 및 진동 부재로 순수 PC 게임 전용"},{"slug":"dualsense","name":"Sony DualSense","score":85,"thumb":"https://img.youtube.com/vi/7PmTMOgh4Gk/hqdefault.jpg","stickMech":"ALPS","wPoll":"","wStickLat":"7.94","wBtnLat":"7.41","dPoll":"","dStickLat":"5.26","dBtnLat":"5.14","bPoll":"","bStickLat":"","bBtnLat":"","grades":{"stick":"B","btn":"A","dpad":"S","bumper":"C","trigger":"A","back":"-","durable":"D","grip":"A","gyro":"S","vibe":"S","inputlag":"A","price":"D"},"specs":{"stick":"ALPS","btn":"멤브레인","trigger":"아날로그","dpad":"멤브레인","bumper":"멤브레인","back":"-","backCount":"없음","extraBumper":"없음","gripVibe":"VCA","triggerVibe":"어댑티브","tension":"없음","audio":"있음","app":"있음","dock":"있음","macro":"없음","hotSwap":"불가능"},"pros":"듀얼센스 엣지와 함께 해외 프로게이머들이 가장 많이 사용하는 패드","cons":"매핑 버튼의 부재"},{"slug":"supernova","name":"Gamesir Super Nova","score":85,"thumb":"https://img.youtube.com/vi/-t0HhZCJg-U/hqdefault.jpg","stickMech":"HALL","wPoll":"1000","wStickLat":"4.78","wBtnLat":"7.32","dPoll":"1000","dStickLat":"14","dBtnLat":"20.4","bPoll":"125","bStickLat":"21.3","bBtnLat":"26","grades":{"stick":"C","btn":"S","dpad":"A","bumper":"B","trigger":"C","back":"A","durable":"B","grip":"S","gyro":"B","vibe":"B","inputlag":"B","price":"S"},"specs":{"stick":"HALL","btn":"멤브레인","trigger":"아날로그 / 디지털","dpad":"멤브레인","bumper":"택타일","back":"택타일","backCount":"2개","extraBumper":"없음","gripVibe":"ERM","triggerVibe":"없음","tension":"없음","audio":"없음","app":"있음","dock":"있음","macro":"있음","hotSwap":"가능"},"pros":"프리미엄 러버 마감 \u0026 슬림 쉘: 블리츠 대비 끈적임이 전혀 없는 고급 고무 그립과 얇은 바디 라인으로 손가락이 백버튼에 자연스럽게 감기는 파지감\n자석식 교체형 페이스플레이트: 나이트 블루, 핑크 등 취향에 따라 상판 하우징을 도구 없이 즉각 커스텀 가능\n부드러운 4방향 멤브레인 D-패드: 격투 게임 360도 회전 커맨드 및 대각선 입력 시 걸림 없이 매끄럽게 연결되는 조작감","cons":"TMR 센서 및 광축 스위치 미적용: TMR 센서와 기계식/광축 액션 버튼을 전면에 내세운 사이클론 2 대비 퓨어 하드웨어 깡스펙은 다소 부족\n기계식 전환 불가 트리거 락: 마이크로 스위치 클릭형 디지털 전환이 아닌 단순 이동 거리만 좁혀주는 일반 아날로그 스탑 방식"},{"slug":"cyclone-2","name":"Gamsir Cyclone 2","score":85,"thumb":"https://img.youtube.com/vi/9i7XyuP_AsQ/hqdefault.jpg","stickMech":"TMR","wPoll":"1000","wStickLat":"4.7","wBtnLat":"2.33","dPoll":"1000","dStickLat":"17","dBtnLat":"7.4","bPoll":"400","bStickLat":"10.3","bBtnLat":"6.01","grades":{"stick":"A","btn":"B","dpad":"B","bumper":"B","trigger":"A","back":"B","durable":"A","grip":"B","gyro":"B","vibe":"B","inputlag":"A","price":"S"},"specs":{"stick":"TMR","btn":"마이크로 스위치","trigger":"아날로그 / 디지털","dpad":"마이크로 스위치","bumper":"마이크로 스위치","back":"택타일","backCount":"2개","extraBumper":"마이크로 스위치","gripVibe":"ERM","triggerVibe":"없음","tension":"없음","audio":"있음","app":"있음","dock":"있음","macro":"있음","hotSwap":"가능"},"pros":"TMR 센서 기반 2,000 해상도 \u0026 극상 선형성: 쏠림 없는 TMR 스틱 탑재, 2,000대 해상도와 0.2~0.4% 서클 에러로 정밀 조작선 확보\n소프트웨어 18개 시프트 레이어 매핑: 전용 커넥트 앱을 통해 버튼 조합 기반 다중 매핑 체계 완벽 지원\n충전독 \u0026 3.5mm 오디오 잭 기본 제공: 4~6만 원대에 무선 리시버 도킹형 충전 스탠드와 유선 오디오 단자 동시 탑재","cons":"딱딱한 트리거 락 타건 피로감: 기계식 락 전환 시 완충 댐퍼가 부족해 장시간 연속 조작 시 손가락 관절 피로 유발\n백버튼 2구 제한 및 오입력 가능성: 상단 추가 범퍼가 없으며, 백버튼 면적이 넓어 파지에 따라 의도치 않은 클릭 발생 가능\n4방향 D-패드 고정: 8방향 롤링 커맨드 교체용 십자키 미제공"},{"slug":"mojhonstorm","name":"Mojhon Storm","score":84,"thumb":"https://img.youtube.com/vi/5KM07iepgYc/hqdefault.jpg","stickMech":"TMR","wPoll":"2000","wStickLat":"2.19","wBtnLat":"5.18","dPoll":"2000","dStickLat":"6.44","dBtnLat":"7.96","bPoll":"115","bStickLat":"17.7","bBtnLat":"15.6","grades":{"stick":"B","btn":"C","dpad":"A","bumper":"S","trigger":"B","back":"A","durable":"B","grip":"B","gyro":"A","vibe":"B","inputlag":"A","price":"B"},"specs":{"stick":"TMR","btn":"마이크로 스위치","trigger":"아날로그 / 디지털","dpad":"마이크로 스위치","bumper":"마이크로 스위치","back":"마이크로 스위치","backCount":"4개","extraBumper":"없음","gripVibe":"ERM","triggerVibe":"없음","tension":"없음","audio":"없음","app":"있음","dock":"있음","macro":"있음","hotSwap":"가능"},"pros":"2,000Hz급 초고속 자이로 반응성: 자이로 폴링레이트 약 1,712Hz를 기록해 서드파티 중 손꼽히는 신속한 모션 에이밍 지원\n마이크로 스위치 기반 숄더 \u0026 D-패드: 숄더 버튼과 다이아몬드형 십자키에 기계식 스위치를 적용해 오입력 없는 명확한 클릭감 제공\n물리 트리거 락 및 충전독 동봉: FPS용 숏 스트로크 마이크로 스위치 전환 락과 전용 충전 스탠드 기본 제공","cons":"다소 아쉬운 하우징 마감: 그립 모서리가 뾰족해 파지 시 거슬림이 발생하며, 후면 나사 홀 미마감 등 3~4만 원대 수준의 조잡한 플라스틱 재질감\n스펙 대비 애매한 초기 가격대: 경쟁 모델(제노플러스 등)이 4만 원대에 형성된 반면 초기 직구 가격이 약 7만 원대에 책정되어 가격 경쟁력 약화\n전용 소프트웨어 접근성 결함: PC 프로그램 다운로드가 불안정하며 앱 UI 사이즈 조절 불가 및 미흡한 한글 번역"},{"slug":"opsv3","name":"PowerA OPS V3","score":84,"thumb":"https://img.youtube.com/vi/H2nPGxEodvo/hqdefault.jpg","stickMech":"HALL","wPoll":"1000","wStickLat":"5.04","wBtnLat":"2.85","dPoll":"500","dStickLat":"17.8","dBtnLat":"4.95","bPoll":"90","bStickLat":"19.1","bBtnLat":"13.1","grades":{"stick":"A","btn":"S","dpad":"A","bumper":"A","trigger":"B","back":"C","durable":"A","grip":"B","gyro":"-","vibe":"B","inputlag":"A","price":"D"},"specs":{"stick":"HALL","btn":"마이크로 스위치","trigger":"아날로그 / 디지털","dpad":"마이크로 스위치","bumper":"마이크로 스위치","back":"택타일","backCount":"4개","extraBumper":"있음","gripVibe":"ERM","triggerVibe":"없음","tension":"있음","audio":"있음","app":"있음","dock":"있음","macro":"없음","hotSwap":"불가능"},"pros":"레이저를 능가하는 명품급 기계식 텍타일 버튼: 레이저 울버린 특유의 쫀득한 클릭감을 계승하면서도 키압 부담을 낮춰 피로도 최소화\n원터치 퀵 트위스트 스틱 높이 조절: 스틱 캡을 분리하지 않고 회전만으로 즉각 높이를 올려 정밀 조준 세팅 가능\n유선 5ms 초저지연 인풋렉: 유선 1,000Hz 환경에서 스틱 5.04ms, 액션 버튼 2.85ms의 준수한 반응 속도 달성\n총 6개의 실용적인 추가 매핑 키: 손가락 동선에 완벽히 밀착되는 후면 4구 백버튼과 상단 M1/M2 범퍼 지원\n자석식 거치형 무선 충전독 동봉: 무선 동글이 내장된 편리한 마그네틱 도킹 충전 스탠드 기본 제공\n프리미엄 하우징 \u0026 테이프 질감 고무 그립: 파워A 로고 음각의 특수 논슬립 러버 마감 및 미려한 4구역 커스텀 RGB LED","cons":"스틱 플라스틱 셰프트 갈림 현상: 높이 조절 구조로 인해 메탈 셰프트가 미적용되어 격한 조작 시 스틱 기둥 마모 발생\n스위치 모드 및 자이로 센서 미지원: 닌텐도 스위치 콘솔과 모션 에이밍 자이로가 빠진 순수 PC/모바일 타깃 설계\n순수 기계식 3단계 트리거 락의 불편함: 마우스 클릭형 전환이 아닌 단순 물리적 행정 제동 방식이라 별도 소프트웨어 데드존 설정 필요\n홀이펙트 센서의 해상도 한계: TMR 대비 해상도가 816 수준에 머물며, 294g의 다소 묵직한 하우징 무게"},{"slug":"8bitdoultimate-2","name":"8Bitdo Ultimate 2","score":84,"thumb":"https://img.youtube.com/vi/FhEe4xsO8iI/hqdefault.jpg","stickMech":"TMR","wPoll":"1000","wStickLat":"7.02","wBtnLat":"2.81","dPoll":"1000","dStickLat":"8.11","dBtnLat":"3.95","bPoll":"125","bStickLat":"16","bBtnLat":"12","grades":{"stick":"B","btn":"B","dpad":"S","bumper":"B","trigger":"A","back":"B","durable":"A","grip":"C","gyro":"B","vibe":"B","inputlag":"A","price":"A"},"specs":{"stick":"TMR","btn":"멤브레인","trigger":"아날로그 / 디지털","dpad":"멤브레인","bumper":"택타일","back":"택타일","backCount":"2개","extraBumper":"택타일","gripVibe":"ERM","triggerVibe":"없음","tension":"없음","audio":"없음","app":"있음","dock":"있음","macro":"있음","hotSwap":"가능"},"pros":"4만 원대 TMR 스틱 \u0026 충전독 동봉: 4만 원대 초중반 가격에 드리프트 없는 TMR 스틱과 마그네틱 거치형 전용 충전독 기본 제공\nA급 입력 레이턴시: 유선 10.52ms, 무선 동글 11.61ms(버튼 2.8~3.9ms)의 안정적인 저지연 e스포츠 반응 속도 확보\n격투/레트로 특화 멤브레인 D-패드: 360도 휠 롤링과 대각선 커맨드 입력이 부드럽게 이어지는 10점 만점급 십자키 완성도\n상단 추가 숄더(L4/R4) 탑재: 검지/중지로 즉각 입력 가능한 상단 추가 범퍼를 배치해 입력 편의성 강화\n미니멀한 디자인과 정돈된 LED: 과한 RGB를 배제하고 스틱 링 주변에 절제된 조명을 적용해 깔끔한 데스크 환경 연출","cons":"호불호 갈리는 11자형 수직 그립: 엑스박스 스타일 사선 그립과 달리 수직으로 떨어져 장시간 파지 시 손목 피로 및 적응 기간 필요\n손가락 동선이 애매한 백버튼: 11자 하우징 탓에 중지나 약지가 백버튼 위치에 자연스럽게 안착하지 못하고 간섭 발생\n높은 키압(127gf)과 타건 소음: 멤브레인 스위치임에도 127gf의 높은 반발력과 딱딱하고 시끄러운 클릭 소음 유발\n스틱 회전 마찰 소음: 썸스틱을 끝까지 돌릴 때 하우징과 마찰하며 발생하는 특유의 소음 존재\n파편화된 제품 라인업: 2.4G, 블루투스, 엑스박스용 등 세부 모델이 지나치게 나뉘어 있어 구매 시 혼선 유발"},{"slug":"machnenike-g5-pro-v3","name":"Machnenike G5 Pro V3","score":83,"thumb":"https://img.youtube.com/vi/PGHTJBVQrlQ/hqdefault.jpg","stickMech":"TMR","wPoll":"1000","wStickLat":"2.84","wBtnLat":"9.11","dPoll":"1000","dStickLat":"25.68","dBtnLat":"15.8","bPoll":"160","bStickLat":"20.43","bBtnLat":"24.5","grades":{"stick":"B","btn":"C","dpad":"C","bumper":"A","trigger":"A","back":"C","durable":"B","grip":"A","gyro":"A","vibe":"A","inputlag":"B","price":"S"},"specs":{"stick":"TMR","btn":"마이크로 스위치","trigger":"아날로그 / 디지털","dpad":"마이크로 스위치","bumper":"택타일","back":"택타일","backCount":"4개","extraBumper":"있음","gripVibe":"ERM","triggerVibe":"있음","tension":"있음","audio":"없음","app":"있음","dock":"있음","macro":"있음","hotSwap":"가능"},"pros":"오디오 바이브레이션 \u0026 입체적 진동 표현력: 베이스·미드·하이파이 대역별 세밀한 튜닝과 중앙 액추에이터 연동을 통해 3D 사운드 스테이징 수준의 햅틱 구현\n5만 원대 최상급 독립 트리거 진동: 블루투스(네이티브 모드)에서도 작동하며, 경쟁 보급형 기종을 압도하는 묵직하고 정밀한 레이싱·액션 햅틱 전달\n2.84ms 초저지연 스틱 \u0026 40~90gf 물리 장력 조절: 1,000Hz 폴링레이트 기반의 빠른 스틱 반응 속도와 단계별 텐션 조절 노브, 깔끔한 선형성 확보\n총 6개의 확장 버튼 \u0026 무선 충전독 기본 제공: 후면 4구 백버튼과 상단 추가 범퍼 2구, 자석 교체식 전면 커버 및 충전 거치대 풀패키지 구성\n호평받는 그립감과 숄더 버튼 클릭감: 손에 착 감기는 친숙한 쉘 마감과 마이크로 스위치급으로 경쾌하게 튕겨 나오는 텍타일 숄더 범퍼","cons":"300대에 머무른 낮은 스틱 해상도: 선형성은 우수하나 실측 해상도가 300 수준에 묶여 FPS 미세 조준 시 시야 이동의 정밀도가 크게 저하됨\n9.1ms의 평이한 액션 버튼 인풋렉: 2.84ms를 기록한 빠른 스틱 지연율 대비 전면 버튼 입력 반응 속도가 상대적으로 느림\n두꺼운 실리콘 레이어로 인한 무거운 버튼감: ABXY 마이크로 스위치와 D-패드 내부 실리콘이 두꺼워 경쾌함 대신 꾹 눌러야 하는 뻑뻑한 타건감 유발\n오입력 잦은 상단 백버튼 배치 및 헐거운 피드백: 후면 상단 백버튼 위치가 낮게 잡혀 실수로 눌리기 쉬우며 텍타일 반발력이 헐거움\n협소한 USB-C 포트 규격 및 헐렁한 충전독: 기본 케이블 외 두꺼운 사제 USB-C 단자 호환이 어렵고, 충전 스탠드 플라스틱 마감이 다소 가벼움"},{"slug":"jg11","name":"IMECOO JG11","score":83,"thumb":"https://img.youtube.com/vi/nx1nVykIoPE/hqdefault.jpg","stickMech":"HALL","wPoll":"250","wStickLat":"19.97","wBtnLat":"8.06","dPoll":"","dStickLat":"","dBtnLat":"","bPoll":"1000","bStickLat":"40.29","bBtnLat":"","grades":{"stick":"C","btn":"A","dpad":"S","bumper":"C","trigger":"C","back":"B","durable":"B","grip":"A","gyro":"S","vibe":"S","inputlag":"D","price":"B"},"specs":{"stick":"HALL","btn":"멤브레인","trigger":"아날로그","dpad":"멤브레인","bumper":"멤브레인","back":"택타일","backCount":"2개","extraBumper":"없음","gripVibe":"VCA","triggerVibe":"어댑티브","tension":"없음","audio":"있음","app":"있음","dock":"있음","macro":"없음","hotSwap":"불가능"},"pros":"순정 햅틱 \u0026 어댑티브 트리거 완벽 지원: 듀얼센스 정품 보드를 사용해 순정과 동일한 입체적 햅틱 진동 및 적응형 트리거 작동\n탈부착식 후면 백 버튼: 필요에 따라 분리할 수 있는 패들형 백 버튼 2개 탑재 및 자체 리맵핑 지원\n패키지 가성비(충전독 동봉): 순정 듀얼센스와 비슷한 8~9만 원대 가격에 전용 충전독과 여분 썸스틱 캡 기본 제공\n스틱 쏠림(드리프트) 방지: 메탈 셰프트와 홀이펙트 자력 센서를 적용해 부드러운 회전감과 내구성 확보","cons":"심각한 스틱 인풋렉: 유선 측정 시 스틱 반응 속도가 약 20ms까지 밀리며, 무선 리시버 활용 시 40ms 수준까지 지연 폭증\n홀이펙트 스틱 선형성 및 정확도 부족: 구형 홀 센서를 사용해 다이아몬드형 비대칭 오차가 발생하며 순정 ALPS 대비 조준 정밀도 하락\n아쉬운 하우징 마감: 추가 LED 및 프레임 접합부 마감이 다소 뾰족해 그립감에서 이질감 유발\n플라스틱 백 버튼 패들: 외관상 금속 재질처럼 보이나 실제로는 도색된 플라스틱 부품 적용"},{"slug":"machenikef1white","name":"Machenike F1 (White)","score":83,"thumb":"https://img.youtube.com/vi/EK7GQjDDL8c/hqdefault.jpg","stickMech":"TMR","wPoll":"8000","wStickLat":"1.59","wBtnLat":"1.27","dPoll":"5940","dStickLat":"1.83","dBtnLat":"2.27","bPoll":"","bStickLat":"","bBtnLat":"","grades":{"stick":"B","btn":"B","dpad":"D","bumper":"S","trigger":"B","back":"A","durable":"D","grip":"A","gyro":"B","vibe":"S","inputlag":"S","price":"B"},"specs":{"stick":"TMR","btn":"마이크로 스위치","trigger":"디지털","dpad":"마이크로 스위치","bumper":"마이크로 스위치","back":"마이크로 스위치","backCount":"2개","extraBumper":"마이크로 스위치","gripVibe":"LRA","triggerVibe":"없음","tension":"있음","audio":"없음","app":"있음","dock":"없음","macro":"있음","hotSwap":"가능"},"pros":"세계 1위급 유무선 초저지연: 유선 스틱 1.5ms(버튼 1.27ms), 무선 동글 2.27ms(버튼 1.83ms)로 압도적인 반응 속도 달성\n업계 최초 마이크로 스위치 핫스왑: 액션 버튼 스위치를 700~2,000원대 3핀 스위치로 자가 교체하여 취향에 맞게 키압·소음 조절 가능\n정밀 물리 장력 조절 링: 40~100gf 구간을 오차 없이 세밀하게 조절 가능한 아날로그 텐션 링 탑재\nPC 환경 HD/햅틱 진동 지원: 로터리 모터 외에도 섬세한 피드백을 전달하는 리니어 HD 모터 및 햅틱 모드 탑재\nFPS 특화 설계: 3단계 압력 가변(52~95gf) 숏 디지털 트리거 및 상단 추가 범퍼 파츠 기본 제공","cons":"JS13 Pro 미탑재 및 스틱 성능 한계: JS13 Pro 채택 불발로 스틱 해상도가 700대에 머물고 선형성이 떨어져 장거리 스나이핑 조작 한계\nUSB 3.0 유선 연결 오류: PC 직결 시 USB 3.0 포트에서 기기가 인식되지 않아 반드시 USB 2.0 포트나 허브를 거쳐야 하는 치명적 호환성 결함\n초기 배치 QC 이슈: 스틱 회전 시 상단 캡이 빠지거나 저텐션 구간에서 소음이 발생하는 등 초기 마감 문제 보고\n실사용 불가 수준의 자이로: 닌텐도 스위치 환경에서 자이로 반응 딜레이가 심하며, 보이스 코일 스피커의 음계 재현력 미흡\n다소 먹먹한 초기 버튼 키감: 스위치와 키캡 사이에 완충 러버 패딩이 덧대어져 마이크로 스위치 특유의 경쾌한 클릭감이 둔탁해짐"},{"slug":"dualsenseedge","name":"Sony DualSense Edge","score":83,"thumb":"https://img.youtube.com/vi/ZDznxoe4OLE/hqdefault.jpg","stickMech":"ALPS","wPoll":"1000","wStickLat":"3.46","wBtnLat":"3.46","dPoll":"","dStickLat":"","dBtnLat":"","bPoll":"689","bStickLat":"6.65","bBtnLat":"6.76","grades":{"stick":"B","btn":"A","dpad":"S","bumper":"C","trigger":"C","back":"A","durable":"D","grip":"A","gyro":"S","vibe":"S","inputlag":"A","price":"D"},"specs":{"stick":"ALPS","btn":"멤브레인","trigger":"아날로그","dpad":"멤브레인","bumper":"멤브레인","back":"택타일","backCount":"2개","extraBumper":"없음","gripVibe":"VCA","triggerVibe":"어댑티브","tension":"없음","audio":"있음","app":"있음","dock":"있음","macro":"없음","hotSwap":"불가능"},"pros":"공식 백 버튼 탑재: 탈부착 가능한 2개의 후면 패들을 통해 점프, 장전 등 주요 입력을 스틱에서 손을 떼지 않고 조작 가능\n독보적인 햅틱 피드백: 서드파티 컨트롤러가 따라오지 못하는 순정 햅틱 및 어댑티브 트리거의 최고 수준 몰입감 유지\n최상급 자이로 정밀도: 퍼스트 파티 하드웨어다운 완벽한 PS5 시스템 최적화와 오차 없는 모션 에이밍 지원\n스틱 모듈 교체 구조: 스틱 고장 시 패드 전체를 분해하지 않고 모듈 유닛만 개별 분리해 손쉽게 자가 교체 가능","cons":"구형 ALPS 스틱 고수: 홀이펙트나 TMR 센서가 아닌 구형 아날로그 방식을 유지해 스틱 쏠림(드리프트) 리스크 상존\n짧아진 무선 배터리 타임: 일반 듀얼센스보다 배터리 용량이 축소되어 실사용 시간이 4~6시간 안팎으로 빠르게 소모\n손목에 가해지는 묵직한 무게: 추가 부품 및 모듈 설계로 인해 무게가 300g을 훌쩍 넘겨 장시간 플레이 시 피로감 유발\n지속적인 가격 인상 부담: 기본 모델의 3배가 넘는 30만 원대 가격대를 형성하고 있어 가성비 측면에서 극단적인 진입장벽 존재"},{"slug":"sc2","name":"Steam Controller 2","score":82,"thumb":"https://img.youtube.com/vi/iJEKpgrlw2M/hqdefault.jpg","stickMech":"TMR","wPoll":"250","wStickLat":"5.08","wBtnLat":"4.12","dPoll":"250","dStickLat":"7.75","dBtnLat":"6.25","bPoll":"130","bStickLat":"10.2","bBtnLat":"7.26","grades":{"stick":"S","btn":"B","dpad":"D","bumper":"B","trigger":"C","back":"B","durable":"B","grip":"B","gyro":"A","vibe":"S","inputlag":"A","price":"C"},"specs":{"stick":"TMR","btn":"멤브레인","trigger":"아날로그","dpad":"멤브레인","bumper":"멤브레인","back":"택타일","backCount":"4개","extraBumper":"없음","gripVibe":"VCA","triggerVibe":"없음","tension":"없음","audio":"없음","app":"있음","dock":"있음","macro":"있음","hotSwap":"불가능"},"pros":"퍼스트 파티 최초 TMR 스틱 탑재: 알프스(ALPS) 가변저항 스틱을 고수하는 콘솔 제조사들과 달리 쏠림 없는 고정밀 TMR 스틱 적용\nUMPC 및 마우스 기반 게임 최적화: 듀얼 햅틱 트랙패드와 6축 자이로를 결합해 RTS, 시뮬레이션, 웹 서핑 시 완벽한 마우스 대체 가능\n극강의 스팀 인풋(Steam Input) 커스텀: 방대한 가상 버튼 메뉴(라디얼 휠), 다중 매핑, 4개의 후면 백버튼 지원으로 MMORPG 조작 소화\n준수한 무선 지연율: 블루투스 연결 환경에서도 스틱 약 8ms, 버튼 9ms대의 쾌적한 반응 속도 기록\n자가 수리 친화적 내부 설계: 과거 피쳐폰 배터리를 연상시키는 착탈형 배터리 팩 구조 및 내부 단순화","cons":"네이티브 X-Input 미지원: 스팀 플랫폼 외 타사 런처 및 콘솔(스위치, 플레이스테이션 등) 미지원으로 인한 심각한 호환성 제약\n조악한 아날로그 트리거 완성도: 단순 스프링 하나에 의존하는 헐렁한 플라스틱 구조로 인해 레이싱 게임 등 미세 스로틀 조절 불가\n실망스러운 진동 강도: 듀얼센스나 하이엔드 중국 패드 대비 인게임 튜닝 및 진동 강도가 현저히 떨어지고 빈약함\n트랙패드 중심의 기형적 그립: 쉘 상단을 깊게 쥐어야 해 트랙패드 조작 중 검지로 범퍼/트리거를 동시에 조작하기 매우 불편함\n부실한 마감과 사용자 편의성: 노출된 별나사(Torx) 결합 방식, 매뉴얼조차 제공되지 않는 불친절함, 초기 D-패드 찌걱임 및 대각 오입력 이슈"},{"slug":"direwolf4","name":"Flydigi Direwolf 4","score":82,"thumb":"https://img.youtube.com/vi/AxoOEYUpXdo/hqdefault.jpg","stickMech":"HALL","wPoll":"1000","wStickLat":"10.2","wBtnLat":"5.23","dPoll":"1000","dStickLat":"9.76","dBtnLat":"6.7","bPoll":"100","bStickLat":"33","bBtnLat":"20.4","grades":{"stick":"C","btn":"B","dpad":"A","bumper":"A","trigger":"A","back":"B","durable":"B","grip":"A","gyro":"C","vibe":"B","inputlag":"B","price":"B"},"specs":{"stick":"HALL","btn":"멤브레인","trigger":"아날로그 / 디지털","dpad":"택타일","bumper":"택타일","back":"택타일","backCount":"2개","extraBumper":"없음","gripVibe":"ERM","triggerVibe":"없음","tension":"있음","audio":"없음","app":"있음","dock":"있음","macro":"있음","hotSwap":"가능"},"pros":"감각적인 미니멀 디자인 \u0026 마감: 매트 화이트/블루 톤의 고급스러운 컬러 매칭과 후면 나사 구멍 실리콘 마감 처리\n극저소음 멤브레인 액션 버튼: 플라스틱 유격 없이 정숙하고 쫀득한 타건감을 제공해 격투 게임 및 연타 조작에 최적화\n포스플렉스 스틱 \u0026 물리 장력 조절: 40~80gf 구간 장력 조절 노브 탑재 및 스틱 튕김 현상(스냅백) 해결\n충전독 \u0026 동글 일체형 기본 동봉: 5~6만 원대 가격에 리시버 거치 및 충전이 동시에 가능한 전용 스탠드 기본 제공","cons":"스틱 인풋렉의 한계(15~18ms): 버튼 인풋렉(5~6ms)에 비해 스틱 반응 속도가 다소 느려 최상위 랭커급 FPS 용도로는 부족\n홀이펙트 10비트 센서 유지: TMR 센서 미탑재 및 10비트 대역폭 제한으로 실측 해상도가 500 내외에 머무름\n블루투스 지연율 상승: 블루투스 모드 연결 시 스틱 인풋렉이 약 40ms까지 늘어나 무선 연결성에 제약 존재\n스위치 깨우기 및 D-Input 미지원: 스위치 콘솔 원격 웨이크업 기능이 누락되었으며 레거시 D-Input 미지원\n오염에 취약한 화이트 바디: 매트 화이트 외장 특성상 장시간 사용 시 손때와 변색 관리에 각별한 주의 필요"},{"slug":"tarantulaxbox","name":"Gamesir Tarantula Xbox","score":80,"thumb":"https://img.youtube.com/vi/CN3tRlUtUMA/hqdefault.jpg","stickMech":"TMR","wPoll":"1000","wStickLat":"2.33","wBtnLat":"2.97","dPoll":"","dStickLat":"","dBtnLat":"","bPoll":"","bStickLat":"","bBtnLat":"","grades":{"stick":"B","btn":"A","dpad":"A","bumper":"B","trigger":"C","back":"C","durable":"B","grip":"B","gyro":"-","vibe":"B","inputlag":"S","price":"D"},"specs":{"stick":"TMR","btn":"마이크로 스위치","trigger":"아날로그 / 디지털","dpad":"마이크로 스위치","bumper":"택타일","back":"택타일","backCount":"2개","extraBumper":"마이크로 스위치","gripVibe":"ERM","triggerVibe":"있음","tension":"없음","audio":"있음","app":"있음","dock":"없음","macro":"없음","hotSwap":"불가능"},"pros":"진동 및 임펄스 트리거 복구: 8K 오렌지 버전에서 누락되었던 묵직한 그립 진동과 트리거 모터(임펄스) 정상 탑재\n공식 엑스박스 라이선스: Xbox Series X|S 및 Xbox One 콘솔 완벽 호환 및 게임패스 얼티밋 동봉\n초저지연 인풋렉: 1,000Hz 폴링레이트 기준 스틱 인풋렉 2.18ms, 액션 버튼 2~3ms의 안정적인 반응 속도 확보\n기계식 융합 하이브리드 D-패드: 기계식 스위치 위에 택타일 피드백을 얹어 오입력을 방지한 격투 게임 최적화 십자키\n총 9개의 방대한 매핑 버튼: 후면 백버튼, 상단 추가 범퍼, 전면 중앙 매핑 키를 포함한 독보적인 버튼 확장성","cons":"스틱 센서 다운그레이드: JS13 Pro가 아닌 1세대 마그레스 센서를 사용해 비대칭 오차 발생 및 1,300 수준의 낮은 해상도\n트리거 진동 하우징 잡소리: 트리거 외장 플라스틱 두께가 얇아 고주파 임펄스 진동 작동 시 플라스틱이 부딪히는 진동 소음 발생\n유선 전용 및 비싼 정가: 무선(동글/블루투스) 미지원 순수 유선 패드임에도 정가 약 80달러(국내 기준 약 12만 원)에 달하는 높은 가격표\n폴링레이트와 진동의 양립 제약: 트리거 진동 기능을 활성화하려면 폴링레이트가 500Hz로 강제 제한됨\n옵티컬 스위치 누락: G7 라인업에서 호평받던 광축 스위치 대신 일반 마이크로 스위치 채택"},{"slug":"valorpro","name":"Scuf Valor Pro","score":79,"thumb":"https://img.youtube.com/vi/2QozU-PVnYs/hqdefault.jpg","stickMech":"HALL","wPoll":"1000","wStickLat":"6.17","wBtnLat":"2.95","dPoll":"","dStickLat":"","dBtnLat":"","bPoll":"","bStickLat":"","bBtnLat":"","grades":{"stick":"D","btn":"B","dpad":"C","bumper":"A","trigger":"B","back":"B","durable":"A","grip":"A","gyro":"-","vibe":"B","inputlag":"A","price":"D"},"specs":{"stick":"HALL","btn":"멤브레인","trigger":"아날로그 / 디지털","dpad":"택타일","bumper":"마이크로 스위치","back":"택타일 + 마이크로 스위치","backCount":"4개","extraBumper":"없음","gripVibe":"ERM","triggerVibe":"없음","tension":"없음","audio":"있음","app":"있음","dock":"없음","macro":"없음","hotSwap":"불가능"},"pros":"퍼스트 파티를 능가하는 명품급 빌드 퀄리티: 가죽 질감의 후면 고무 그립과 실리콘 전면 코팅, 자석식 탈부착 페이스플레이트 지원\n하이브리드 후면 백버튼 4구: 안쪽 버튼은 마이크로 스위치, 바깥쪽 버튼은 텍타일 방식을 채택해 손가락 이동 동선에 맞춘 개별 클릭감 제공\n압도적인 출력의 파워 진동: 묵직하고 강력한 로터리 모터를 탑재해 손끝과 패드 전반에 전해지는 묵직한 타격 손맛 극대화\n하드웨어 오디오 편의성: 패드 하단 볼륨 조절 노브 및 마이크 음소거 버튼 탑재로 콘솔/PC 조작 편의성 제공","cons":"100대 수준의 낮은 스틱 해상도: 9비트 스틱 세팅으로 인해 실측 해상도가 108(스텝 레솔루션 0.009)에 묶여 미세한 FPS 정밀 조준 시 한계\nTMR 센서 및 메탈 셰프트 부재: 최신 TMR이 아닌 구형 홀이펙트 스틱을 사용하며, 플라스틱 셰프트 적용으로 인한 마찰 관리 필요\n소형 D-패드의 대각선 조작 난도: 십자키 규격이 다소 작고 텍타일 완충 레이어가 얇아 격투 게임 커맨드 및 대각선 입력 시 다소 뻑뻑함\n유선 전용 연결: 2.4GHz 무선 동글 및 블루투스를 지원하지 않는 순수 C타입 유선 전용 패드"},{"slug":"gamesir-nova-vision","name":"Gamesir Nova Vision","score":77,"thumb":"https://i.imgur.com/I2Wqi4b.jpg","stickMech":"HALL","wPoll":"1000","wStickLat":"3.12","wBtnLat":"2.22","dPoll":"1000","dStickLat":"5.39","dBtnLat":"5.03","bPoll":"115","bStickLat":"9.41","bBtnLat":"9.49","grades":{"stick":"C","btn":"B","dpad":"C","bumper":"C","trigger":"C","back":"B","durable":"B","grip":"B","gyro":"A","vibe":"C","inputlag":"S","price":"D"},"specs":{"stick":"HALL","btn":"멤브레인","trigger":"아날로그 / 디지털","dpad":"마이크로 스위치","bumper":"택타일","back":"택타일","backCount":"2개","extraBumper":"없음","gripVibe":"ERM","triggerVibe":"없음","tension":"있음","audio":"없음","app":"있음","dock":"있음","macro":"있음","hotSwap":"가능"},"pros":"유무선 3~10ms대 쾌적한 저지연 인풋렉: 유선 3ms 이내, 동글 5ms, 블루투스 10ms의 빠른 반응 속도로 스위치 및 PC 환경에서 지연 없는 조작 제공\n터치식 0.96인치 LCD 스크린 \u0026 충전독 동봉: 앱 구동 없이 컨트롤러 화면을 직접 눌러 연결 모드와 폴링레이트를 즉시 변경하며, 무선 충전 스탠드 기본 포함\n마이크로 스위치 듀얼 모드 트리거 탑재: 슈퍼노바와 달리 아날로그 홀이펙트 트리거에 마우스 클릭형 마이크로 스위치 스탑을 추가해 조작성 강화\n스틱 캡 회전형 30~80gf 장력 조절: 별도 도구나 플레이트 분리 없이 스틱 헤드를 돌려 간편하게 장력 조절 가능\n전작 대비 개선된 자이로 \u0026 쫄깃한 숄더 버튼: 모션 에이밍 감도가 향상된 6축 자이로 센서와 반발력이 뛰어난 텍타일 범퍼 적용","cons":"250대에 머무른 낮은 스틱 해상도: 구형 슈퍼노바와 동일한 250대 해상도 및 아쉬운 선형성으로 세밀한 에이밍 조절 시 한계 노출\n스위치에 부적합한 투박한 ERM 로터리 진동: 리니어(HD) 모터 대신 불규칙하고 거친 회전형 모터를 채택해 스위치 특유의 섬세한 진동 손맛 부재\n지문이 쉽게 묻는 터치 스크린 버튼: 물리 홈·메뉴 버튼을 스크린 터치로 통합하면서 조작 시 액정 표면에 지문이 과도하게 남음\n스틱 캡 분리 교체 불가: 스틱 헤드 회전식 장력 조절 구조로 인해 썸스틱 파츠 탈부착 커스텀 불가능\n동가격대 경쟁작 대비 모호한 포지셔닝: 리니어 보이스코일 진동을 갖춘 모바패드 치투 2(C2) 등 스위치 특화 경쟁 패드 대비 차별화 부족"},{"slug":"haptix1","name":"Gripure Haptix-1","score":76,"thumb":"https://img.youtube.com/vi/0PRnkK4_4-Q/hqdefault.jpg","stickMech":"CAPACITIVE","wPoll":"1000","wStickLat":"12.38","wBtnLat":"4.8","dPoll":"","dStickLat":"","dBtnLat":"","bPoll":"","bStickLat":"","bBtnLat":"","grades":{"stick":"C","btn":"A","dpad":"A","bumper":"C","trigger":"B","back":"A","durable":"B","grip":"S","gyro":"F","vibe":"A","inputlag":"B","price":"C"},"specs":{"stick":"CAPACITIVE","btn":"마이크로 스위치","trigger":"아날로그 / 디지털","dpad":"택타일","bumper":"택타일","back":"택타일","backCount":"2개","extraBumper":"없음","gripVibe":"ERM","triggerVibe":"없음","tension":"없음","audio":"없음","app":"없음","dock":"없음","macro":"없음","hotSwap":"가능"},"pros":"로터리 모터 종결급 진동: ERM 모터 특유의 덜덜거림을 잡고 묵직하고 부드러운 회전감을 구현한 1티어급 손맛\n고급스러운 베이비 스킨 코팅: 7만 원대에서 보기 힘든 매끄러운 특수 무광 코팅 및 탈부착 페이스플레이트 지원\n완성도 높은 물리 트리거 락: 마우스 클릭 수준의 즉각적인 반발력과 클릭감을 제공하는 숏 스트로크 락 탑재\n준수한 버튼 인풋렉: 유선 기준 액션 버튼 지연율 4.8ms로 일반적인 액션 및 캐주얼 게임 플레이에 충분한 반응 속도","cons":"전용 소프트웨어 부재로 인한 스펙 봉인: 8K 칩셋과 정전식 스틱(JL16)을 탑재했음에도 1,000Hz 및 9비트(해상도 250)에 강제 고정\n아쉬운 스틱 인풋렉: 스틱 지연율이 12.38ms 수준으로 측정되어 초저지연을 요구하는 e스포츠 FPS 경쟁전에는 부적합\n실사용 불가 수준의 자이로 센서: 닌텐도 스위치 및 모션 에이밍 시 심한 입력 지연으로 원활한 조작 불가\n극악의 사후 지원 및 펌웨어 업데이트: 전용 웹사이트가 없고 중국 위챗 계정을 통해 수동으로 펌웨어를 받아야 하는 폐쇄적 구조"},{"slug":"raikiri2","name":"Asus Raikiri 2","score":75,"thumb":"https://img.youtube.com/vi/6IzHp9EWw00/hqdefault.jpg","stickMech":"TMR","wPoll":"1000","wStickLat":"11","wBtnLat":"2.38","dPoll":"1000","dStickLat":"13.6","dBtnLat":"4.21","bPoll":"133","bStickLat":"23.3","bBtnLat":"14.1","grades":{"stick":"C","btn":"A","dpad":"C","bumper":"A","trigger":"B","back":"A","durable":"A","grip":"B","gyro":"-","vibe":"A","inputlag":"B","price":"F"},"specs":{"stick":"TMR","btn":"마이크로 스위치","trigger":"아날로그 / 디지털","dpad":"마이크로 스위치","bumper":"마이크로 스위치","back":"마이크로 스위치","backCount":"4개","extraBumper":"없음","gripVibe":"ERM","triggerVibe":"없음","tension":"없음","audio":"있음","app":"있음","dock":"없음","macro":"없음","hotSwap":"불가능"},"pros":"균형 잡힌 바디 럼블 진동: 그립 외곽이 아닌 하우징 안쪽에서 울려 퍼지며, 박스 개봉 초기 상태에서도 좌우 대칭 밸런스가 뛰어남\n휴대형 충전독 및 동글 수납: 컨트롤러 바디 내 전용 리시버 수납 홀과 전용 파우치 내 거치 상태로 충전 가능한 독특한 설계\n공식 엑스박스 무선 트라이모드: PC, 블루투스, 엑스박스 콘솔 환경을 넘나드는 공식 라이선스 호환성","cons":"평범한 스틱 인풋렉(10~14ms): 버튼 반응 속도(2ms)에 비해 스틱 지연율이 다소 늘어져 초고속 반응을 요구하는 경쟁전에는 아쉬움\n비싼 가격대: ROG 브랜드 프리미엄이 반영되어 정가 기준 약 23만 원대에 형성, 가성비 관점에서의 진입장벽 높음\n스틱 셰프트 내구성 불안: 메탈 셰프트가 아닌 플라스틱 기둥을 채택해 강한 입력 시 스틱 기둥이 미세하게 휘어지는 현상 발생\n자이로 및 임펄스(트리거) 진동 미지원: 엑스박스 규격 특성상 자이로 센서가 빠져 있으며, 플래그십급 가격대임에도 트리거 진동 모터 미탑재"},{"slug":"hypershadowd4","name":"Acegamer Hypershadow D4","score":73,"thumb":"https://img.youtube.com/vi/ZlExbEXXVQs/hqdefault.jpg","stickMech":"TMR","wPoll":"1000","wStickLat":"2.98","wBtnLat":"6.13","dPoll":"1000","dStickLat":"26.5","dBtnLat":"12","bPoll":"150","bStickLat":"24.7","bBtnLat":"14.4","grades":{"stick":"S","btn":"S","dpad":"S","bumper":"S","trigger":"B","back":"C","durable":"A","grip":"A","gyro":"F","vibe":"F","inputlag":"C","price":"C"},"specs":{"stick":"TMR","btn":"마이크로 스위치","trigger":"아날로그 / 디지털","dpad":"멤브레인","bumper":"마이크로 스위치","back":"택타일","backCount":"4개","extraBumper":"없음","gripVibe":"ERM","triggerVibe":"있음","tension":"없음","audio":"있음","app":"없음","dock":"없음","macro":"있음","hotSwap":"가능"},"pros":"JS13 TMR 스틱 기본 탑재: 별도 개조 없이 플스 대칭형 배열에서 쏠림(드리프트) 없는 고정밀 TMR 센서 사용\n우수한 D-패드 조작감: 듀얼센스 방식의 멤브레인을 채택해 격투 게임 등에서 오입력 없는 부드러운 대각선 및 회전 커맨드 입력 지원 (원형 패드 교체 가능)\n쫀득한 액션 버튼 키감: 리퀴드 실리콘과 마이크로 스위치를 결합해 약 100gf의 부담 없는 압력과 레이저 특유의 쫄깃한 반발력 구현","cons":"치명적인 무선(동글) 지연율: 2.4GHz 동글 무선 연결 시 스틱 인풋렉이 26.46ms까지 밀려 경쟁전 플레이 불가\n낮은 스틱 해상도: JS13 스틱을 탑재했음에도 칩셋 해상도가 400 수준(스텝 레솔루션 0.03)에 머물러 미세 에이밍 한계\n묻히는 햅틱 트리거 진동: 트리거에 햅틱 모터를 넣었으나 강도가 지나치게 약해 강한 그립 로터리 진동에 완전히 파묻힘\n아쉬운 하드웨어 디테일: 다소 미끄러운 썸스틱 고무 퀄리티, 마감되지 않은 후면 나사 홀, PC 연결 시 마우스로 작동하지 않는 전면 터치패드"},{"slug":"gp7","name":"Xenics Titan GP7","score":73,"thumb":"https://img.youtube.com/vi/s5sywlGhoL8/hqdefault.jpg","stickMech":"HALL","wPoll":"1000","wStickLat":"16.68","wBtnLat":"5.64","dPoll":"1000","dStickLat":"99.34","dBtnLat":"13.3","bPoll":"160","bStickLat":"106.49","bBtnLat":"17.62","grades":{"stick":"C","btn":"B","dpad":"B","bumper":"B","trigger":"B","back":"B","durable":"A","grip":"A","gyro":"D","vibe":"B","inputlag":"F","price":"B"},"specs":{"stick":"HALL","btn":"멤브레인","trigger":"아날로그 / 디지털","dpad":"택타일","bumper":"택타일","back":"택타일","backCount":"2개","extraBumper":"없음","gripVibe":"ERM","triggerVibe":"없음","tension":"없음","audio":"없음","app":"없음","dock":"있음","macro":"있음","hotSwap":"가능"},"pros":"물리적 ABXY 배열 스위칭: 전면 커버를 열어 스위치와 PC/Xbox 간 버튼 각인을 물리적으로 손쉽게 전환 가능\n동글 수납 및 충전독 동봉: 컨트롤러 바디 내부에 2.4GHz 무선 리시버를 보관할 수 있으며, 거치형 충전 스탠드 기본 제공\n균형 잡힌 좌우 대칭 진동: 저가형 로터리 모터 특유의 심한 비대칭 편차를 잡고 균일한 햅틱 밀도 구현\n준수한 스틱 비상칭 및 선형성: 홀이펙트 센서 기준 준수한 원형성(서클 에러 0.4%)과 0.005 스텝 레솔루션 유지","cons":"200 수준의 낮은 스틱 해상도: 12비트 지원 스펙과 달리 실측 200대에 묶인 해상도로 정밀 FPS 조준에 아쉬움\nTMR 센서 부재: 6만 원대 경쟁작들이 TMR 센서(JS13 등)를 도입하는 추세와 달리 구형 홀이펙트 스틱 고수\n무선 연결 시 지연율(인풋렉) 상승: 유선 15ms 대비 무선 환경에서 지연 속도가 크게 증가하여 반응성 저하\n플라스틱 스틱 셰프트 마찰음: 메탈 셰프트가 적용되지 않아 스틱 회전 시 사각거리는 마찰 소음 및 이물감 발생"},{"slug":"g6prov2","name":"Machenike G6 Pro V2","score":71,"thumb":"https://img.youtube.com/vi/a4nLcJwoo-Q/hqdefault.jpg","stickMech":"TMR","wPoll":"1000","wStickLat":"10.8","wBtnLat":"6.12","dPoll":"1000","dStickLat":"33.2","dBtnLat":"14.1","bPoll":"125","bStickLat":"66.9","bBtnLat":"20.9","grades":{"stick":"C","btn":"B","dpad":"B","bumper":"C","trigger":"D","back":"D","durable":"B","grip":"B","gyro":"C","vibe":"B","inputlag":"D","price":"D"},"specs":{"stick":"TMR","btn":"멤브레인","trigger":"아날로그 / 디지털","dpad":"멤브레인","bumper":"멤브레인","back":"택타일","backCount":"4개","extraBumper":"없음","gripVibe":"LRA","triggerVibe":"없음","tension":"있음","audio":"없음","app":"있음","dock":"없음","macro":"있음","hotSwap":"가능"},"pros":"PC 환경 공식 연동 HD 리니어 진동: 닌텐도 스위치뿐만 아니라 PC 환경에서도 섬세하고 밀도 높은 HD 햅틱 피드백 전달\n굴리킷 GL18 TMR 스틱 탑재: 오차 없는 서클 에러(0%)와 FPS 조준선 정렬에 최적화된 우수한 스틱 선형성 확보\n물리적 스틱 장력 조절(40~80gf): 썸스틱 내부 핀 스크루 회전을 통해 취향에 맞는 아날로그 텐션 세팅 가능\n물리적 ABXY 배열 전환 핫스왑: 핀 조작을 통해 스위치와 PC(Xbox) 버튼 각인을 하드웨어적으로 즉각 맞교체 가능\nTMR 센서 트리거 및 준수한 그립감: 홀이펙트보다 정밀한 TMR 트리거 적용 및 실리콘 코팅 기반의 260g 경량 하우징","cons":"동글 무선 인풋렉 붕괴(33ms): 2.4GHz 동글 무선 환경에서 스틱 지연율 33.66ms, 버튼 지연율 16.23ms로 치솟아 실전 FPS 경쟁전 불가\n광축 스위치 제외 및 유선 지연율 증가: 전작 G5 Pro v2의 1ms 광축 대신 멤브레인 스위치를 채택해 유선 스틱 지연율도 10.2ms(버튼 9.35ms)로 둔화\n미흡한 후면 백버튼 인체공학 설계: 중앙 돌출형 백버튼 배치로 인해 손가락이 파지선 중간에 걸리며, 바깥쪽 2개 버튼이 멤브레인으로 처리되어 둔탁함\n소프트웨어 숏 컷에 그친 헤어 트리거: 물리 마이크로 스위치 단축 제동이 아닌 단순 소프트웨어 데드존 단축 방식(헤어락)에 불과함"},{"slug":"g80ultra","name":"Thunderobot G80 Ultra","score":70,"thumb":"https://img.youtube.com/vi/FEFcRVlVeM4/hqdefault.jpg","stickMech":"MODULAR","wPoll":"1000","wStickLat":"12.1","wBtnLat":"6.23","dPoll":"500","dStickLat":"39.2","dBtnLat":"14.5","bPoll":"125","bStickLat":"24","bBtnLat":"21.1","grades":{"stick":"C","btn":"B","dpad":"B","bumper":"D","trigger":"C","back":"C","durable":"C","grip":"C","gyro":"C","vibe":"C","inputlag":"C","price":"D"},"specs":{"stick":"MODULAR","btn":"마이크로 스위치","trigger":"아날로그 / 디지털","dpad":"택타일","bumper":"택타일","back":"택타일","backCount":"2개","extraBumper":"있음","gripVibe":"ERM","triggerVibe":"있음","tension":"없음","audio":"있음","app":"있음","dock":"있음","macro":"있음","hotSwap":"가능"},"pros":"스틱 모듈 교체형 텐션 조절: 텐션 저항(35gf, 65gf, 85gf)이 다른 스틱 모듈을 취향에 맞게 물리적으로 교체 가능 (TMR 모듈 별도 호환)\n4모터 임펄스 트리거 진동: 그립 모터와 트리거 진동 모터를 모두 탑재해 포르자 등 레이싱 게임에서 우수한 타격 피드백 전달","cons":"무선 동글 500Hz 제한 및 인풋렉 저하: 유선(1,000Hz, 12ms)과 달리 동글 무선 연결 시 500Hz로 강제 제한되며 지연율 급증\n구형 스틱 센서 탑재: 최신 JS13 Pro 대신 구형 JS20 계열 홀이펙트 센서를 기본 장착해 정밀 에이밍 선형성 평이\n스펙 대비 애매한 10만 원대 가격: 베이더 5 프로, G7 프로 등 경쟁 기종 대비 독보적인 성능 강점이 없어 가격 경쟁력 약화\n조잡한 숄더 버튼 클릭감: 텍타일 스위치를 적용했으나 내부 부품 유격으로 인해 클릭 시 덜그럭거리는 조작 이물감 발생\n매크로 기능 미지원: 전용 모바일 앱(키링커)을 지원함에도 단순 키 매핑과 터보만 가능하며 콤보 매크로 저장 불가"},{"slug":"raijuv3","name":"Razer Raiju V3","score":67,"thumb":"https://img.youtube.com/vi/wlA3TkNMzoo/hqdefault.jpg","stickMech":"TMR","wPoll":"2000","wStickLat":"5.47","wBtnLat":"2.45","dPoll":"500","dStickLat":"24.6","dBtnLat":"8.51","bPoll":"","bStickLat":"","bBtnLat":"","grades":{"stick":"D","btn":"A","dpad":"A","bumper":"A","trigger":"B","back":"A","durable":"A","grip":"B","gyro":"-","vibe":"-","inputlag":"F","price":"F"},"specs":{"stick":"TMR","btn":"마이크로 스위치","trigger":"아날로그 / 디지털","dpad":"마이크로 스위치","bumper":"마이크로 스위치","back":"마이크로 스위치","backCount":"4개","extraBumper":"마이크로 스위치","gripVibe":"없음","triggerVibe":"없음","tension":"없음","audio":"있음","app":"있음","dock":"없음","macro":"없음","hotSwap":"불가능"},"pros":"TMR 센서 스틱 탑재: 알프스 가변저항 스틱을 고수해 쏠림 내구도 이슈가 있는 듀얼센스 엣지 대비 장기적인 수명 우위 확보\n유선 2~5ms 준수한 저지연: 2,000Hz 폴링레이트 기반 유선 스틱 5ms, 액션 버튼 2ms로 PC 및 PS5 유선 e스포츠에 최적화\n총 6개의 확장 매핑 버튼: 손가락 동선에 맞춘 후면 4구 백버튼과 즉각적인 반응을 돕는 상단 마이크로 스위치 범퍼 2구 지원\n쫀득한 메카택타일 액션 버튼: 205gf의 높은 키압과 특유의 찰진 반발력으로 오입력을 억제하고 명확한 클릭감 제공","cons":"진동 모터 전면 삭제: 29만 원대 플래그십 기종임에도 소니 라이선스 제약으로 인해 그립 및 트리거 진동이 완전히 제거됨\n동글 무선 인풋렉 급증(24ms): 유선(5ms) 대비 2.4GHz 무선 동글 연결 시 스틱 지연율이 24ms(버튼 8.2ms)로 치솟아 무선 성능 취약\n200대 수준의 낮은 스틱 해상도: 11~12비트 대역폭 지원 대비 실측 해상도가 203에 머물고 비대칭 원형성 편차 잔존\n플라스틱 스틱 셰프트 채택: 메탈 기둥이 아닌 플라스틱 셰프트를 적용해 격한 스틱 조작 시 마찰 마모 관리 필요\n제한적인 버튼 매핑 및 호환성: 소프트웨어 내 단일 키 매핑만 지원(다중 콤보/매크로 미지원)하며 스위치/모바일 기기 미지원"},{"slug":"xbox-nano","name":"XBOX Nano","score":65,"thumb":"https://img.youtube.com/vi/azfIHH6bvOM/hqdefault.jpg","stickMech":"ALPS","wPoll":"140","wStickLat":"","wBtnLat":"","dPoll":"","dStickLat":"","dBtnLat":"","bPoll":"","bStickLat":"","bBtnLat":"","grades":{"stick":"F","btn":"B","dpad":"C","bumper":"D","trigger":"B","back":"-","durable":"D","grip":"C","gyro":"-","vibe":"-","inputlag":"-","price":"F"},"specs":{"stick":"ALPS","btn":"멤브레인","trigger":"아날로그","dpad":"택타일","bumper":"택타일","back":"없음","backCount":"없음","extraBumper":"없음","gripVibe":"없음","triggerVibe":"없음","tension":"없음","audio":"없음","app":"있음","dock":"없음","macro":"없음","hotSwap":"불가능"},"pros":"99g 초경량 포켓 사이즈: 스마트폰보다 작은 5인치 크기로 외출 및 여행 시 극상의 휴대성 제공\n풀 사이즈 엑스박스 레이아웃 유지: 초소형 폼팩터임에도 D-패드, 아날로그 스틱, 범퍼, 트리거 등 핵심 조작계 누락 없이 구현\n클라우드 스트리밍 최적화 저지연: 게임패스 클라우드 다이렉트 연결 기반의 준수한 무선 반응 속도 확보\n엑스박스 공식 무선 \u0026 블루투스 지원: Xbox Series X|S, One 콘솔부터 PC, 모바일, 스마트 TV까지 무선 직결 지원\n탄탄한 하우징 완성도: 초소형 바디임에도 MS 퍼스트 파티다운 유격 없는 깔끔한 마감 퀄리티","cons":"진동 모터 전면 배제: 7만 원대 가격임에도 햅틱 및 럼블 진동 모터가 완전히 빠져 게임 내 손맛 부재\n\n구형 전위차계(가변저항) 스틱 탑재: TMR 및 홀이펙트 센서 미적용으로 조작 마모에 따른 스틱 쏠림(드리프트) 취약\n\n7만 원대의 아쉬운 가성비: 진동과 TMR 스틱이 빠진 미니 패드임에도 50달러(국내 약 7만 원)에 달하는 가격 부담\n\n약 5시간의 짧은 배터리 타임: 소형 내장 배터리 탑재로 연속 구동 시간이 5시간 안팎에 그쳐 잦은 충전 필요\n\n성인 손 파지 시 손목·손가락 피로감: 협소한 쉘 구조로 인해 30분 이상 연속 플레이 시 손가락 경련 및 피로 누적"}];
     const PAD_BY_SLUG = {};
-    COMPARE_PADS.forEach(function(p) { PAD_BY_SLUG[p.slug] = p; });
-
+    COMPARE_PADS.forEach(p => { PAD_BY_SLUG[p.slug] = p; });
     const GRADE_RANK = { S: 6, A: 5, B: 4, C: 3, D: 2, F: 1 };
     const GRADE_CLASS = { S: 'tier-s', A: 'tier-a', B: 'tier-b', C: 'tier-c', F: 'tier-f' };
-    let currentLang = 'ko';
-    try { currentLang = localStorage.getItem('wiseplay_lang') || 'ko'; } catch (e) {}
-    const translationCache = {};
-
-    const I18N_CMP = {
-      ko: {
-        contactText: "비즈니스 문의", navTactics: "Tactics (전술 DB) ▾", navController: "Controller (패드 벤치마크) ▾", navMeta: "🔥 Daily Meta", navCompare: "⚔️ 패드 1:1 비교기", navTester: "🕹️ 웹 패드 자가 테스트",
-        heroTitle: "⚔️ 게이밍 패드 1:1 스펙·레이턴시 정밀 비교기",
-        heroDesc: "WISEPLAY에서 직접 계측한 " + COMPARE_PADS.length + "종 컨트롤러의 유·무선 인풋랙(ms), 폴링레이트(Hz), 12개 티어 등급 및 16개 하드웨어 사양을 한눈에 비교하세요.",
-        copyBtn: "🔗 비교 링크 복사", copiedBtn: "✅ 링크 복사 완료!",
-        detailLink: "상세 벤치마크 리뷰 보기 →",
-        secLatTitle: "⚡ 3대 연결 모드 레이턴시 & 폴링레이트 실측 대결",
-        secLatHint: "지연율(ms)은 낮을수록, 폴링레이트(Hz)는 높을수록 우수",
-        modeWired: "🔌 유선 (Wired)", modeDongle: "📡 2.4GHz 동글 (Dongle)", modeBt: "🔵 블루투스 (Bluetooth)",
-        metricPoll: "폴링레이트", metricStickLat: "스틱 레이턴시", metricBtnLat: "버튼 레이턴시", unsupported: "미지원",
-        secTierTitle: "🏆 12개 세부 항목 티어 등급 비교 (S ~ F)",
-        thCategory: "평가 항목", thSpecItem: "스펙 항목",
-        winLabel: "우세", tieLabel: "동률",
-        secSpecTitle: "📊 16개 하드웨어 스펙 정밀 비교",
-        diffOnly: "다른 스펙만 보기",
-        sameAllSpecs: "두 패드의 모든 하드웨어 스펙이 동일합니다.",
-        secProsTitle: "⚖️ 실측 기반 장단점 나란히 보기",
-        prosLabel: "[장점]", consLabel: "[단점]",
-        guideTitle: "📘 게이밍 컨트롤러 1:1 비교 시 핵심 체크 포인트",
-        guideH1: "1. 폴링레이트(Hz)보다 실제 스틱·버튼 레이턴시(ms)",
-        guideP1: "스펙표에 1,000Hz 또는 8,000Hz가 표기되어 있어도 내부 칩셋 처리 속도에 따라 실제 입력 지연(ms)은 2ms에서 20ms 이상까지 크게 벌어집니다. 경쟁형 축구·FPS 게임에서는 유선 및 2.4GHz 동글 기준 5ms 미만의 제품을 우선 비교하는 것이 체감에 가장 직접적입니다.",
-        guideH2: "2. 스틱 센서(TMR·홀이펙트·정전식)와 버튼 스위치 성향",
-        guideP2: "내구성과 쏠림 방지 면에서는 TMR과 정전식, 홀이펙트 센서가 유리하며, 액션 버튼과 D패드는 손가락 피로도가 적은 멤브레인 방식과 즉각적인 클릭감을 주는 마이크로 스위치 방식 중 본인 플레이 스타일에 맞는 구성을 선택해야 합니다.",
-        grades: { stick: "스틱", btn: "버튼", dpad: "D패드", bumper: "범퍼", trigger: "트리거", back: "백버튼", durable: "내구성", grip: "그립감", gyro: "자이로", vibe: "진동", inputlag: "인풋랙", price: "가격" },
-        specs: { stick: "스틱 센서", btn: "액션 버튼", trigger: "트리거", dpad: "D패드", bumper: "범퍼", back: "백버튼 스위치", backCount: "백버튼 수", extraBumper: "추가 범퍼", gripVibe: "그립 진동", triggerVibe: "트리거 진동", tension: "스틱 장력 조절", audio: "오디오 잭", app: "PC 전용 앱", dock: "충전독", macro: "매크로", hotSwap: "스위치 호환" }
-      },
-      en: {
-        contactText: "Contact & Partnership", navTactics: "Tactics DB ▾", navController: "Controller Benchmarks ▾", navMeta: "🔥 Daily Meta", navCompare: "⚔️ 1:1 Pad Compare", navTester: "🕹️ Gamepad Tester",
-        heroTitle: "⚔️ 1:1 Controller Spec & Latency Comparison",
-        heroDesc: "Compare wired/wireless input lag (ms), polling rate (Hz), 12 tier grades, and 16 hardware specs across " + COMPARE_PADS.length + " measured controllers.",
-        copyBtn: "🔗 Copy Compare Link", copiedBtn: "✅ Link Copied!",
-        detailLink: "View Full Benchmark Review →",
-        secLatTitle: "⚡ 3-Mode Latency & Polling Rate Showdown",
-        secLatHint: "Lower latency (ms) & higher polling rate (Hz) win",
-        modeWired: "🔌 Wired", modeDongle: "📡 2.4GHz Dongle", modeBt: "🔵 Bluetooth",
-        metricPoll: "Polling Rate", metricStickLat: "Stick Latency", metricBtnLat: "Button Latency", unsupported: "N/A",
-        secTierTitle: "🏆 12-Category Tier Grade Comparison (S ~ F)",
-        thCategory: "Category", thSpecItem: "Specification",
-        winLabel: "Wins", tieLabel: "Ties",
-        secSpecTitle: "📊 16 Hardware Specs Comparison",
-        diffOnly: "Show differences only",
-        sameAllSpecs: "All hardware specs are identical between these two controllers.",
-        secProsTitle: "⚖️ Measured Pros & Cons Side-by-Side",
-        prosLabel: "[Pros]", consLabel: "[Cons]",
-        guideTitle: "📘 Key Factors When Comparing Gaming Controllers",
-        guideH1: "1. Real Stick & Button Latency (ms) Over Advertised Polling Rate (Hz)",
-        guideP1: "Even if a spec sheet advertises 1,000Hz or 8,000Hz, real-world input lag can range from under 2ms to over 20ms depending on chipset firmware. For competitive football and FPS games, prioritize controllers under 5ms on wired and 2.4GHz dongle modes.",
-        guideH2: "2. Stick Sensors (TMR · Hall Effect · Capacitive) & Switch Feel",
-        guideP2: "TMR, capacitive, and Hall Effect sensors prevent stick drift over time, while membrane vs. micro-switch buttons offer a trade-off between quiet comfort and crisp tactile actuation.",
-        grades: { stick: "Sticks", btn: "Buttons", dpad: "D-Pad", bumper: "Bumpers", trigger: "Triggers", back: "Back Buttons", durable: "Durability", grip: "Ergonomics", gyro: "Gyro", vibe: "Vibration", inputlag: "Input Lag", price: "Value" },
-        specs: { stick: "Stick Sensor", btn: "Face Buttons", trigger: "Triggers", dpad: "D-Pad", bumper: "Bumpers", back: "Back Switch", backCount: "Back Button Count", extraBumper: "Extra Bumpers", gripVibe: "Grip Rumble", triggerVibe: "Trigger Rumble", tension: "Tension Adjustment", audio: "3.5mm Audio", app: "PC Software", dock: "Charging Dock", macro: "Macros", hotSwap: "Switch Compat." }
-      },
-      vi: {
-        contactText: "Liên hệ hợp tác", navTactics: "Chiến thuật (DB) ▾", navController: "Tay cầm (Benchmark) ▾", navMeta: "🔥 Daily Meta", navCompare: "⚔️ So sánh tay cầm 1:1", navTester: "🕹️ Kiểm tra tay cầm Web",
-        heroTitle: "⚔️ So Sánh Thông Số & Độ Trễ Tay Cầm 1:1",
-        heroDesc: "So sánh trực tiếp độ trễ có dây/không dây (ms), Polling Rate (Hz), 12 hạng mục đánh giá và 16 thông số phần cứng của " + COMPARE_PADS.length + " mẫu tay cầm.",
-        copyBtn: "🔗 Sao chép link so sánh", copiedBtn: "✅ Đã sao chép!",
-        detailLink: "Xem chi tiết bài đánh giá →",
-        secLatTitle: "⚡ Đối Đầu Độ Trễ & Polling Rate 3 Chế Độ",
-        secLatHint: "Độ trễ (ms) càng thấp, Polling Rate (Hz) càng cao càng tốt",
-        modeWired: "🔌 Có dây (Wired)", modeDongle: "📡 Đầu thu 2.4GHz (Dongle)", modeBt: "🔵 Bluetooth",
-        metricPoll: "Polling Rate", metricStickLat: "Độ trễ cần analog", metricBtnLat: "Độ trễ nút bấm", unsupported: "Không hỗ trợ",
-        secTierTitle: "🏆 So Sánh Hạng Mục Đánh Giá (S ~ F)",
-        thCategory: "Hạng mục", thSpecItem: "Thông số",
-        winLabel: "Thắng", tieLabel: "Hòa",
-        secSpecTitle: "📊 So Sánh 16 Thông Số Phần Cứng",
-        diffOnly: "Chỉ hiện điểm khác biệt",
-        sameAllSpecs: "Hai tay cầm có thông số phần cứng giống hệt nhau.",
-        secProsTitle: "⚖️ Ưu & Nhược Điểm Thực Đo",
-        prosLabel: "[Ưu điểm]", consLabel: "[Nhược điểm]",
-        guideTitle: "📘 Điểm Cần Lưu Ý Khi So Sánh Tay Cầm Chơi Game",
-        guideH1: "1. Độ trễ thực tế (ms) quan trọng hơn thông số Polling Rate (Hz)",
-        guideP1: "Dù quảng cáo 1.000Hz hay 8.000Hz, độ trễ thực tế vẫn có thể chênh lệch từ dưới 2ms đến hơn 20ms. Với game đối kháng như FC Online hay FPS, hãy ưu tiên tay cầm dưới 5ms ở chế độ có dây và 2.4GHz.",
-        guideH2: "2. Cảm biến cần (TMR · Hall Effect · Điện dung) & loại nút bấm",
-        guideP2: "Cảm biến TMR, điện dung và Hall Effect giúp chống trôi cần bền bỉ, trong khi nút cao su (membrane) êm ái còn nút cơ (micro-switch) cho phản hồi nảy và nhanh hơn.",
-        grades: { stick: "Cần Analog", btn: "Nút bấm", dpad: "Phím D-Pad", bumper: "Nút RB/LB", trigger: "Cò Trigger", back: "Nút lưng", durable: "Độ bền", grip: "Cảm giác cầm", gyro: "Con quay Gyro", vibe: "Độ rung", inputlag: "Độ trễ", price: "Giá trị/Giá" },
-        specs: { stick: "Cảm biến cần", btn: "Nút hành động", trigger: "Cò Trigger", dpad: "D-Pad", bumper: "Bumper", back: "Loại nút lưng", backCount: "Số nút lưng", extraBumper: "Nút vai phụ", gripVibe: "Rung tay cầm", triggerVibe: "Rung cò", tension: "Chỉnh lực cần", audio: "Cổng tai nghe", app: "Phần mềm PC", dock: "Đế sạc", macro: "Macro", hotSwap: "Tương thích Switch" }
-      },
-      th: {
-        contactText: "ติดต่อธุรกิจ", navTactics: "แผนการเล่น (DB) ▾", navController: "จอยคอนโทรลเลอร์ (Benchmark) ▾", navMeta: "🔥 Daily Meta", navCompare: "⚔️ เปรียบเทียบจอย 1:1", navTester: "🕹️ ทดสอบจอยบนเว็บ",
-        heroTitle: "⚔️ เปรียบเทียบสเปกและค่าดีเลย์จอยเกม 1:1",
-        heroDesc: "เปรียบเทียบค่า Input Lag (ms), Polling Rate (Hz), ระดับคะแนน 12 ด้าน และสเปกฮาร์ดแวร์ 16 รายการจากจอยที่ทดสอบจริง " + COMPARE_PADS.length + " รุ่น",
-        copyBtn: "🔗 คัดลอกลิงก์เปรียบเทียบ", copiedBtn: "✅ คัดลอกแล้ว!",
-        detailLink: "ดูผลทดสอบฉบับเต็ม →",
-        secLatTitle: "⚡ วัดความเร็ว Latency และ Polling Rate 3 โหมด",
-        secLatHint: "ค่าดีเลย์ (ms) ยิ่งต่ำยิ่งดี · Polling Rate (Hz) ยิ่งสูงยิ่งดี",
-        modeWired: "🔌 เสียบสาย (Wired)", modeDongle: "📡 ดองเกิล 2.4GHz (Dongle)", modeBt: "🔵 บลูทูธ (Bluetooth)",
-        metricPoll: "Polling Rate", metricStickLat: "ดีเลย์แกนอนาล็อก", metricBtnLat: "ดีเลย์ปุ่มกด", unsupported: "ไม่รองรับ",
-        secTierTitle: "🏆 เปรียบเทียบระดับคะแนน 12 ด้าน (S ~ F)",
-        thCategory: "หมวดประเมิน", thSpecItem: "รายการสเปก",
-        winLabel: "ชนะ", tieLabel: "เสมอ",
-        secSpecTitle: "📊 เปรียบเทียบสเปกฮาร์ดแวร์ 16 รายการ",
-        diffOnly: "แสดงเฉพาะจุดที่ต่างกัน",
-        sameAllSpecs: "จอยทั้งสองรุ่นมีสเปกฮาร์ดแวร์เหมือนกันทุกประการ",
-        secProsTitle: "⚖️ เทียบจุดเด่นและข้อเสียจากการทดสอบจริง",
-        prosLabel: "[จุดเด่น]", consLabel: "[ข้อเสีย]",
-        guideTitle: "📘 จุดสำคัญที่ควรดูเมื่อเปรียบเทียบจอยเกม",
-        guideH1: "1. ค่าดีเลย์จริง (ms) สำคัญกว่าตัวเลข Polling Rate (Hz)",
-        guideP1: "แม้สเปกจะระบุ 1,000Hz หรือ 8,000Hz แต่ความหน่วงจริงอาจต่างกันตั้งแต่ไม่ถึง 2ms ไปจนถึงกว่า 20ms สำหรับเกมแข่งขันอย่าง FC Online หรือ FPS ควรเลือกรุ่นที่ต่ำกว่า 5ms ในโหมดสายและ 2.4GHz",
-        guideH2: "2. เซ็นเซอร์อนาล็อก (TMR · Hall Effect · Capacitive) และสวิตช์ปุ่ม",
-        guideP2: "เซ็นเซอร์ TMR, Capacitive และ Hall Effect ช่วยป้องกันอาการแกนเดินเอง ส่วนปุ่มยาง Membrane จะนุ่มเงียบ ขณะที่ Micro-switch จะตอบสนองไวและคลิกชัด",
-        grades: { stick: "อนาล็อก", btn: "ปุ่มกด", dpad: "ปุ่มทิศทาง", bumper: "ปุ่ม LB/RB", trigger: "ไกปืน Trigger", back: "ปุ่มหลัง", durable: "ความทนทาน", grip: "การจับถือ", gyro: "ไจโรสโคป", vibe: "ระบบสั่น", inputlag: "ความไวตอบสนอง", price: "ความคุ้มค่า" },
-        specs: { stick: "เซ็นเซอร์สติ๊ก", btn: "ปุ่มหลัก", trigger: "ไกปืน", dpad: "D-Pad", bumper: "Bumper", back: "สวิตช์ปุ่มหลัง", backCount: "จำนวนปุ่มหลัง", extraBumper: "ปุ่มบนเสริม", gripVibe: "สั่นด้ามจับ", triggerVibe: "สั่นไกปืน", tension: "ปรับความหนืด", audio: "ช่องหูฟัง", app: "แอป PC", dock: "แท่นชาร์จ", macro: "มาโคร", hotSwap: "รองรับ Switch" }
-      }
-    };
-
-    function esc(str) {
-      if (!str) return '';
-      return String(str).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-    }
-
+    const GRADE_LABELS = { stick: '스틱', btn: '버튼', dpad: 'D패드', bumper: '범퍼', trigger: '트리거', back: '백버튼', durable: '내구성', grip: '그립감', gyro: '자이로', vibe: '진동', inputlag: '인풋랙', price: '가격' };
+    const SPEC_LABELS = { stick: '스틱 센서', btn: '액션 버튼', trigger: '트리거', dpad: 'D패드', bumper: '범퍼', back: '백버튼 스위치', backCount: '백버튼 수', extraBumper: '추가 범퍼', gripVibe: '그립 진동', triggerVibe: '트리거 진동', tension: '스틱 장력 조절', audio: '오디오 잭', app: 'PC 전용 앱', dock: '충전독', macro: '매크로', hotSwap: '스위치 호환' };
+    function esc(str) { return str ? String(str).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;') : ''; }
     function handleBrandClick(e) { e.preventDefault(); window.location.href = '/'; }
     function switchTab(tab) { window.location.href = tab === 'pads' ? '/#controller' : '/#tactics'; }
     function changeSort(tab, mode) { window.location.href = tab === 'pads' ? '/#controller' : '/#tactics'; }
-
-    async function translateDynamicText(text, targetLang) {
-      if (!text || text === '-' || targetLang === 'ko') return text;
-      const cacheKey = targetLang + '_' + text;
-      if (translationCache[cacheKey]) return translationCache[cacheKey];
-      try {
-        const res = await fetch('https://translate.googleapis.com/translate_a/single?client=gtx&sl=ko&tl=' + targetLang + '&dt=t&q=' + encodeURIComponent(text));
-        const data = await res.json();
-        const translated = data[0].map(function(item) { return item[0]; }).join('');
-        translationCache[cacheKey] = translated;
-        return translated;
-      } catch (e) { return text; }
-    }
-
-    function applyLangUi() {
-      const t = I18N_CMP[currentLang] || I18N_CMP.ko;
-      document.querySelectorAll('.lang-btn').forEach(function(btn) {
-        btn.classList.toggle('active', btn.id === 'btn-lang-' + currentLang);
-      });
-      const setTxt = function(id, val) { const el = document.getElementById(id); if (el) el.innerText = val; };
-      document.querySelectorAll('.t-contact-text').forEach(function(el) { el.innerText = t.contactText; });
-      setTxt('tabNavTactics', t.navTactics);
-      setTxt('tabNavPads', t.navController);
-      setTxt('tabNavMeta', t.navMeta);
-      setTxt('tabNavCompare', t.navCompare);
-      setTxt('tabNavTester', t.navTester);
-      setTxt('cmpHeroTitle', t.heroTitle);
-      setTxt('cmpHeroDesc', t.heroDesc);
-      setTxt('copyCompareBtn', t.copyBtn);
-      setTxt('cmpSecLatTitle', t.secLatTitle);
-      setTxt('cmpSecLatHint', t.secLatHint);
-      setTxt('cmpSecTierTitle', t.secTierTitle);
-      setTxt('cmpSecSpecTitle', t.secSpecTitle);
-      setTxt('cmpDiffOnlyText', t.diffOnly);
-      setTxt('cmpSecProsTitle', t.secProsTitle);
-      setTxt('cmpGuideTitle', t.guideTitle);
-      setTxt('cmpGuideH1', t.guideH1);
-      setTxt('cmpGuideP1', t.guideP1);
-      setTxt('cmpGuideH2', t.guideH2);
-      setTxt('cmpGuideP2', t.guideP2);
-    }
-
-    function setLang(lang) {
-      currentLang = lang;
-      try { localStorage.setItem('wiseplay_lang', lang); } catch (e) {}
-      applyLangUi();
-      renderCompare();
-    }
-
+    function setLang(lang) { try { localStorage.setItem('wiseplay_lang', lang); } catch(e) {} }
     function initSelectors() {
-      const selA = document.getElementById('padSelectA');
-      const selB = document.getElementById('padSelectB');
-      if (selA.options.length === 0) {
-        const opts = COMPARE_PADS.map(function(p) {
-          return '<option value="' + esc(p.slug) + '">[' + p.score + '] ' + esc(p.name) + ' (' + esc(p.stickMech) + ')</option>';
-        }).join('');
-        selA.innerHTML = opts;
-        selB.innerHTML = opts;
-      }
-
+      const selA = document.getElementById('padSelectA'), selB = document.getElementById('padSelectB');
       const params = new URLSearchParams(window.location.search);
-      const qA = params.get('a');
-      const qB = params.get('b');
-
-      if (qA && PAD_BY_SLUG[qA]) selA.value = qA;
-      if (qB && PAD_BY_SLUG[qB]) selB.value = qB;
-      if (selA.value === selB.value && COMPARE_PADS.length > 1) {
-        selB.value = COMPARE_PADS.find(function(p) { return p.slug !== selA.value; }).slug;
-      }
+      if (params.get('a') && PAD_BY_SLUG[params.get('a')]) selA.value = params.get('a');
+      if (params.get('b') && PAD_BY_SLUG[params.get('b')]) selB.value = params.get('b');
+      if (selA.value === selB.value && COMPARE_PADS.length > 1) selB.value = COMPARE_PADS.find(p => p.slug !== selA.value).slug;
       renderCompare();
     }
-
     function onSelectChange() {
-      const a = document.getElementById('padSelectA').value;
-      const b = document.getElementById('padSelectB').value;
-      try { history.replaceState(null, '', '/compare/?a=' + encodeURIComponent(a) + '&b=' + encodeURIComponent(b)); } catch (e) {}
+      const a = document.getElementById('padSelectA').value, b = document.getElementById('padSelectB').value;
+      try { history.replaceState(null, '', '/compare/?a=' + encodeURIComponent(a) + '&b=' + encodeURIComponent(b)); } catch(e) {}
       renderCompare();
     }
-
-    function applyPreset(slugA, slugB) {
-      document.getElementById('padSelectA').value = slugA;
-      document.getElementById('padSelectB').value = slugB;
-      onSelectChange();
-    }
-
-    function swapPads() {
-      const selA = document.getElementById('padSelectA');
-      const selB = document.getElementById('padSelectB');
-      const tmp = selA.value;
-      selA.value = selB.value;
-      selB.value = tmp;
-      onSelectChange();
-    }
-
+    function applyPreset(a, b) { document.getElementById('padSelectA').value = a; document.getElementById('padSelectB').value = b; onSelectChange(); }
+    function swapPads() { const a = document.getElementById('padSelectA'), b = document.getElementById('padSelectB'), t = a.value; a.value = b.value; b.value = t; onSelectChange(); }
     function copyCompareUrl() {
-      const t = I18N_CMP[currentLang] || I18N_CMP.ko;
-      const url = window.location.href;
       const btn = document.getElementById('copyCompareBtn');
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(url).then(function() {
-          btn.innerText = t.copiedBtn;
-          setTimeout(function() { btn.innerText = t.copyBtn; }, 1800);
-        });
-      } else {
-        prompt('Copy URL:', url);
-      }
+      if (navigator.clipboard) navigator.clipboard.writeText(window.location.href).then(() => { btn.innerText = '✅ 복사 완료!'; setTimeout(() => { btn.innerText = '🔗 비교 링크 복사'; }, 1800); });
     }
-
-    function renderBarMetric(label, valA, valB, nameA, nameB, unit, lowerIsBetter, unsupportedTxt) {
-      const numA = parseFloat(valA);
-      const numB = parseFloat(valB);
-      const hasA = !isNaN(numA);
-      const hasB = !isNaN(numB);
+    function renderBarMetric(label, valA, valB, nameA, nameB, unit, lowerIsBetter) {
+      const numA = parseFloat(valA), numB = parseFloat(valB), hasA = !isNaN(numA), hasB = !isNaN(numB);
       if (!hasA && !hasB) return '';
-
       let winA = false, winB = false;
-      if (hasA && hasB && numA !== numB) {
-        if (lowerIsBetter) { winA = numA < numB; winB = numB < numA; }
-        else { winA = numA > numB; winB = numB > numA; }
-      } else if (hasA && !hasB) { winA = true; }
-      else if (!hasA && hasB) { winB = true; }
-
+      if (hasA && hasB && numA !== numB) { if (lowerIsBetter) { winA = numA < numB; winB = numB < numA; } else { winA = numA > numB; winB = numB > numA; } }
+      else if (hasA && !hasB) winA = true; else if (!hasA && hasB) winB = true;
       const maxRef = Math.max(hasA ? numA : 0, hasB ? numB : 0, lowerIsBetter ? 10 : 1000);
       const pctA = hasA ? Math.min(100, Math.max(6, (numA / maxRef) * 100)) : 0;
       const pctB = hasB ? Math.min(100, Math.max(6, (numB / maxRef) * 100)) : 0;
-
-      return '<div class="cmp-metric-row">' +
-        '<div class="cmp-metric-label">' + label + '</div>' +
-        '<div class="cmp-bars-stack">' +
-          '<div class="cmp-bar-line">' +
-            '<span class="cmp-bar-name">' + esc(nameA) + '</span>' +
-            '<div class="cmp-bar-track"><div class="cmp-bar-fill ' + (winA ? 'win' : '') + '" style="width:' + pctA + '%"></div></div>' +
-            '<span class="cmp-bar-val ' + (winA ? 'win' : '') + '">' + (hasA ? numA + ' ' + unit : unsupportedTxt) + '</span>' +
-          '</div>' +
-          '<div class="cmp-bar-line">' +
-            '<span class="cmp-bar-name">' + esc(nameB) + '</span>' +
-            '<div class="cmp-bar-track"><div class="cmp-bar-fill ' + (winB ? 'win' : '') + '" style="width:' + pctB + '%"></div></div>' +
-            '<span class="cmp-bar-val ' + (winB ? 'win' : '') + '">' + (hasB ? numB + ' ' + unit : unsupportedTxt) + '</span>' +
-          '</div>' +
-        '</div>' +
-      '</div>';
+      return '<div class="cmp-metric-row"><div class="cmp-metric-label">' + label + '</div><div class="cmp-bars-stack">' +
+        '<div class="cmp-bar-line"><span class="cmp-bar-name">' + esc(nameA) + '</span><div class="cmp-bar-track"><div class="cmp-bar-fill ' + (winA ? 'win' : '') + '" style="width:' + pctA + '%"></div></div><span class="cmp-bar-val ' + (winA ? 'win' : '') + '">' + (hasA ? numA + ' ' + unit : '미지원') + '</span></div>' +
+        '<div class="cmp-bar-line"><span class="cmp-bar-name">' + esc(nameB) + '</span><div class="cmp-bar-track"><div class="cmp-bar-fill ' + (winB ? 'win' : '') + '" style="width:' + pctB + '%"></div></div><span class="cmp-bar-val ' + (winB ? 'win' : '') + '">' + (hasB ? numB + ' ' + unit : '미지원') + '</span></div>' +
+      '</div></div>';
     }
-
     function renderCompare() {
-      const t = I18N_CMP[currentLang] || I18N_CMP.ko;
-      const a = PAD_BY_SLUG[document.getElementById('padSelectA').value];
-      const b = PAD_BY_SLUG[document.getElementById('padSelectB').value];
+      const a = PAD_BY_SLUG[document.getElementById('padSelectA').value], b = PAD_BY_SLUG[document.getElementById('padSelectB').value];
       if (!a || !b) return;
-
-      const scoreWinA = a.score > b.score;
-      const scoreWinB = b.score > a.score;
-      document.getElementById('cmpHeroCards').innerHTML = [
-        { p: a, win: scoreWinA },
-        { p: b, win: scoreWinB }
-      ].map(function(obj) {
-        const p = obj.p;
-        return '<div class="cmp-pad-card ' + (obj.win ? 'winner' : '') + '">' +
-          '<div class="cmp-pad-top">' +
-            '<div class="cmp-pad-thumb"><img src="' + esc(p.thumb) + '" alt="' + esc(p.name) + '"></div>' +
-            '<div class="cmp-pad-meta">' +
-              '<span class="card-badge">' + esc(p.stickMech) + '</span>' +
-              '<div class="cmp-pad-name">' + esc(p.name) + '</div>' +
-              '<a href="/controllers/' + esc(p.slug) + '/" class="cmp-detail-link">' + esc(t.detailLink) + '</a>' +
-            '</div>' +
-          '</div>' +
-          '<div class="cmp-pad-score-row">' +
-            '<span style="font-size:0.8rem; color:var(--text-muted); font-weight:700;">WISE META SCORE ' + (obj.win ? '👑' : '') + '</span>' +
-            '<span class="cmp-score-num">' + p.score + ' <small style="font-size:0.85rem; color:#717b88;">/ 100</small></span>' +
-          '</div>' +
-        '</div>';
+      document.getElementById('cmpHeroCards').innerHTML = [{ p: a, win: a.score > b.score }, { p: b, win: b.score > a.score }].map(o =>
+        '<div class="cmp-pad-card ' + (o.win ? 'winner' : '') + '"><div class="cmp-pad-top"><div class="cmp-pad-thumb"><img src="' + esc(o.p.thumb) + '" alt="' + esc(o.p.name) + '"></div><div class="cmp-pad-meta"><span class="card-badge">' + esc(o.p.stickMech) + '</span><div class="cmp-pad-name">' + esc(o.p.name) + '</div><a href="/controllers/' + esc(o.p.slug) + '/" class="cmp-detail-link">상세 벤치마크 리뷰 보기 &rarr;</a></div></div><div class="cmp-pad-score-row"><span style="font-size:0.8rem;color:var(--text-muted);font-weight:700;">WISE META SCORE ' + (o.win ? '👑' : '') + '</span><span class="cmp-score-num">' + o.p.score + ' <small style="font-size:0.85rem;color:#717b88;">/ 100</small></span></div></div>'
+      ).join('');
+      const modes = [{ title: '🔌 유선 (Wired)', p: ['wPoll','wStickLat','wBtnLat'] }, { title: '📡 2.4GHz 동글 (Dongle)', p: ['dPoll','dStickLat','dBtnLat'] }, { title: '🔵 블루투스 (Bluetooth)', p: ['bPoll','bStickLat','bBtnLat'] }];
+      document.getElementById('cmpLatencyBody').innerHTML = modes.map(m => {
+        const r1 = renderBarMetric('폴링레이트', a[m.p[0]], b[m.p[0]], a.name, b.name, 'Hz', false);
+        const r2 = renderBarMetric('스틱 레이턴시', a[m.p[1]], b[m.p[1]], a.name, b.name, 'ms', true);
+        const r3 = renderBarMetric('버튼 레이턴시', a[m.p[2]], b[m.p[2]], a.name, b.name, 'ms', true);
+        return (!r1 && !r2 && !r3) ? '' : '<div class="cmp-lat-group"><div class="cmp-lat-title">' + m.title + '</div>' + r1 + r2 + r3 + '</div>';
       }).join('');
-
-      const modeDefs = [
-        { title: t.modeWired, p: ['wPoll', 'wStickLat', 'wBtnLat'] },
-        { title: t.modeDongle, p: ['dPoll', 'dStickLat', 'dBtnLat'] },
-        { title: t.modeBt, p: ['bPoll', 'bStickLat', 'bBtnLat'] }
-      ];
-      const latHtml = modeDefs.map(function(m) {
-        const r1 = renderBarMetric(t.metricPoll, a[m.p[0]], b[m.p[0]], a.name, b.name, 'Hz', false, t.unsupported);
-        const r2 = renderBarMetric(t.metricStickLat, a[m.p[1]], b[m.p[1]], a.name, b.name, 'ms', true, t.unsupported);
-        const r3 = renderBarMetric(t.metricBtnLat, a[m.p[2]], b[m.p[2]], a.name, b.name, 'ms', true, t.unsupported);
-        if (!r1 && !r2 && !r3) return '';
-        return '<div class="cmp-lat-group"><div class="cmp-lat-title">' + m.title + '</div>' + r1 + r2 + r3 + '</div>';
-      }).join('');
-      document.getElementById('cmpLatencyBody').innerHTML = latHtml;
-
       let winsA = 0, winsB = 0, ties = 0;
-      const gradeKeys = Object.keys(a.grades);
-      const tierRows = gradeKeys.map(function(k) {
-        const gA = (a.grades[k] || '-').trim().toUpperCase();
-        const gB = (b.grades[k] || '-').trim().toUpperCase();
-        const rA = GRADE_RANK[gA] || 0;
-        const rB = GRADE_RANK[gB] || 0;
+      const tierRows = Object.keys(a.grades).map(k => {
+        const gA = (a.grades[k] || '-').trim().toUpperCase(), gB = (b.grades[k] || '-').trim().toUpperCase();
+        const rA = GRADE_RANK[gA] || 0, rB = GRADE_RANK[gB] || 0;
         let clsA = '', clsB = '';
-        if (rA > 0 && rB > 0) {
-          if (rA > rB) { winsA++; clsA = 'cmp-cell-win'; }
-          else if (rB > rA) { winsB++; clsB = 'cmp-cell-win'; }
-          else { ties++; }
-        }
-        return '<tr>' +
-          '<td>' + esc(t.grades[k] || k) + '</td>' +
-          '<td class="' + clsA + '"><span class="' + (GRADE_CLASS[gA] || '') + '" style="font-size:1.05rem; font-weight:900;">' + esc(gA) + '</span></td>' +
-          '<td class="' + clsB + '"><span class="' + (GRADE_CLASS[gB] || '') + '" style="font-size:1.05rem; font-weight:900;">' + esc(gB) + '</span></td>' +
-        '</tr>';
+        if (rA > 0 && rB > 0) { if (rA > rB) { winsA++; clsA = 'cmp-cell-win'; } else if (rB > rA) { winsB++; clsB = 'cmp-cell-win'; } else ties++; }
+        return '<tr><td>' + (GRADE_LABELS[k] || k) + '</td><td class="' + clsA + '"><span class="' + (GRADE_CLASS[gA] || '') + '" style="font-size:1.05rem;font-weight:900;">' + esc(gA) + '</span></td><td class="' + clsB + '"><span class="' + (GRADE_CLASS[gB] || '') + '" style="font-size:1.05rem;font-weight:900;">' + esc(gB) + '</span></td></tr>';
       }).join('');
-      document.getElementById('cmpTierSummary').innerText = a.name + ' ' + t.winLabel + ' ' + winsA + ' · ' + t.tieLabel + ' ' + ties + ' · ' + b.name + ' ' + t.winLabel + ' ' + winsB;
-      document.getElementById('cmpTierTable').innerHTML =
-        '<thead><tr><th>' + esc(t.thCategory) + '</th><th>' + esc(a.name) + '</th><th>' + esc(b.name) + '</th></tr></thead><tbody>' + tierRows + '</tbody>';
-
+      document.getElementById('cmpTierSummary').innerText = a.name + ' 우세 ' + winsA + ' · 동률 ' + ties + ' · ' + b.name + ' 우세 ' + winsB;
+      document.getElementById('cmpTierTable').innerHTML = '<thead><tr><th>평가 항목</th><th>' + esc(a.name) + '</th><th>' + esc(b.name) + '</th></tr></thead><tbody>' + tierRows + '</tbody>';
       const diffOnly = document.getElementById('diffOnlyToggle').checked;
-      const specKeys = Object.keys(a.specs);
-      const specRows = specKeys.map(function(k) {
-        const vA = (a.specs[k] || '-').trim();
-        const vB = (b.specs[k] || '-').trim();
-        const isDiff = vA !== vB;
+      const specRows = Object.keys(a.specs).map(k => {
+        const vA = (a.specs[k] || '-').trim(), vB = (b.specs[k] || '-').trim(), isDiff = vA !== vB;
         if (diffOnly && !isDiff) return '';
-        return '<tr class="' + (isDiff ? 'cmp-row-diff' : '') + '">' +
-          '<td>' + esc(t.specs[k] || k) + (isDiff ? ' •' : '') + '</td>' +
-          '<td id="specA_' + k + '">' + esc(vA) + '</td>' +
-          '<td id="specB_' + k + '">' + esc(vB) + '</td>' +
-        '</tr>';
+        return '<tr class="' + (isDiff ? 'cmp-row-diff' : '') + '"><td>' + (SPEC_LABELS[k] || k) + (isDiff ? ' •' : '') + '</td><td>' + esc(vA) + '</td><td>' + esc(vB) + '</td></tr>';
       }).join('');
-      document.getElementById('cmpSpecTable').innerHTML =
-        '<thead><tr><th>' + esc(t.thSpecItem) + '</th><th>' + esc(a.name) + '</th><th>' + esc(b.name) + '</th></tr></thead>' +
-        '<tbody>' + (specRows || '<tr><td colspan="3" style="text-align:center; color:var(--text-muted);">' + esc(t.sameAllSpecs) + '</td></tr>') + '</tbody>';
-
-      document.getElementById('cmpProsCons').innerHTML = [a, b].map(function(p, idx) {
-        return '<div class="cmp-pros-box">' +
-          '<h3>🎮 ' + esc(p.name) + '</h3>' +
-          '<p><b style="color:var(--accent-color);">' + esc(t.prosLabel) + '</b><br><span id="cmpProsText_' + idx + '">' + esc(p.pros) + '</span></p>' +
-          '<p style="margin-top:12px;"><b style="color:#ff6b6b;">' + esc(t.consLabel) + '</b><br><span id="cmpConsText_' + idx + '">' + esc(p.cons) + '</span></p>' +
-        '</div>';
-      }).join('');
-
-      if (currentLang !== 'ko') {
-        [a, b].forEach(function(p, idx) {
-          translateDynamicText(p.pros, currentLang).then(function(v) { const el = document.getElementById('cmpProsText_' + idx); if (el) el.innerText = v; });
-          translateDynamicText(p.cons, currentLang).then(function(v) { const el = document.getElementById('cmpConsText_' + idx); if (el) el.innerText = v; });
-        });
-        specKeys.forEach(function(k) {
-          translateDynamicText(a.specs[k], currentLang).then(function(v) { const el = document.getElementById('specA_' + k); if (el) el.innerText = v; });
-          translateDynamicText(b.specs[k], currentLang).then(function(v) { const el = document.getElementById('specB_' + k); if (el) el.innerText = v; });
-        });
-      }
+      document.getElementById('cmpSpecTable').innerHTML = '<thead><tr><th>스펙 항목</th><th>' + esc(a.name) + '</th><th>' + esc(b.name) + '</th></tr></thead><tbody>' + (specRows || '<tr><td colspan="3">모든 스펙 동일</td></tr>') + '</tbody>';
+      document.getElementById('cmpProsCons').innerHTML = [a, b].map(p => '<div class="cmp-pros-box"><h3>🎮 ' + esc(p.name) + '</h3><p><b style="color:var(--accent-color);">[장점]</b><br>' + esc(p.pros) + '</p><p style="margin-top:12px;"><b style="color:#ff6b6b;">[단점]</b><br>' + esc(p.cons) + '</p></div>').join('');
     }
-
-    window.addEventListener('DOMContentLoaded', function() {
-      applyLangUi();
-      initSelectors();
-    });
+    window.addEventListener('DOMContentLoaded', initSelectors);
   </script>
-</body>
-</html>
+</body></html>
