@@ -316,7 +316,6 @@ function buildPackSimPage(headerHtml, footerHtml) {
   <script>
     const PLAYER_DB = ${JSON.stringify(marketData.players || [])};
 
-    // 넥슨 공식 확률표 데이터베이스
     const BOX_TABLES = {
       key800: {
         title: '[열쇠 800개] 프리미엄 더블드로우 상자',
@@ -520,7 +519,6 @@ function buildPackSimPage(headerHtml, footerHtml) {
       }
     };
 
-    const GRADE_MULT = { 11: 1.0, 10: 0.42, 9: 0.18, 8: 0.08 };
     let totalBp = 0;
     const spentMap = { '열쇠': 0, '코인': 0 };
     let stageState = null;
@@ -569,7 +567,7 @@ function buildPackSimPage(headerHtml, footerHtml) {
       if (!box) return;
       const panel = document.getElementById('probTablePanel');
       document.getElementById('probTableTitle').innerText = '📊 ' + box.title + ' 공식 확률표';
-      let rows = box.items.map(it =>
+      const rows = box.items.map(it =>
         '<tr><td>' + it.name + '</td><td style="text-align:right;font-weight:800;color:var(--accent-gold);">' + it.prob.toFixed(4) + '%</td></tr>'
       ).join('');
       document.getElementById('probTableContent').innerHTML =
@@ -588,17 +586,23 @@ function buildPackSimPage(headerHtml, footerHtml) {
       return items[items.length - 1];
     }
 
-  // build-tools.js의 rollSinglePack 내부를 아래처럼 교체
+    function getPlayerPrice(p, grade) {
+      if (p.prices) {
+        return p.prices[grade] || p.prices[11] || p.prices[10] || 0;
+      }
+      return p.bp11 || 0;
+    }
+
     function rollSinglePack(packSpec) {
       if (!PLAYER_DB.length) {
-        return { packLabel: packSpec.label, season: '미동기화', name: '시세 수집 필요', grade: 11, rank: 0, poolSize: 0, bp: 0 };
+        return { packLabel: packSpec.label, season: '동기화 대기', name: '시세 데이터 수집 중', grade: 11, rank: 0, poolSize: 0, bp: 0 };
       }
       let pool = PLAYER_DB.filter(p => packSpec.seasons.includes(p.season) && p.ovr >= (packSpec.minOvr || 100));
       if (!pool.length) pool = PLAYER_DB.filter(p => packSpec.seasons.includes(p.season));
       if (!pool.length) pool = PLAYER_DB.slice();
 
       const baseGrade = packSpec.grades[packSpec.grades.length - 1] || 11;
-      pool.sort((a, b) => ((b.prices && b.prices[baseGrade]) || 0) - ((a.prices && a.prices[baseGrade]) || 0));
+      pool.sort((a, b) => getPlayerPrice(b, baseGrade) - getPlayerPrice(a, baseGrade));
       pool = pool.slice(0, Math.max(1, packSpec.topN || pool.length));
 
       const weights = pool.map((_, idx) => Math.pow(idx + 1, 1.35));
@@ -618,19 +622,7 @@ function buildPackSimPage(headerHtml, footerHtml) {
         if (gr <= 0) { grade = grades[i]; break; }
       }
 
-      const bp = (picked.prices && (picked.prices[grade] || picked.prices[11] || picked.prices[10])) || 0;
-      return {
-        packLabel: packSpec.label,
-        season: picked.season,
-        name: picked.name,
-        grade,
-        rank,
-        poolSize: pool.length,
-        bp
-      };
-    }
-
-      const bp = Math.round(picked.bp11 * (GRADE_MULT[grade] || 1.0));
+      const bp = getPlayerPrice(picked, grade);
       return {
         packLabel: packSpec.label,
         season: picked.season,
@@ -688,6 +680,11 @@ function buildPackSimPage(headerHtml, footerHtml) {
       handleWonItem(boxTitle, chosen);
     }
 
+    function openSubBox() {
+      if (!stageState || stageState.step !== 'open_subbox') return;
+      startBoxOpen(stageState.subKey);
+    }
+
     function handleWonItem(sourceTitle, item) {
       if (item.type === 'bp') {
         const bp = item.minBp === item.maxBp
@@ -712,14 +709,13 @@ function buildPackSimPage(headerHtml, footerHtml) {
           '<div class="stage-grid" style="max-width:440px;margin:14px auto 0;">' +
             '<div class="reward-pack-card rare">' +
               '<div style="font-size:1.05rem;font-weight:900;color:#fff;">📦 ' + item.name + '</div>' +
-              '<button type="button" class="sim-open-btn gold" onclick="startBoxOpen(\'' + item.subKey + '\')">🔓 획득한 상자 열기</button>' +
+              '<button type="button" class="sim-open-btn gold" onclick="openSubBox()">🔓 획득한 상자 열기</button>' +
             '</div>' +
           '</div>';
         addLog('📦 [' + sourceTitle + '] → ' + item.name + ' 획득');
         return;
       }
 
-      // pack 또는 pack_bp
       stageState = { step: 'open_final_pack', sourceTitle, item };
       document.getElementById('revealStage').innerHTML =
         '<span class="step-badge">STEP 2 · 최종 선수팩 획득!</span>' +
@@ -749,7 +745,7 @@ function buildPackSimPage(headerHtml, footerHtml) {
           '<div class="p-season-badge">' + p.season + ' · 풀 내 ' + p.rank + '위/' + p.poolSize + '명</div>' +
           '<div class="p-name-big">' + p.name + '</div>' +
           '<div class="p-grade-pill">' + p.grade + '강</div>' +
-          '<div class="p-bp-val">약 ' + formatBp(p.bp) + '</div>' +
+          '<div class="p-bp-val">기준가 ' + formatBp(p.bp) + '</div>' +
         '</div>'
       ).join('');
 
