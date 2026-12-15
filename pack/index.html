@@ -984,10 +984,11 @@
     .sim-hero { background: linear-gradient(135deg, #161b29 0%, #20273b 100%); border: 1px solid var(--card-border); border-radius: 16px; padding: 24px; margin-bottom: 18px; display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
     .sim-hero h1 { font-size: 1.5rem; font-weight: 900; color: #fff; margin-bottom: 6px; }
     .sim-wallet { display: flex; gap: 14px; flex-wrap: wrap; background: #10141d; border: 1px solid #2d374e; border-radius: 12px; padding: 12px 16px; }
-    .sim-w-item { display: flex; flex-direction: column; min-width: 115px; }
+    .sim-w-item { display: flex; flex-direction: column; min-width: 105px; }
     .sim-w-label { font-size: 0.72rem; color: var(--text-muted); font-weight: 700; }
-    .sim-w-val { font-size: 1.05rem; font-weight: 900; color: var(--accent-gold); }
+    .sim-w-val { font-size: 1.02rem; font-weight: 900; color: var(--accent-gold); }
     .sim-w-val.green { color: var(--accent-color); }
+    .sim-w-val.blue { color: #38bdf8; }
     .sim-tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 18px; }
     .sim-tab-btn { background: #181d28; border: 1px solid #2e374b; color: #cbd5e1; padding: 11px 18px; border-radius: 10px; font-size: 0.9rem; font-weight: 800; cursor: pointer; }
     .sim-tab-btn.active { background: var(--accent-color); color: #0b0d11; border-color: var(--accent-color); }
@@ -998,25 +999,42 @@
     .sim-box-tag { display: inline-block; padding: 3px 8px; border-radius: 5px; font-size: 0.72rem; font-weight: 800; background: rgba(139,92,246,0.2); color: #c084fc; align-self: flex-start; }
     .sim-box-title { font-size: 0.96rem; font-weight: 900; color: #fff; }
     .sim-box-desc { font-size: 0.78rem; color: var(--text-muted); line-height: 1.45; }
-    .sim-open-btn { background: var(--accent-color); color: #0b0d11; border: none; padding: 10px 12px; border-radius: 8px; font-size: 0.85rem; font-weight: 900; cursor: pointer; width: 100%; }
+    .sim-btn-row { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+    .sim-open-btn { background: var(--accent-color); color: #0b0d11; border: none; padding: 10px 10px; border-radius: 8px; font-size: 0.83rem; font-weight: 900; cursor: pointer; width: 100%; }
     .sim-open-btn.gold { background: var(--accent-gold); }
+    .sim-open-btn.multi { background: linear-gradient(135deg, #38bdf8 0%, #818cf8 100%); color: #0b0d11; }
     .sim-open-btn.sub { background: #263047; color: #e2e8f0; border: 1px solid #3b4a6b; font-size: 0.78rem; padding: 7px 10px; }
     .sim-result-stage { background: #0e1118; border: 2px solid #2e384f; border-radius: 14px; padding: 22px; margin-bottom: 18px; text-align: center; }
     .step-badge { display: inline-block; background: rgba(0,255,136,0.15); color: var(--accent-color); border: 1px solid rgba(0,255,136,0.4); font-size: 0.76rem; font-weight: 900; padding: 4px 12px; border-radius: 999px; margin-bottom: 10px; }
-    .stage-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; margin-top: 14px; }
+    .stage-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin-top: 14px; }
     .reward-pack-card { background: linear-gradient(145deg, #1b2234 0%, #121724 100%); border: 2px solid #3c4a6e; border-radius: 14px; padding: 18px; text-align: center; display: flex; flex-direction: column; justify-content: space-between; gap: 10px; }
     .reward-pack-card.rare { border-color: var(--accent-gold); box-shadow: 0 0 18px rgba(255,187,0,0.22); }
-    .player-card-box { background: linear-gradient(145deg, #1a2030 0%, #121622 100%); border: 2px solid var(--accent-gold); border-radius: 14px; padding: 18px; text-align: center; }
+    .player-card-box { background: linear-gradient(145deg, #1a2030 0%, #121622 100%); border: 2px solid var(--accent-gold); border-radius: 14px; padding: 16px; text-align: center; position: relative; }
     .player-card-box.top-tier { border-color: var(--accent-purple); box-shadow: 0 0 20px rgba(139,92,246,0.35); }
-    .p-season-badge { display: inline-block; background: var(--accent-gold); color: #0b0d11; font-weight: 900; font-size: 0.78rem; padding: 3px 10px; border-radius: 6px; margin-bottom: 8px; }
-    .p-name-big { font-size: 1.35rem; font-weight: 900; color: #fff; margin-bottom: 4px; }
-    .p-grade-pill { display: inline-block; background: #262e42; color: var(--accent-color); font-weight: 900; padding: 2px 9px; border-radius: 5px; font-size: 0.82rem; margin-bottom: 8px; }
-    .p-bp-val { font-size: 1.05rem; font-weight: 900; color: var(--accent-gold); }
+    .rank-corner-badge { position: absolute; top: 10px; left: 10px; background: #0b0d11; border: 1px solid var(--accent-gold); color: var(--accent-gold); font-weight: 900; font-size: 0.78rem; padding: 2px 8px; border-radius: 6px; }
+    .p-season-badge { display: inline-block; background: var(--accent-gold); color: #0b0d11; font-weight: 900; font-size: 0.76rem; padding: 3px 10px; border-radius: 6px; margin-bottom: 8px; }
+    .p-name-big { font-size: 1.25rem; font-weight: 900; color: #fff; margin-bottom: 4px; }
+    .p-grade-pill { display: inline-block; background: #262e42; color: var(--accent-color); font-weight: 900; padding: 2px 9px; border-radius: 5px; font-size: 0.8rem; margin-bottom: 8px; }
+    .p-bp-val { font-size: 1.02rem; font-weight: 900; color: var(--accent-gold); }
+    .batch-summary-bar { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 14px 0; text-align: left; }
+    .batch-stat-card { background: #141925; border: 1px solid #2b354d; border-radius: 12px; padding: 14px; }
+    .batch-stat-label { font-size: 0.74rem; color: var(--text-muted); font-weight: 700; margin-bottom: 4px; }
+    .batch-stat-val { font-size: 1.15rem; font-weight: 900; color: #fff; }
+    .batch-stat-val.gold { color: var(--accent-gold); }
+    .batch-stat-val.green { color: var(--accent-color); }
+    .batch-stat-sub { font-size: 0.75rem; color: #94a3b8; margin-top: 3px; }
+    .batch-top5-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; margin-top: 12px; }
+    .batch-all-list { margin-top: 12px; text-align: left; background: #131722; border: 1px solid #283248; border-radius: 10px; padding: 12px; display: flex; flex-direction: column; gap: 6px; font-size: 0.82rem; }
+    .batch-all-row { display: flex; justify-content: space-between; align-items: center; padding: 6px 10px; background: #181e2c; border-radius: 6px; gap: 8px; flex-wrap: wrap; }
     .sim-prob-table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 0.78rem; text-align: left; }
     .sim-prob-table th, .sim-prob-table td { padding: 7px 10px; border-bottom: 1px solid #232b3d; }
     .sim-prob-table th { color: var(--accent-gold); background: #121621; }
     .sim-log-box { background: #0e1118; border: 1px solid #242b3b; border-radius: 10px; padding: 14px; max-height: 240px; overflow-y: auto; display: flex; flex-direction: column; gap: 6px; font-size: 0.84rem; }
     .sim-log-item { padding: 7px 10px; border-radius: 6px; background: #151923; border-left: 3px solid var(--accent-color); color: #e2e8f0; }
+    @media (max-width: 900px) {
+      .batch-summary-bar { grid-template-columns: repeat(2, 1fr); }
+      .batch-top5-grid { grid-template-columns: repeat(2, 1fr); }
+    }
   </style>
 </head>
 <body>
@@ -1086,12 +1104,14 @@
     <section class="sim-hero">
       <div>
         <h1>🎁 FC 온라인 스페셜 상점 시뮬레이터</h1>
-        <p style="font-size:0.88rem;color:var(--text-muted);">넥슨 공식 확률표 그대로 <strong>1단계 상자 개봉 → 2단계 보상 선택·하위 상자 오픈 → 3단계 최종 선수팩 개봉</strong> 순서로 진행됩니다.</p>
+        <p style="font-size:0.88rem;color:var(--text-muted);">넥슨 공식 확률표 그대로 <strong>1개 단계별 개봉</strong>은 물론, <strong>10개 연속 개봉으로 합계·평균 BP 및 TOP 5</strong>까지 한눈에 확인할 수 있습니다.</p>
         <div style="font-size:0.76rem;color:var(--accent-blue);margin-top:6px;">🕒 기준가 풀 동기화: 2026-12-15 10:26 KST</div>
       </div>
       <div class="sim-wallet">
+        <div class="sim-w-item"><span class="sim-w-label">누적 개봉 횟수</span><span class="sim-w-val blue" id="walletCount">0회</span></div>
         <div class="sim-w-item"><span class="sim-w-label">누적 소모 재화</span><span class="sim-w-val" id="walletSpent">0</span></div>
         <div class="sim-w-item"><span class="sim-w-label">누적 획득 가치</span><span class="sim-w-val green" id="walletBp">0 BP</span></div>
+        <div class="sim-w-item"><span class="sim-w-label">누적 평균 가치</span><span class="sim-w-val green" id="walletAvgBp">0 BP</span></div>
         <div class="sim-w-item" style="justify-content:center;"><button type="button" class="sim-open-btn" style="background:#252c3d;color:#fff;padding:8px 12px;" onclick="resetAllSim()">🔄 초기화</button></div>
       </div>
     </section>
@@ -1102,7 +1122,7 @@
     </div>
 
     <div class="sim-result-stage" id="revealStage">
-      <div style="color:var(--text-muted);font-size:0.92rem;">아래에서 상자를 선택해 개봉하면, 실제 웹상점과 동일한 단계별로 보상 팩과 최종 선수를 확인할 수 있습니다.</div>
+      <div style="color:var(--text-muted);font-size:0.92rem;">아래 상자에서 <strong>1개 열기</strong> 또는 <strong>10개 연속 열기 (평균 확인)</strong>를 눌러보세요!</div>
     </div>
 
     <div id="simTab1">
@@ -1112,35 +1132,50 @@
           <div class="sim-box-card">
             <div><span class="sim-box-tag">열쇠 800개 · 더블 드로우</span><div class="sim-box-title" style="margin-top:6px;">[열쇠 800개] 프리미엄 더블드로우 상자</div><div class="sim-box-desc" style="margin-top:4px;">1단계에서 보상 팩 2개가 추첨되며, 원하는 1개를 선택해 최종 선수팩을 개봉합니다.</div></div>
             <div style="display:flex;flex-direction:column;gap:6px;">
-              <button type="button" class="sim-open-btn gold" onclick="startBoxOpen('key800')">🎲 상자 열기 (열쇠 800개)</button>
+              <div class="sim-btn-row">
+                <button type="button" class="sim-open-btn gold" onclick="startBoxOpen('key800')">🎲 1개 열기</button>
+                <button type="button" class="sim-open-btn multi" onclick="openTenBoxes('key800')">⚡ 10개 열기</button>
+              </div>
               <button type="button" class="sim-open-btn sub" onclick="toggleProbModal('key800')">📊 공식 확률표 보기</button>
             </div>
           </div>
           <div class="sim-box-card">
             <div><span class="sim-box-tag">열쇠 360개 · 세컨드 찬스</span><div class="sim-box-title" style="margin-top:6px;">[열쇠 360개][선수팩 70%] 프리미엄 세컨드 찬스</div><div class="sim-box-desc" style="margin-top:4px;">3% 대박 2중팩 / 67% [열쇠 450개] 프리미엄 선수팩 상자 / 30% BP 카드</div></div>
             <div style="display:flex;flex-direction:column;gap:6px;">
-              <button type="button" class="sim-open-btn" onclick="startBoxOpen('key360')">🔓 상자 열기 (열쇠 360개)</button>
+              <div class="sim-btn-row">
+                <button type="button" class="sim-open-btn" onclick="startBoxOpen('key360')">🔓 1개 열기</button>
+                <button type="button" class="sim-open-btn multi" onclick="openTenBoxes('key360')">⚡ 10개 열기</button>
+              </div>
               <button type="button" class="sim-open-btn sub" onclick="toggleProbModal('key360')">📊 공식 확률표 보기</button>
             </div>
           </div>
           <div class="sim-box-card">
             <div><span class="sim-box-tag">열쇠 120개 · 더블 드로우</span><div class="sim-box-title" style="margin-top:6px;">[열쇠 120개] 더블드로우 상자</div><div class="sim-box-desc" style="margin-top:4px;">1단계에서 보상 팩 2개가 추첨되며, 원하는 1개를 선택해 개봉합니다.</div></div>
             <div style="display:flex;flex-direction:column;gap:6px;">
-              <button type="button" class="sim-open-btn gold" onclick="startBoxOpen('key120')">🎲 상자 열기 (열쇠 120개)</button>
+              <div class="sim-btn-row">
+                <button type="button" class="sim-open-btn gold" onclick="startBoxOpen('key120')">🎲 1개 열기</button>
+                <button type="button" class="sim-open-btn multi" onclick="openTenBoxes('key120')">⚡ 10개 열기</button>
+              </div>
               <button type="button" class="sim-open-btn sub" onclick="toggleProbModal('key120')">📊 공식 확률표 보기</button>
             </div>
           </div>
           <div class="sim-box-card">
             <div><span class="sim-box-tag">열쇠 60개 · 세컨드 찬스</span><div class="sim-box-title" style="margin-top:6px;">[열쇠 60개][선수팩 70%] 세컨드 찬스 드로우</div><div class="sim-box-desc" style="margin-top:4px;">3% 26KB TP35 / 67% [열쇠 75개] 선수팩 상자 / 30% BP 카드(12~24억)</div></div>
             <div style="display:flex;flex-direction:column;gap:6px;">
-              <button type="button" class="sim-open-btn" onclick="startBoxOpen('key60')">🔓 상자 열기 (열쇠 60개)</button>
+              <div class="sim-btn-row">
+                <button type="button" class="sim-open-btn" onclick="startBoxOpen('key60')">🔓 1개 열기</button>
+                <button type="button" class="sim-open-btn multi" onclick="openTenBoxes('key60')">⚡ 10개 열기</button>
+              </div>
               <button type="button" class="sim-open-btn sub" onclick="toggleProbModal('key60')">📊 공식 확률표 보기</button>
             </div>
           </div>
           <div class="sim-box-card">
             <div><span class="sim-box-tag">열쇠 20개 · 베이직 세컨드 찬스</span><div class="sim-box-title" style="margin-top:6px;">[열쇠 20개][선수팩 70%] 베이직 세컨드 찬스</div><div class="sim-box-desc" style="margin-top:4px;">3% UC TP65 / 67% [열쇠 25개] 베이직 선수팩 상자 / 30% BP(3.5~7억)</div></div>
             <div style="display:flex;flex-direction:column;gap:6px;">
-              <button type="button" class="sim-open-btn" onclick="startBoxOpen('key20')">🔓 상자 열기 (열쇠 20개)</button>
+              <div class="sim-btn-row">
+                <button type="button" class="sim-open-btn" onclick="startBoxOpen('key20')">🔓 1개 열기</button>
+                <button type="button" class="sim-open-btn multi" onclick="openTenBoxes('key20')">⚡ 10개 열기</button>
+              </div>
               <button type="button" class="sim-open-btn sub" onclick="toggleProbModal('key20')">📊 공식 확률표 보기</button>
             </div>
           </div>
@@ -1155,28 +1190,40 @@
           <div class="sim-box-card">
             <div><span class="sim-box-tag">프리미엄 코인 160개</span><div class="sim-box-title" style="margin-top:6px;">황금 리본 상자</div><div class="sim-box-desc" style="margin-top:4px;">ICON TM·26UP·DR TP110(1%), ICON TM TP75(5.5%), [황금] DR 10~11강+SPT 11강(16.5%) 등</div></div>
             <div style="display:flex;flex-direction:column;gap:6px;">
-              <button type="button" class="sim-open-btn gold" onclick="startBoxOpen('rudolph160')">🔓 교환 및 상자 열기 (160코인)</button>
+              <div class="sim-btn-row">
+                <button type="button" class="sim-open-btn gold" onclick="startBoxOpen('rudolph160')">🔓 1개 열기</button>
+                <button type="button" class="sim-open-btn multi" onclick="openTenBoxes('rudolph160')">⚡ 10개 열기</button>
+              </div>
               <button type="button" class="sim-open-btn sub" onclick="toggleProbModal('rudolph160')">📊 공식 확률표 보기</button>
             </div>
           </div>
           <div class="sim-box-card">
             <div><span class="sim-box-tag">프리미엄 코인 75개</span><div class="sim-box-title" style="margin-top:6px;">은빛 리본 상자</div><div class="sim-box-desc" style="margin-top:4px;">[은빛] DR 10~11강+SPT 11강(4.5%), 26UP·UC TP80(25.5%), 26UP TP110(13%) 등</div></div>
             <div style="display:flex;flex-direction:column;gap:6px;">
-              <button type="button" class="sim-open-btn" onclick="startBoxOpen('rudolph75')">🔓 교환 및 상자 열기 (75코인)</button>
+              <div class="sim-btn-row">
+                <button type="button" class="sim-open-btn" onclick="startBoxOpen('rudolph75')">🔓 1개 열기</button>
+                <button type="button" class="sim-open-btn multi" onclick="openTenBoxes('rudolph75')">⚡ 10개 열기</button>
+              </div>
               <button type="button" class="sim-open-btn sub" onclick="toggleProbModal('rudolph75')">📊 공식 확률표 보기</button>
             </div>
           </div>
           <div class="sim-box-card">
             <div><span class="sim-box-tag">프리미엄 코인 45개</span><div class="sim-box-title" style="margin-top:6px;">[선수팩 80%] 루돌프 상자</div><div class="sim-box-desc" style="margin-top:4px;">80% [루돌프] 선수팩 상자(2차 개봉) / 20% BP 카드 20억</div></div>
             <div style="display:flex;flex-direction:column;gap:6px;">
-              <button type="button" class="sim-open-btn" onclick="startBoxOpen('rudolph45')">🔓 교환 및 상자 열기 (45코인)</button>
+              <div class="sim-btn-row">
+                <button type="button" class="sim-open-btn" onclick="startBoxOpen('rudolph45')">🔓 1개 열기</button>
+                <button type="button" class="sim-open-btn multi" onclick="openTenBoxes('rudolph45')">⚡ 10개 열기</button>
+              </div>
               <button type="button" class="sim-open-btn sub" onclick="toggleProbModal('rudolph45')">📊 공식 확률표 보기</button>
             </div>
           </div>
           <div class="sim-box-card">
             <div><span class="sim-box-tag">프리미엄 코인 20개</span><div class="sim-box-title" style="margin-top:6px;">[11강 or BP] 반반 상자</div><div class="sim-box-desc" style="margin-top:4px;">50% 26UP·DR·UC·26KB TP160 (11강, 118+) / 50% BP 카드 10억</div></div>
             <div style="display:flex;flex-direction:column;gap:6px;">
-              <button type="button" class="sim-open-btn" onclick="startBoxOpen('rudolph20')">🔓 교환 및 상자 열기 (20코인)</button>
+              <div class="sim-btn-row">
+                <button type="button" class="sim-open-btn" onclick="startBoxOpen('rudolph20')">🔓 1개 열기</button>
+                <button type="button" class="sim-open-btn multi" onclick="openTenBoxes('rudolph20')">⚡ 10개 열기</button>
+              </div>
               <button type="button" class="sim-open-btn sub" onclick="toggleProbModal('rudolph20')">📊 공식 확률표 보기</button>
             </div>
           </div>
@@ -1191,7 +1238,7 @@
 
     <section class="sim-panel">
       <h2><span>📜 최근 개봉 및 획득 기록</span></h2>
-      <div class="sim-log-box" id="simLogBox"><div class="sim-log-item">상자를 열어 1단계 보상 추첨과 최종 선수팩 개봉을 진행해 보세요!</div></div>
+      <div class="sim-log-box" id="simLogBox"><div class="sim-log-item">상자에서 1개 열기 또는 10개 열기를 눌러 시뮬레이션을 시작해 보세요!</div></div>
     </section>
   </main>
 <footer style="max-width: 1200px; margin: 40px auto 0; padding: 24px 16px; border-top: 1px solid var(--card-border); text-align: center; font-size: 0.85rem; color: var(--text-muted);">
@@ -1414,6 +1461,7 @@
     };
 
     let totalBp = 0;
+    let totalOpenedCount = 0;
     const spentMap = { '열쇠': 0, '코인': 0 };
     let stageState = null;
 
@@ -1424,7 +1472,9 @@
 
     function formatBp(num) {
       if (!num || num <= 0) return '0 BP';
-      const jo = Math.floor(num / 1000000000000), eok = Math.floor((num % 1000000000000) / 100000000), man = Math.floor((num % 100000000) / 10000);
+      const jo = Math.floor(num / 1000000000000);
+      const eok = Math.floor((num % 1000000000000) / 100000000);
+      const man = Math.floor((num % 100000000) / 10000);
       const p = [];
       if (jo > 0) p.push(jo.toLocaleString() + '조');
       if (eok > 0) p.push(eok.toLocaleString() + '억');
@@ -1436,8 +1486,11 @@
       const parts = [];
       if (spentMap['열쇠'] > 0) parts.push('열쇠 ' + spentMap['열쇠'].toLocaleString() + '개');
       if (spentMap['코인'] > 0) parts.push('코인 ' + spentMap['코인'].toLocaleString() + '개');
+      document.getElementById('walletCount').innerText = totalOpenedCount.toLocaleString() + '회';
       document.getElementById('walletSpent').innerText = parts.length ? parts.join(' / ') : '0';
       document.getElementById('walletBp').innerText = formatBp(totalBp);
+      const avg = totalOpenedCount > 0 ? Math.floor(totalBp / totalOpenedCount) : 0;
+      document.getElementById('walletAvgBp').innerText = formatBp(avg);
     }
 
     function addLog(msg) {
@@ -1554,11 +1607,157 @@
       };
     }
 
+    function itemExpectedScore(item) {
+      if (item.type === 'bp') return (item.minBp + item.maxBp) / 2;
+      if (item.type === 'subbox') {
+        const sub = BOX_TABLES[item.subKey];
+        if (!sub) return 0;
+        return sub.items.reduce((s, subIt) => s + (subIt.prob / 100) * itemExpectedScore(subIt), 0);
+      }
+      let score = item.bonusBp || 0;
+      for (const pSpec of (item.packs || [])) {
+        const refGrade = Math.max(...(pSpec.grades || [11]));
+        score += (10000000000 / Math.max(1, pSpec.topN || 50)) * refGrade;
+      }
+      return score;
+    }
+
+    function resolveBoxOnceInstant(boxKey) {
+      const box = BOX_TABLES[boxKey];
+      if (!box) return { bp: 0, label: '', cards: [] };
+
+      let chosenItem;
+      if (box.mode === 'double') {
+        const c1 = rollFromTable(box.items);
+        let c2 = rollFromTable(box.items);
+        let guard = 0;
+        while (c2.name === c1.name && box.items.length > 1 && guard++ < 15) {
+          c2 = rollFromTable(box.items);
+        }
+        chosenItem = itemExpectedScore(c1) >= itemExpectedScore(c2) ? c1 : c2;
+      } else {
+        chosenItem = rollFromTable(box.items);
+      }
+
+      return resolveItemInstant(chosenItem);
+    }
+
+    function resolveItemInstant(item) {
+      if (item.type === 'bp') {
+        const bp = item.minBp === item.maxBp
+          ? item.minBp
+          : Math.round((item.minBp + Math.random() * (item.maxBp - item.minBp)) / 10000000) * 10000000;
+        return {
+          bp,
+          label: item.name,
+          cards: [{ season: 'BP 카드', name: item.name, grade: 0, rank: 0, poolSize: 0, bp, packLabel: 'BP 보상' }]
+        };
+      }
+
+      if (item.type === 'subbox') {
+        return resolveBoxOnceInstant(item.subKey);
+      }
+
+      const revealed = (item.packs || []).map(pSpec => rollSinglePack(pSpec));
+      let bp = revealed.reduce((s, p) => s + p.bp, 0);
+      if (item.bonusBp) bp += item.bonusBp;
+      const summary = revealed.map(p => '[' + p.season + '] ' + p.name + ' ' + p.grade + '강').join(' + ')
+        + (item.bonusBp ? ' + ' + formatBp(item.bonusBp) : '');
+
+      return { bp, label: summary, cards: revealed };
+    }
+
+    function openTenBoxes(boxKey) {
+      const box = BOX_TABLES[boxKey];
+      if (!box) return;
+      stageState = null;
+
+      const count = 10;
+      if (box.cost > 0) {
+        spentMap[box.unit] = (spentMap[box.unit] || 0) + (box.cost * count);
+      }
+      totalOpenedCount += count;
+
+      const results = [];
+      const allCards = [];
+
+      for (let i = 0; i < count; i++) {
+        const res = resolveBoxOnceInstant(boxKey);
+        results.push({ index: i + 1, ...res });
+        res.cards.forEach(c => allCards.push(c));
+      }
+
+      const batchSumBp = results.reduce((s, r) => s + r.bp, 0);
+      const batchAvgBp = Math.floor(batchSumBp / count);
+      totalBp += batchSumBp;
+      updateWallet();
+
+      const sortedByValue = [...results].sort((a, b) => b.bp - a.bp);
+      const bestRun = sortedByValue[0];
+      const worstRun = sortedByValue[sortedByValue.length - 1];
+
+      const top5Cards = [...allCards].sort((a, b) => b.bp - a.bp).slice(0, 5);
+      const top5Html = top5Cards.map((p, idx) =>
+        '<div class="player-card-box ' + (idx === 0 ? 'top-tier' : '') + '">' +
+          '<span class="rank-corner-badge">' + (idx + 1) + '위</span>' +
+          '<div style="font-size:0.7rem;color:#94a3b8;margin-top:14px;margin-bottom:4px;">' + p.packLabel + '</div>' +
+          '<div class="p-season-badge">' + p.season + (p.rank ? ' · ' + p.rank + '위/' + p.poolSize + '명' : '') + '</div>' +
+          '<div class="p-name-big">' + p.name + '</div>' +
+          (p.grade > 0 ? '<div class="p-grade-pill">' + p.grade + '강</div>' : '') +
+          '<div class="p-bp-val">' + formatBp(p.bp) + '</div>' +
+        '</div>'
+      ).join('');
+
+      const allRowsHtml = results.map(r =>
+        '<div class="batch-all-row">' +
+          '<span style="color:#cbd5e1;font-weight:700;">' + r.index + '회차 · ' + r.label + '</span>' +
+          '<span style="color:var(--accent-gold);font-weight:900;">' + formatBp(r.bp) + '</span>' +
+        '</div>'
+      ).join('');
+
+      document.getElementById('revealStage').innerHTML =
+        '<span class="step-badge">10개 연속 개봉 결과 · ' + box.title + '</span>' +
+        '<div class="batch-summary-bar">' +
+          '<div class="batch-stat-card">' +
+            '<div class="batch-stat-label">10개 합계 BP</div>' +
+            '<div class="batch-stat-val gold">' + formatBp(batchSumBp) + '</div>' +
+            '<div class="batch-stat-sub">소모: ' + box.unit + ' ' + (box.cost * count).toLocaleString() + '개</div>' +
+          '</div>' +
+          '<div class="batch-stat-card">' +
+            '<div class="batch-stat-label">10개 평균 BP (1개당 기댓값)</div>' +
+            '<div class="batch-stat-val green">' + formatBp(batchAvgBp) + '</div>' +
+            '<div class="batch-stat-sub">10회 평균 기준가</div>' +
+          '</div>' +
+          '<div class="batch-stat-card">' +
+            '<div class="batch-stat-label">이번 10개 최고가</div>' +
+            '<div class="batch-stat-val gold">' + formatBp(bestRun.bp) + '</div>' +
+            '<div class="batch-stat-sub">' + bestRun.label + '</div>' +
+          '</div>' +
+          '<div class="batch-stat-card">' +
+            '<div class="batch-stat-label">이번 10개 최저가</div>' +
+            '<div class="batch-stat-val">' + formatBp(worstRun.bp) + '</div>' +
+            '<div class="batch-stat-sub">' + worstRun.label + '</div>' +
+          '</div>' +
+        '</div>' +
+        '<div style="display:flex;justify-content:space-between;align-items:center;margin-top:14px;">' +
+          '<span style="font-size:0.95rem;font-weight:900;color:#fff;">🏆 이번 개봉 TOP 5 (획득 가격순)</span>' +
+          '<button type="button" class="sim-open-btn multi" style="width:auto;padding:7px 14px;" onclick="openTenBoxes('' + boxKey + '')">⚡ 10개 다시 열기</button>' +
+        '</div>' +
+        '<div class="batch-top5-grid">' + top5Html + '</div>' +
+        '<details style="margin-top:14px;text-align:left;">' +
+          '<summary style="cursor:pointer;color:#94a3b8;font-size:0.82rem;font-weight:800;">📋 10회 전체 개봉 내역 펼쳐보기</summary>' +
+          '<div class="batch-all-list">' + allRowsHtml + '</div>' +
+        '</details>';
+
+      addLog('⚡ [10개 연속] ' + box.title + ' → 합계 ' + formatBp(batchSumBp) + ' / 평균 ' + formatBp(batchAvgBp) + ' (최고: ' + bestRun.label + ')');
+    }
+
     function startBoxOpen(boxKey) {
       const box = BOX_TABLES[boxKey];
       if (!box) return;
       if (box.cost > 0) {
         spentMap[box.unit] = (spentMap[box.unit] || 0) + box.cost;
+        totalOpenedCount += 1;
         updateWallet();
       }
 
@@ -1683,8 +1882,8 @@
     }
 
     function resetAllSim() {
-      totalBp = 0; spentMap['열쇠'] = 0; spentMap['코인'] = 0; stageState = null;
-      document.getElementById('revealStage').innerHTML = '<div style="color:var(--text-muted);font-size:0.9rem;">초기화되었습니다. 상자를 선택해 단계별로 개봉해 보세요!</div>';
+      totalBp = 0; totalOpenedCount = 0; spentMap['열쇠'] = 0; spentMap['코인'] = 0; stageState = null;
+      document.getElementById('revealStage').innerHTML = '<div style="color:var(--text-muted);font-size:0.9rem;">초기화되었습니다. 1개 열기 또는 10개 연속 열기를 눌러보세요!</div>';
       document.getElementById('simLogBox').innerHTML = '<div class="sim-log-item">초기화되었습니다.</div>';
       updateWallet();
     }
