@@ -1,3 +1,145 @@
+const fs = require('fs');
+const path = require('path');
+
+function buildMetaRedirect() {
+  const dir = path.join('meta');
+  if (!fs.existsSync(dir)) fs.mkdirSync(dir, { recursive: true });
+  const html = `<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8"><meta http-equiv="refresh" content="0; url=/#tactics"><title>WISEPLAY</title></head><body style="background:#0f1115;color:#fff;text-align:center;padding:60px;"><a href="/#tactics" style="color:#00ff88;">전술 DB로 이동</a></body></html>`;
+  fs.writeFileSync(path.join(dir, 'index.html'), html, 'utf8');
+}
+
+function buildTaxCalcPage(headerHtml, footerHtml) {
+  const dir = path.join('calc');
+  if (!fs.existsSync(dir)) fs.mkdirSync(dir, { recursive: true });
+
+  const calcStyle = `
+  <style>
+    .clc-wrap { max-width: 1120px; margin: 0 auto; }
+    .clc-hero { background: linear-gradient(135deg, #151a27 0%, #1d2436 100%); border: 1px solid var(--card-border); border-radius: 16px; padding: 24px; margin-bottom: 20px; }
+    .clc-hero h1 { font-size: 1.55rem; font-weight: 900; color: #fff; margin-bottom: 6px; }
+    .clc-hero p { font-size: 0.9rem; color: var(--text-muted); }
+    .clc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 22px; }
+    .clc-panel { background: #161a23; border: 1px solid var(--card-border); border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 16px; }
+    .clc-label { font-size: 0.86rem; font-weight: 800; color: #cbd5e1; margin-bottom: 6px; display: block; }
+    .clc-input-wrap { position: relative; }
+    .clc-input { width: 100%; padding: 14px 54px 14px 16px; background: #0f131b; border: 1px solid #353f56; border-radius: 10px; color: #fff; font-size: 1.25rem; font-weight: 900; outline: none; }
+    .clc-unit-tag { position: absolute; right: 16px; top: 50%; transform: translateY(-50%); color: var(--accent-gold); font-weight: 900; }
+    .clc-kr-readout { font-size: 0.84rem; color: var(--accent-color); font-weight: 800; margin-top: 6px; min-height: 20px; }
+    .clc-quick-btns { display: flex; gap: 6px; flex-wrap: wrap; }
+    .clc-qbtn { background: #1e2433; border: 1px solid #313b52; color: #e2e8f0; padding: 6px 11px; border-radius: 7px; font-size: 0.78rem; font-weight: 700; cursor: pointer; }
+    .clc-toggle-card { display: flex; justify-content: space-between; align-items: center; background: #10141d; border: 1px solid #283044; border-radius: 10px; padding: 13px 16px; cursor: pointer; }
+    .clc-toggle-card.active { border-color: var(--accent-color); background: rgba(0,255,136,0.06); }
+    .clc-toggle-title { font-size: 0.92rem; font-weight: 800; color: #fff; }
+    .clc-toggle-sub { font-size: 0.76rem; color: var(--text-muted); }
+    .clc-check { width: 20px; height: 20px; accent-color: var(--accent-color); }
+    .clc-coupon-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; }
+    .clc-cp-btn { background: #10141d; border: 1px solid #2b3347; color: #cbd5e1; padding: 9px 4px; border-radius: 8px; font-size: 0.8rem; font-weight: 800; cursor: pointer; }
+    .clc-cp-btn.active { background: var(--accent-gold); color: #0b0d11; border-color: var(--accent-gold); }
+    .clc-result-hero { background: linear-gradient(135deg, rgba(0,255,136,0.12) 0%, rgba(255,187,0,0.1) 100%); border: 1px solid rgba(0,255,136,0.45); border-radius: 14px; padding: 22px; text-align: center; }
+    .clc-res-main { font-size: 2rem; font-weight: 900; color: var(--accent-gold); word-break: break-all; }
+    .clc-res-kr { font-size: 0.95rem; font-weight: 800; color: var(--accent-color); margin-top: 4px; }
+    .clc-breakdown { display: flex; flex-direction: column; gap: 10px; }
+    .clc-row { display: flex; justify-content: space-between; align-items: center; background: #10141d; border: 1px solid #242c3d; border-radius: 9px; padding: 12px 14px; font-size: 0.88rem; }
+    @media (max-width: 820px) { .clc-grid { grid-template-columns: 1fr; } .clc-coupon-grid { grid-template-columns: repeat(3, 1fr); } }
+  </style>`;
+
+  let pageHeader = headerHtml
+    .replace(/<link rel="canonical" href="[^"]*">/, '<link rel="canonical" href="https://wiseplay.co.kr/calc/">')
+    .replace(/<title>[\s\S]*?<\/title>/, '<title>FC 온라인 이적시장 수수료 계산기 | WISEPLAY</title>')
+    .replace('id="controlsBar"', 'id="controlsBar" style="display:none;"')
+    .replace('class="tab-btn active" id="tabNavTactics"', 'class="tab-btn" id="tabNavTactics"')
+    .replace('class="tab-btn tool-calc" id="tabNavCalc"', 'class="tab-btn tool-calc active" id="tabNavCalc"')
+    .replace('</head>', calcStyle + '\n</head>');
+
+  const mainHtml = `
+  <main class="clc-wrap">
+    <section class="clc-hero">
+      <h1>💰 FC 온라인 이적시장 수수료 계산기</h1>
+      <p>기본 수수료 40%에서 탑클래스(20%), PC방(30%), 수수료 할인 쿠폰을 합산 적용한 최종 실수령 BP를 실시간 계산합니다.</p>
+    </section>
+    <div class="clc-grid">
+      <section class="clc-panel">
+        <div>
+          <label class="clc-label" for="salePriceInput">판매 금액 입력 (BP)</label>
+          <div class="clc-input-wrap"><input type="text" id="salePriceInput" class="clc-input" value="100,000,000,000" oninput="onPriceInput()"><span class="clc-unit-tag">BP</span></div>
+          <div class="clc-kr-readout" id="krPriceReadout">1,000억 BP</div>
+        </div>
+        <div class="clc-quick-btns">
+          <button type="button" class="clc-qbtn" onclick="addPrice(1000000000)">+10억</button>
+          <button type="button" class="clc-qbtn" onclick="addPrice(10000000000)">+100억</button>
+          <button type="button" class="clc-qbtn" onclick="addPrice(100000000000)">+1,000억</button>
+          <button type="button" class="clc-qbtn" onclick="addPrice(1000000000000)">+1조</button>
+          <button type="button" class="clc-qbtn" style="color:var(--accent-red);" onclick="setPrice(0)">초기화</button>
+        </div>
+        <label class="clc-toggle-card active" id="cardTopClass"><div><div class="clc-toggle-title">👑 탑클래스 적용 (수수료 20% 할인)</div><div class="clc-toggle-sub">기본 수수료의 20% 감면</div></div><input type="checkbox" id="chkTopClass" class="clc-check" checked onchange="calcTax()"></label>
+        <label class="clc-toggle-card active" id="cardPcBang"><div><div class="clc-toggle-title">🖥️ PC방 혜택 적용 (수수료 30% 할인)</div><div class="clc-toggle-sub">PC방 접속 시 수수료 30% 추가 감면</div></div><input type="checkbox" id="chkPcBang" class="clc-check" checked onchange="calcTax()"></label>
+        <div>
+          <span class="clc-label">🎟️ 수수료 할인 쿠폰 선택</span>
+          <div class="clc-coupon-grid">
+            <button type="button" class="clc-cp-btn" data-rate="0" onclick="selectCoupon(0)">없음</button>
+            <button type="button" class="clc-cp-btn" data-rate="10" onclick="selectCoupon(10)">10%</button>
+            <button type="button" class="clc-cp-btn" data-rate="20" onclick="selectCoupon(20)">20%</button>
+            <button type="button" class="clc-cp-btn active" data-rate="30" onclick="selectCoupon(30)">30%</button>
+            <button type="button" class="clc-cp-btn" data-rate="40" onclick="selectCoupon(40)">40%</button>
+            <button type="button" class="clc-cp-btn" data-rate="50" onclick="selectCoupon(50)">50%</button>
+          </div>
+        </div>
+      </section>
+      <section class="clc-panel">
+        <div class="clc-result-hero">
+          <div style="font-size:0.86rem;font-weight:800;color:#cbd5e1;margin-bottom:6px;">최종 실수령 금액 (Net Payout)</div>
+          <div class="clc-res-main" id="netPayoutVal">92,000,000,000 BP</div>
+          <div class="clc-res-kr" id="netPayoutKr">920억 BP</div>
+        </div>
+        <div class="clc-breakdown">
+          <div class="clc-row"><span style="color:var(--text-muted);">기본 수수료 (40%)</span><span id="baseFeeVal" style="font-weight:800;">40,000,000,000 BP</span></div>
+          <div class="clc-row"><span style="color:var(--text-muted);">총 수수료 할인율</span><span id="totalDiscRateVal" style="color:var(--accent-gold);font-weight:800;">80% 할인</span></div>
+          <div class="clc-row"><span style="color:var(--text-muted);">최종 공제 수수료</span><span id="finalFeeVal" style="color:var(--accent-red);font-weight:800;">-8,000,000,000 BP</span></div>
+          <div class="clc-row" style="border-color:rgba(0,255,136,0.35);"><span style="color:var(--text-muted);">💚 아낀 수수료</span><span id="savedFeeVal" style="color:var(--accent-color);font-weight:800;">+32,000,000,000 BP</span></div>
+        </div>
+      </section>
+    </div>
+  </main>`;
+
+  const calcScript = `
+  <script>
+    let couponRate = 30;
+    function handleBrandClick(e) { e.preventDefault(); window.location.href = '/'; }
+    function switchTab(tab) { window.location.href = tab === 'pads' ? '/#controller' : '/#tactics'; }
+    function changeSort(tab, mode) { window.location.href = tab === 'pads' ? '/#controller' : '/#tactics'; }
+    function setLang(lang) { try { localStorage.setItem('wiseplay_lang', lang); } catch(e) {} }
+    function formatKoreanUnit(num) {
+      if (!num || num <= 0) return '0 BP';
+      const jo = Math.floor(num / 1000000000000), eok = Math.floor((num % 1000000000000) / 100000000), man = Math.floor((num % 100000000) / 10000);
+      const p = []; if (jo > 0) p.push(jo.toLocaleString() + '조'); if (eok > 0) p.push(eok.toLocaleString() + '억'); if (man > 0 && jo === 0) p.push(man.toLocaleString() + '만');
+      return (p.length ? p.join(' ') : num.toLocaleString()) + ' BP';
+    }
+    function getRawPrice() { return Number(document.getElementById('salePriceInput').value.replace(/[^0-9]/g, '')) || 0; }
+    function setPrice(num) { document.getElementById('salePriceInput').value = num > 0 ? num.toLocaleString() : ''; calcTax(); }
+    function addPrice(delta) { setPrice(getRawPrice() + delta); }
+    function onPriceInput() { const r = getRawPrice(); document.getElementById('salePriceInput').value = r > 0 ? r.toLocaleString() : ''; calcTax(); }
+    function selectCoupon(rate) { couponRate = rate; document.querySelectorAll('.clc-cp-btn').forEach(b => b.classList.toggle('active', Number(b.dataset.rate) === rate)); calcTax(); }
+    function calcTax() {
+      const price = getRawPrice();
+      document.getElementById('krPriceReadout').innerText = formatKoreanUnit(price);
+      const hasTop = document.getElementById('chkTopClass').checked, hasPc = document.getElementById('chkPcBang').checked;
+      document.getElementById('cardTopClass').classList.toggle('active', hasTop); document.getElementById('cardPcBang').classList.toggle('active', hasPc);
+      const disc = Math.min(100, (hasTop ? 20 : 0) + (hasPc ? 30 : 0) + couponRate);
+      const baseFee = Math.floor(price * 0.4), finalFee = Math.floor(baseFee * (1 - disc / 100)), saved = baseFee - finalFee, net = price - finalFee;
+      document.getElementById('netPayoutVal').innerText = net.toLocaleString() + ' BP';
+      document.getElementById('netPayoutKr').innerText = formatKoreanUnit(net);
+      document.getElementById('baseFeeVal').innerText = baseFee.toLocaleString() + ' BP';
+      document.getElementById('totalDiscRateVal').innerText = disc + '% 할인 (실수수료율 ' + (40 * (1 - disc / 100)).toFixed(1) + '%)';
+      document.getElementById('finalFeeVal').innerText = '-' + finalFee.toLocaleString() + ' BP';
+      document.getElementById('savedFeeVal').innerText = '+' + saved.toLocaleString() + ' BP (' + formatKoreanUnit(saved) + ')';
+    }
+    window.addEventListener('DOMContentLoaded', calcTax);
+  </script>
+</body></html>`;
+
+  fs.writeFileSync(path.join(dir, 'index.html'), pageHeader + '\n' + mainHtml + '\n' + footerHtml + '\n' + calcScript, 'utf8');
+}
+
 function escapeHtmlAttr(str) {
   return String(str || '')
     .replace(/&/g, '&amp;')
@@ -655,3 +797,5 @@ function buildPackSimPage(headerHtml, footerHtml) {
 
   fs.writeFileSync(path.join(dir, 'index.html'), pageHeader + '\n' + mainHtml + '\n' + footerHtml + '\n' + packScript, 'utf8');
 }
+
+module.exports = { buildMetaRedirect, buildTaxCalcPage, buildPackSimPage };
