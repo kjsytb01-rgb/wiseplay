@@ -322,18 +322,18 @@ function buildPackSimPage(headerHtml, footerHtml) {
         cost: 800, unit: '열쇠', mode: 'double',
         items: [
           { name: '[열쇠 800개][1등급] ICON TM, DR 포함 Top Price 25 (11강, 120+)', prob: 3.0000, rare: true, type: 'pack',
-            packs: [{ label: 'ICON TM, DR 포함 Top Price 25 (11강, 120+)', seasons: ['ICON TM','DR','26KB','26UP','UC','SPT'], grades: [11], topN: 25, minOvr: 120 }] },
+            packs: [{ label: 'ICON TM, DR 포함 Top Price 25 (11강, 120+)', seasons: ['ICON TM','DR','26KB','26UP','UC','SPT'], grades: [11], topN: 25 }] },
           { name: "[열쇠 800개] 'DR 11강 Top 9' + '26UP 포함 8~11강팩'", prob: 21.2588, rare: true, type: 'pack',
             packs: [
-              { label: 'DR 11강 Top 9', seasons: ['DR'], grades: [11], topN: 9, minOvr: 118 },
-              { label: '26UP 포함 8~11강팩', seasons: ['26UP','DR','26KB','UC'], grades: [8,9,10,11], topN: 120, minOvr: 116 }
+              { label: 'DR 11강 Top 9', seasons: ['DR'], grades: [11], topN: 9 },
+              { label: '26UP 포함 8~11강팩', seasons: ['26UP','DR','26KB','UC'], grades: [8,9,10,11], topN: 120 }
             ] },
           { name: '[열쇠 800개] ICON TM Top Price 30 (11강, 122+)', prob: 20.0011, rare: true, type: 'pack',
-            packs: [{ label: 'ICON TM Top Price 30 (11강, 122+)', seasons: ['ICON TM'], grades: [11], topN: 30, minOvr: 122 }] },
+            packs: [{ label: 'ICON TM Top Price 30 (11강, 122+)', seasons: ['ICON TM'], grades: [11], topN: 30 }] },
           { name: "[열쇠 800개] '26UP 포함 11강 Top 23' + '26KB 11강 Top 10'", prob: 55.7401, rare: false, type: 'pack',
             packs: [
-              { label: '26UP 포함 11강 Top 23', seasons: ['26UP','DR','26KB','SPT'], grades: [11], topN: 23, minOvr: 119 },
-              { label: '26KB 11강 Top 10', seasons: ['26KB'], grades: [11], topN: 10, minOvr: 118 }
+              { label: '26UP 포함 11강 Top 23', seasons: ['26UP','DR','26KB','SPT'], grades: [11], topN: 23 },
+              { label: '26KB 11강 Top 10', seasons: ['26KB'], grades: [11], topN: 10 }
             ] }
         ]
       },
@@ -343,8 +343,8 @@ function buildPackSimPage(headerHtml, footerHtml) {
         items: [
           { name: "[열쇠 800개] '26UP 포함 11강 Top 23' + '26KB 11강 Top 10'", prob: 3.0000, rare: true, type: 'pack',
             packs: [
-              { label: '26UP 포함 11강 Top 23', seasons: ['26UP','DR','26KB','SPT'], grades: [11], topN: 23, minOvr: 119 },
-              { label: '26KB 11강 Top 10', seasons: ['26KB'], grades: [11], topN: 10, minOvr: 118 }
+              { label: '26UP 포함 11강 Top 23', seasons: ['26UP','DR','26KB','SPT'], grades: [11], topN: 23 },
+              { label: '26KB 11강 Top 10', seasons: ['26KB'], grades: [11], topN: 10 }
             ] },
           { name: '[열쇠 450개] 프리미엄 선수팩 상자', prob: 67.0000, rare: false, type: 'subbox', subKey: 'key450' },
           { name: '[열쇠 360개] 행운의 BP 카드 (75억~150억)', prob: 30.0000, rare: false, type: 'bp', minBp: 7500000000, maxBp: 15000000000 }
@@ -356,18 +356,18 @@ function buildPackSimPage(headerHtml, footerHtml) {
         items: [
           { name: "[열쇠 450개] 'DR, 26KB 11강팩' + '멀티클래스 8~11강팩'", prob: 15.7783, rare: true, type: 'pack',
             packs: [
-              { label: 'DR, 26KB 11강팩', seasons: ['DR','26KB'], grades: [11], topN: 40, minOvr: 118 },
-              { label: '멀티클래스 8~11강팩', seasons: ['DR','26KB','26UP','UC','SPT'], grades: [8,9,10,11], topN: 150, minOvr: 115 }
+              { label: 'DR, 26KB 11강팩', seasons: ['DR','26KB'], grades: [11], topN: 40 },
+              { label: '멀티클래스 8~11강팩', seasons: ['DR','26KB','26UP','UC','SPT'], grades: [8,9,10,11], topN: 150 }
             ] },
           { name: "[열쇠 450개] 'DR, 26KB 8~10강팩' + '멀티클래스 8~11강팩'", prob: 34.7882, rare: false, type: 'pack',
             packs: [
-              { label: 'DR, 26KB 8~10강팩', seasons: ['DR','26KB'], grades: [8,9,10], topN: 50, minOvr: 118 },
-              { label: '멀티클래스 8~11강팩', seasons: ['DR','26KB','26UP','UC','SPT'], grades: [8,9,10,11], topN: 150, minOvr: 115 }
+              { label: 'DR, 26KB 8~10강팩', seasons: ['DR','26KB'], grades: [8,9,10], topN: 50 },
+              { label: '멀티클래스 8~11강팩', seasons: ['DR','26KB','26UP','UC','SPT'], grades: [8,9,10,11], topN: 150 }
             ] },
           { name: '[열쇠 450개] ICON TM Top Price 60 (11강, 119+)', prob: 13.4335, rare: true, type: 'pack',
-            packs: [{ label: 'ICON TM Top Price 60 (11강, 119+)', seasons: ['ICON TM'], grades: [11], topN: 60, minOvr: 119 }] },
+            packs: [{ label: 'ICON TM Top Price 60 (11강, 119+)', seasons: ['ICON TM'], grades: [11], topN: 60 }] },
           { name: '[열쇠 450개] 26KB, 26UP, UC 포함 Top Price 60 (8~11강, 119+)', prob: 36.0000, rare: false, type: 'pack',
-            packs: [{ label: '26KB, 26UP, UC 포함 Top Price 60 (8~11강, 119+)', seasons: ['26KB','26UP','UC','DR'], grades: [8,9,10,11], topN: 60, minOvr: 119 }] }
+            packs: [{ label: '26KB, 26UP, UC 포함 Top Price 60 (8~11강, 119+)', seasons: ['26KB','26UP','UC','DR'], grades: [8,9,10,11], topN: 60 }] }
         ]
       },
       key120: {
@@ -375,19 +375,19 @@ function buildPackSimPage(headerHtml, footerHtml) {
         cost: 120, unit: '열쇠', mode: 'double',
         items: [
           { name: '[열쇠 120개][1등급] ICON TM, DR 포함 Top Price 220 (11강, 114+)', prob: 3.0000, rare: true, type: 'pack',
-            packs: [{ label: 'ICON TM, DR 포함 Top Price 220 (11강, 114+)', seasons: ['ICON TM','DR','26KB','26UP','UC'], grades: [11], topN: 220, minOvr: 114 }] },
+            packs: [{ label: 'ICON TM, DR 포함 Top Price 220 (11강, 114+)', seasons: ['ICON TM','DR','26KB','26UP','UC'], grades: [11], topN: 220 }] },
           { name: "[열쇠 120개] 'DR 11강 Top 20' + '멀티클래스 8~11강팩'", prob: 3.1888, rare: true, type: 'pack',
             packs: [
-              { label: 'DR 11강 Top 20', seasons: ['DR'], grades: [11], topN: 20, minOvr: 118 },
-              { label: '멀티클래스 8~11강팩', seasons: ['DR','26KB','26UP','UC'], grades: [8,9,10,11], topN: 150, minOvr: 115 }
+              { label: 'DR 11강 Top 20', seasons: ['DR'], grades: [11], topN: 20 },
+              { label: '멀티클래스 8~11강팩', seasons: ['DR','26KB','26UP','UC'], grades: [8,9,10,11], topN: 150 }
             ] },
           { name: "[열쇠 120개] 'DR 8~10강 Top 16' + '멀티클래스 8~11강팩'", prob: 37.2965, rare: false, type: 'pack',
             packs: [
-              { label: 'DR 8~10강 Top 16', seasons: ['DR'], grades: [8,9,10], topN: 16, minOvr: 118 },
-              { label: '멀티클래스 8~11강팩', seasons: ['DR','26KB','26UP','UC'], grades: [8,9,10,11], topN: 150, minOvr: 115 }
+              { label: 'DR 8~10강 Top 16', seasons: ['DR'], grades: [8,9,10], topN: 16 },
+              { label: '멀티클래스 8~11강팩', seasons: ['DR','26KB','26UP','UC'], grades: [8,9,10,11], topN: 150 }
             ] },
           { name: '[열쇠 120개] 26KB 포함 Top Price 35 (8~10강, 119+)', prob: 56.5147, rare: false, type: 'pack',
-            packs: [{ label: '26KB 포함 Top Price 35 (8~10강, 119+)', seasons: ['26KB','DR','26UP'], grades: [8,9,10], topN: 35, minOvr: 119 }] }
+            packs: [{ label: '26KB 포함 Top Price 35 (8~10강, 119+)', seasons: ['26KB','DR','26UP'], grades: [8,9,10], topN: 35 }] }
         ]
       },
       key60: {
@@ -395,7 +395,7 @@ function buildPackSimPage(headerHtml, footerHtml) {
         cost: 60, unit: '열쇠', mode: 'single',
         items: [
           { name: '[열쇠 120개] 26KB 포함 Top Price 35 (8~10강, 119+)', prob: 3.0000, rare: true, type: 'pack',
-            packs: [{ label: '26KB 포함 Top Price 35 (8~10강, 119+)', seasons: ['26KB','DR','26UP'], grades: [8,9,10], topN: 35, minOvr: 119 }] },
+            packs: [{ label: '26KB 포함 Top Price 35 (8~10강, 119+)', seasons: ['26KB','DR','26UP'], grades: [8,9,10], topN: 35 }] },
           { name: '[열쇠 75개] 선수팩 상자', prob: 67.0000, rare: false, type: 'subbox', subKey: 'key75' },
           { name: '[열쇠 60개] 행운의 BP 카드 (12억~24억)', prob: 30.0000, rare: false, type: 'bp', minBp: 1200000000, maxBp: 2400000000 }
         ]
@@ -406,23 +406,23 @@ function buildPackSimPage(headerHtml, footerHtml) {
         items: [
           { name: "[열쇠 75개] 'DR 11강팩' + '멀티클래스 8~11강팩'", prob: 2.3797, rare: true, type: 'pack',
             packs: [
-              { label: 'DR 11강팩', seasons: ['DR'], grades: [11], topN: 30, minOvr: 118 },
-              { label: '멀티클래스 8~11강팩', seasons: ['DR','26KB','26UP','UC'], grades: [8,9,10,11], topN: 150, minOvr: 115 }
+              { label: 'DR 11강팩', seasons: ['DR'], grades: [11], topN: 30 },
+              { label: '멀티클래스 8~11강팩', seasons: ['DR','26KB','26UP','UC'], grades: [8,9,10,11], topN: 150 }
             ] },
           { name: "[열쇠 75개] 'DR 8~10강팩' + '26UP 포함 8~11강팩'", prob: 29.7588, rare: false, type: 'pack',
             packs: [
-              { label: 'DR 8~10강팩', seasons: ['DR'], grades: [8,9,10], topN: 30, minOvr: 118 },
-              { label: '26UP 포함 8~11강팩', seasons: ['26UP','26KB','UC'], grades: [8,9,10,11], topN: 150, minOvr: 115 }
+              { label: 'DR 8~10강팩', seasons: ['DR'], grades: [8,9,10], topN: 30 },
+              { label: '26UP 포함 8~11강팩', seasons: ['26UP','26KB','UC'], grades: [8,9,10,11], topN: 150 }
             ] },
           { name: "[열쇠 75개] '26KB 8~11강 동일확률팩' + '26UP 포함 8~11강팩'", prob: 26.0078, rare: false, type: 'pack',
             packs: [
-              { label: '26KB 8~11강 동일확률팩', seasons: ['26KB'], grades: [8,9,10,11], topN: 30, minOvr: 118 },
-              { label: '26UP 포함 8~11강팩', seasons: ['26UP','26KB','UC'], grades: [8,9,10,11], topN: 150, minOvr: 115 }
+              { label: '26KB 8~11강 동일확률팩', seasons: ['26KB'], grades: [8,9,10,11], topN: 30 },
+              { label: '26UP 포함 8~11강팩', seasons: ['26UP','26KB','UC'], grades: [8,9,10,11], topN: 150 }
             ] },
           { name: '[열쇠 75개] ICON TM, UC 포함 Top Price 400 (11강, 112+)', prob: 21.9502, rare: false, type: 'pack',
-            packs: [{ label: 'ICON TM, UC 포함 Top Price 400 (11강, 112+)', seasons: ['ICON TM','UC','26UP','26KB'], grades: [11], topN: 400, minOvr: 112 }] },
+            packs: [{ label: 'ICON TM, UC 포함 Top Price 400 (11강, 112+)', seasons: ['ICON TM','UC','26UP','26KB'], grades: [11], topN: 400 }] },
           { name: '[열쇠 75개] UC 포함 Top Price 65 (8~10강, 117+)', prob: 19.9035, rare: false, type: 'pack',
-            packs: [{ label: 'UC 포함 Top Price 65 (8~10강, 117+)', seasons: ['UC','26UP','26KB'], grades: [8,9,10], topN: 65, minOvr: 117 }] }
+            packs: [{ label: 'UC 포함 Top Price 65 (8~10강, 117+)', seasons: ['UC','26UP','26KB'], grades: [8,9,10], topN: 65 }] }
         ]
       },
       key20: {
@@ -430,7 +430,7 @@ function buildPackSimPage(headerHtml, footerHtml) {
         cost: 20, unit: '열쇠', mode: 'single',
         items: [
           { name: '[열쇠 75개] UC 포함 Top Price 65 (8~10강, 117+)', prob: 3.0000, rare: true, type: 'pack',
-            packs: [{ label: 'UC 포함 Top Price 65 (8~10강, 117+)', seasons: ['UC','26UP','26KB'], grades: [8,9,10], topN: 65, minOvr: 117 }] },
+            packs: [{ label: 'UC 포함 Top Price 65 (8~10강, 117+)', seasons: ['UC','26UP','26KB'], grades: [8,9,10], topN: 65 }] },
           { name: '[열쇠 25개] 베이직 선수팩 상자', prob: 67.0000, rare: false, type: 'subbox', subKey: 'key25' },
           { name: '[열쇠 20개] 행운의 BP 카드 (3.5억~7억)', prob: 30.0000, rare: false, type: 'bp', minBp: 350000000, maxBp: 700000000 }
         ]
@@ -440,13 +440,13 @@ function buildPackSimPage(headerHtml, footerHtml) {
         cost: 0, unit: '열쇠', mode: 'single',
         items: [
           { name: '[열쇠 25개] DR, UC Top Price 135 (11강, 117+)', prob: 1.7776, rare: true, type: 'pack',
-            packs: [{ label: 'DR, UC Top Price 135 (11강, 117+)', seasons: ['DR','UC'], grades: [11], topN: 135, minOvr: 117 }] },
+            packs: [{ label: 'DR, UC Top Price 135 (11강, 117+)', seasons: ['DR','UC'], grades: [11], topN: 135 }] },
           { name: '[열쇠 25개] 26KB, 26UP 포함 Top Price 620 (11강, 104+)', prob: 15.7302, rare: false, type: 'pack',
-            packs: [{ label: '26KB, 26UP 포함 Top Price 620 (11강, 104+)', seasons: ['26KB','26UP','UC'], grades: [11], topN: 620, minOvr: 104 }] },
+            packs: [{ label: '26KB, 26UP 포함 Top Price 620 (11강, 104+)', seasons: ['26KB','26UP','UC'], grades: [11], topN: 620 }] },
           { name: '[열쇠 25개] 26KB, 26UP, UC 포함 Top Price 200 (10강, 114+)', prob: 31.0962, rare: false, type: 'pack',
-            packs: [{ label: '26KB, 26UP, UC 포함 Top Price 200 (10강, 114+)', seasons: ['26KB','26UP','UC'], grades: [10], topN: 200, minOvr: 114 }] },
+            packs: [{ label: '26KB, 26UP, UC 포함 Top Price 200 (10강, 114+)', seasons: ['26KB','26UP','UC'], grades: [10], topN: 200 }] },
           { name: '[열쇠 25개] 26KB, 26UP, UC 포함 Top Price 140 (8~9강, 117+)', prob: 51.3960, rare: false, type: 'pack',
-            packs: [{ label: '26KB, 26UP, UC 포함 Top Price 140 (8~9강, 117+)', seasons: ['26KB','26UP','UC'], grades: [8,9], topN: 140, minOvr: 117 }] }
+            packs: [{ label: '26KB, 26UP, UC 포함 Top Price 140 (8~9강, 117+)', seasons: ['26KB','26UP','UC'], grades: [8,9], topN: 140 }] }
         ]
       },
       rudolph160: {
@@ -454,18 +454,18 @@ function buildPackSimPage(headerHtml, footerHtml) {
         cost: 160, unit: '코인', mode: 'single',
         items: [
           { name: '★ ICON TM, 26UP, DR 포함 Top Price 110 선수팩 (11강, 120+)', prob: 1.0000, rare: true, type: 'pack',
-            packs: [{ label: 'ICON TM, 26UP, DR 포함 Top Price 110 (11강, 120+)', seasons: ['ICON TM','26UP','DR','26KB','SPT'], grades: [11], topN: 110, minOvr: 120 }] },
+            packs: [{ label: 'ICON TM, 26UP, DR 포함 Top Price 110 (11강, 120+)', seasons: ['ICON TM','26UP','DR','26KB','SPT'], grades: [11], topN: 110 }] },
           { name: 'ICON TM Top Price 75 선수팩 (11강, 120+)', prob: 5.5000, rare: true, type: 'pack',
-            packs: [{ label: 'ICON TM Top Price 75 (11강, 120+)', seasons: ['ICON TM'], grades: [11], topN: 75, minOvr: 120 }] },
+            packs: [{ label: 'ICON TM Top Price 75 (11강, 120+)', seasons: ['ICON TM'], grades: [11], topN: 75 }] },
           { name: '[황금] DR 10~11강 + SPT 포함 11강', prob: 16.5000, rare: true, type: 'pack',
             packs: [
-              { label: 'DR 10~11강 선수팩', seasons: ['DR'], grades: [10,11], topN: 30, minOvr: 118 },
-              { label: 'SPT 포함 11강 선수팩', seasons: ['SPT','DR','26KB','26UP'], grades: [11], topN: 60, minOvr: 118 }
+              { label: 'DR 10~11강 선수팩', seasons: ['DR'], grades: [10,11], topN: 30 },
+              { label: 'SPT 포함 11강 선수팩', seasons: ['SPT','DR','26KB','26UP'], grades: [11], topN: 60 }
             ] },
           { name: '26UP, UC Top Price 43 선수팩 (10~11강, 120+)', prob: 30.0000, rare: false, type: 'pack',
-            packs: [{ label: '26UP, UC Top Price 43 (10~11강, 120+)', seasons: ['26UP','UC'], grades: [10,11], topN: 43, minOvr: 120 }] },
+            packs: [{ label: '26UP, UC Top Price 43 (10~11강, 120+)', seasons: ['26UP','UC'], grades: [10,11], topN: 43 }] },
           { name: '26UP 포함 Top Price 40 선수팩 (11강, 120+)', prob: 47.0000, rare: false, type: 'pack',
-            packs: [{ label: '26UP 포함 Top Price 40 (11강, 120+)', seasons: ['26UP','DR','26KB','SPT'], grades: [11], topN: 40, minOvr: 120 }] }
+            packs: [{ label: '26UP 포함 Top Price 40 (11강, 120+)', seasons: ['26UP','DR','26KB','SPT'], grades: [11], topN: 40 }] }
         ]
       },
       rudolph75: {
@@ -474,20 +474,20 @@ function buildPackSimPage(headerHtml, footerHtml) {
         items: [
           { name: '[은빛] DR 10~11강 + SPT 포함 11강', prob: 4.5000, rare: true, type: 'pack',
             packs: [
-              { label: 'DR 10~11강 선수팩', seasons: ['DR'], grades: [10,11], topN: 30, minOvr: 118 },
-              { label: 'SPT 포함 11강 선수팩', seasons: ['SPT','DR','26KB','26UP'], grades: [11], topN: 60, minOvr: 118 }
+              { label: 'DR 10~11강 선수팩', seasons: ['DR'], grades: [10,11], topN: 30 },
+              { label: 'SPT 포함 11강 선수팩', seasons: ['SPT','DR','26KB','26UP'], grades: [11], topN: 60 }
             ] },
           { name: '26UP, UC Top Price 80 선수팩 (10~11강, 120+)', prob: 25.5000, rare: false, type: 'pack',
-            packs: [{ label: '26UP, UC Top Price 80 (10~11강, 120+)', seasons: ['26UP','UC'], grades: [10,11], topN: 80, minOvr: 120 }] },
+            packs: [{ label: '26UP, UC Top Price 80 (10~11강, 120+)', seasons: ['26UP','UC'], grades: [10,11], topN: 80 }] },
           { name: '26UP 포함 Top Price 110 선수팩 (10~11강, 119+)', prob: 13.0000, rare: false, type: 'pack',
-            packs: [{ label: '26UP 포함 Top Price 110 (10~11강, 119+)', seasons: ['26UP','DR','26KB'], grades: [10,11], topN: 110, minOvr: 119 }] },
+            packs: [{ label: '26UP 포함 Top Price 110 (10~11강, 119+)', seasons: ['26UP','DR','26KB'], grades: [10,11], topN: 110 }] },
           { name: '[은빛] DR 8~10강 + SPT 포함 11강', prob: 25.0000, rare: false, type: 'pack',
             packs: [
-              { label: 'DR 8~10강 선수팩', seasons: ['DR'], grades: [8,9,10], topN: 30, minOvr: 118 },
-              { label: 'SPT 포함 11강 선수팩', seasons: ['SPT','DR','26KB','26UP'], grades: [11], topN: 60, minOvr: 118 }
+              { label: 'DR 8~10강 선수팩', seasons: ['DR'], grades: [8,9,10], topN: 30 },
+              { label: 'SPT 포함 11강 선수팩', seasons: ['SPT','DR','26KB','26UP'], grades: [11], topN: 60 }
             ] },
           { name: '26UP, UC 포함 Top Price 160 선수팩 (11강, 118+)', prob: 32.0000, rare: false, type: 'pack',
-            packs: [{ label: '26UP, UC 포함 Top Price 160 (11강, 118+)', seasons: ['26UP','UC','26KB'], grades: [11], topN: 160, minOvr: 118 }] }
+            packs: [{ label: '26UP, UC 포함 Top Price 160 (11강, 118+)', seasons: ['26UP','UC','26KB'], grades: [11], topN: 160 }] }
         ]
       },
       rudolph45: {
@@ -503,9 +503,9 @@ function buildPackSimPage(headerHtml, footerHtml) {
         cost: 0, unit: '코인', mode: 'single',
         items: [
           { name: 'DR, 26KB 8~11강 + 30억 BP', prob: 5.5000, rare: true, type: 'pack_bp', bonusBp: 3000000000,
-            packs: [{ label: 'DR, 26KB 8~11강 선수팩', seasons: ['DR','26KB'], grades: [8,9,10,11], topN: 40, minOvr: 118 }] },
+            packs: [{ label: 'DR, 26KB 8~11강 선수팩', seasons: ['DR','26KB'], grades: [8,9,10,11], topN: 40 }] },
           { name: '26UP, UC 포함 Top Price 180 선수팩 (11강, 116+)', prob: 94.5000, rare: false, type: 'pack',
-            packs: [{ label: '26UP, UC 포함 Top Price 180 (11강, 116+)', seasons: ['26UP','UC','26KB'], grades: [11], topN: 180, minOvr: 116 }] }
+            packs: [{ label: '26UP, UC 포함 Top Price 180 (11강, 116+)', seasons: ['26UP','UC','26KB'], grades: [11], topN: 180 }] }
         ]
       },
       rudolph20: {
@@ -513,7 +513,7 @@ function buildPackSimPage(headerHtml, footerHtml) {
         cost: 20, unit: '코인', mode: 'single',
         items: [
           { name: '26UP, DR, UC, 26KB Top Price 160 선수팩 (11강, 118+)', prob: 50.0000, rare: true, type: 'pack',
-            packs: [{ label: '26UP, DR, UC, 26KB Top Price 160 (11강, 118+)', seasons: ['26UP','DR','UC','26KB'], grades: [11], topN: 160, minOvr: 118 }] },
+            packs: [{ label: '26UP, DR, UC, 26KB Top Price 160 (11강, 118+)', seasons: ['26UP','DR','UC','26KB'], grades: [11], topN: 160 }] },
           { name: 'BP 카드 10억', prob: 50.0000, rare: false, type: 'bp', minBp: 1000000000, maxBp: 1000000000 }
         ]
       }
@@ -587,39 +587,65 @@ function buildPackSimPage(headerHtml, footerHtml) {
     }
 
     function getPlayerPrice(p, grade) {
-      if (p.prices) {
-        return p.prices[grade] || p.prices[11] || p.prices[10] || 0;
+      if (p && p.prices && p.prices[grade] !== undefined && p.prices[grade] !== null) {
+        return Number(p.prices[grade]) || 0;
       }
-      return p.bp11 || 0;
+      if (p && p.prices) {
+        return Number(p.prices[11] || p.prices[10] || p.prices[8] || 0) || 0;
+      }
+      return Number(p && p.bp11) || 0;
     }
 
     function rollSinglePack(packSpec) {
       if (!PLAYER_DB.length) {
         return { packLabel: packSpec.label, season: '동기화 대기', name: '시세 데이터 수집 중', grade: 11, rank: 0, poolSize: 0, bp: 0 };
       }
-      let pool = PLAYER_DB.filter(p => packSpec.seasons.includes(p.season) && p.ovr >= (packSpec.minOvr || 100));
-      if (!pool.length) pool = PLAYER_DB.filter(p => packSpec.seasons.includes(p.season));
+
+      let pool = PLAYER_DB.filter(p => packSpec.seasons.includes(p.season));
       if (!pool.length) pool = PLAYER_DB.slice();
 
-      const baseGrade = packSpec.grades[packSpec.grades.length - 1] || 11;
-      pool.sort((a, b) => getPlayerPrice(b, baseGrade) - getPlayerPrice(a, baseGrade));
-      pool = pool.slice(0, Math.max(1, packSpec.topN || pool.length));
+      const grades = packSpec.grades || [11];
+      const refGrade = Math.max(...grades);
 
-      const weights = pool.map((_, idx) => Math.pow(idx + 1, 1.35));
-      const wSum = weights.reduce((s, v) => s + v, 0);
-      let r = Math.random() * wSum, picked = pool[pool.length - 1], rank = pool.length;
-      for (let i = 0; i < pool.length; i++) {
-        r -= weights[i];
-        if (r <= 0) { picked = pool[i]; rank = i + 1; break; }
+      const uniqueMap = new Map();
+      for (const p of pool) {
+        const currentPrice = getPlayerPrice(p, refGrade);
+        if (!uniqueMap.has(p.spid) || getPlayerPrice(uniqueMap.get(p.spid), refGrade) < currentPrice) {
+          uniqueMap.set(p.spid, p);
+        }
       }
 
-      const grades = packSpec.grades || [11];
-      const gWeights = grades.map((_, idx) => Math.pow(grades.length - idx, 1.6));
+      pool = Array.from(uniqueMap.values()).sort(
+        (a, b) => getPlayerPrice(b, refGrade) - getPlayerPrice(a, refGrade)
+      );
+
+      const limit = Math.max(1, packSpec.topN || pool.length);
+      pool = pool.slice(0, limit);
+
+      const weights = pool.map((_, idx) => Math.pow(pool.length - idx, 1.3));
+      const wSum = weights.reduce((s, v) => s + v, 0);
+      let r = Math.random() * wSum;
+      let picked = pool[0];
+      let rank = 1;
+      for (let i = 0; i < pool.length; i++) {
+        r -= weights[i];
+        if (r <= 0) {
+          picked = pool[i];
+          rank = i + 1;
+          break;
+        }
+      }
+
+      const gWeights = grades.map((_, idx) => Math.pow(grades.length - idx, 1.5));
       const gSum = gWeights.reduce((s, v) => s + v, 0);
-      let gr = Math.random() * gSum, grade = grades[0];
+      let gr = Math.random() * gSum;
+      let grade = grades[0];
       for (let i = 0; i < grades.length; i++) {
         gr -= gWeights[i];
-        if (gr <= 0) { grade = grades[i]; break; }
+        if (gr <= 0) {
+          grade = grades[i];
+          break;
+        }
       }
 
       const bp = getPlayerPrice(picked, grade);
