@@ -1,47 +1,47 @@
 {
-  "updated_at": "2026-12-15 16:18:50",
+  "updated_at": "2026-12-16 10:00:36",
   "total_rankers": 100,
   "meta_list": [
     {
       "formation": "4-2-2-1-1",
-      "count": 39,
-      "share": 39.0,
+      "count": 37,
+      "share": 37.0,
       "tactical_routes": [
         "롱패스를 통한 사이드 전환 및 하프스페이스 뒷공간 공략",
         "풀백과 윙어의 유기적인 지원을 통한 크로스, 컷백 연계 및 박스 안 마무리"
       ],
       "key_players": {
-        "CDM": {
-          "ko": "파트리크 비에이라",
-          "en": "Patrick Vieira",
-          "vi": "Patrick Vieira",
-          "th": "ปาทริค วิเอร่า"
+        "MID": {
+          "ko": "델피에로",
+          "en": "델피에로",
+          "vi": "델피에로",
+          "th": "델피에로"
         },
         "ST": {
           "ko": "티에리 앙리",
-          "en": "Thierry Henry",
-          "vi": "Thierry Henry",
-          "th": "เธียร์รี อองรี"
+          "en": "티에리 앙리",
+          "vi": "티에리 앙리",
+          "th": "티에리 앙리"
+        },
+        "CDM": {
+          "ko": "잔루카 잠브로타",
+          "en": "잔루카 잠브로타",
+          "vi": "잔루카 잠브로타",
+          "th": "잔루카 잠브로타"
         },
         "CB": {
           "ko": "루시우",
-          "en": "Lucio",
-          "vi": "Lucio",
-          "th": "ลูซิโอ"
-        },
-        "MID": {
-          "ko": "카를로스 테베스",
-          "en": "Carlos Tevez",
-          "vi": "Carlos Tevez",
-          "th": "คาร์ลอส เตเวซ"
+          "en": "루시우",
+          "vi": "루시우",
+          "th": "루시우"
         }
       },
       "recommended_rankers": [
         "KT세비어",
         "카리나",
         "리바이브이원희",
-        "태연",
-        "KRXTak"
+        "KRXTak",
+        "혜원"
       ]
     },
     {
@@ -55,35 +55,35 @@
       "key_players": {
         "MID": {
           "ko": "빅토르 무뇨스",
-          "en": "Victor Muñoz",
-          "vi": "Victor Muñoz",
-          "th": "วิคเตอร์ มูนอซ"
+          "en": "빅토르 무뇨스",
+          "vi": "빅토르 무뇨스",
+          "th": "빅토르 무뇨스"
         },
         "CB": {
           "ko": "에므리크 라포르트",
-          "en": "Emric Laporte",
-          "vi": "Emric Laporte",
-          "th": "เอริค ลาปอร์กต์"
+          "en": "에므리크 라포르트",
+          "vi": "에므리크 라포르트",
+          "th": "에므리크 라포르트"
         },
         "CDM": {
           "ko": "미켈 메리노",
-          "en": "Mikel Merino",
-          "vi": "Mikel Merino",
-          "th": "มิเกล เมอริโน"
+          "en": "미켈 메리노",
+          "vi": "미켈 메리노",
+          "th": "미켈 메리노"
         },
         "ST": {
           "ko": "라민 야말",
-          "en": "Ramin Yamal",
-          "vi": "Ramin Yamal",
-          "th": "รามิน ยามาล"
+          "en": "라민 야말",
+          "vi": "라민 야말",
+          "th": "라민 야말"
         }
       },
       "recommended_rankers": [
         "KTUTA",
-        "ryuK",
+        "T1Ofel",
         "DNSNova",
-        "OFel",
-        "수침"
+        "ryuK",
+        "OFel"
       ]
     },
     {
@@ -97,41 +97,41 @@
       "key_players": {
         "CB": {
           "ko": "솔 캠벨",
-          "en": "sol campbell",
-          "vi": "sol campbell",
-          "th": "โซล แคมป์เบลล์"
+          "en": "솔 캠벨",
+          "vi": "솔 캠벨",
+          "th": "솔 캠벨"
         },
         "ST": {
           "ko": "티에리 앙리",
-          "en": "Thierry Henry",
-          "vi": "Thierry Henry",
-          "th": "เธียร์รี อองรี"
+          "en": "티에리 앙리",
+          "vi": "티에리 앙리",
+          "th": "티에리 앙리"
         },
         "MID": {
           "ko": "프레디 융베리",
-          "en": "Freddie Ljungberg",
-          "vi": "Freddie Ljungberg",
-          "th": "เฟรดดี้ ลุงเบิร์ก"
+          "en": "프레디 융베리",
+          "vi": "프레디 융베리",
+          "th": "프레디 융베리"
         },
         "CDM": {
           "ko": "데클런 라이스",
-          "en": "Declan Rice",
-          "vi": "Gạo Declan",
-          "th": "เดแคลน ไรซ์"
+          "en": "데클런 라이스",
+          "vi": "데클런 라이스",
+          "th": "데클런 라이스"
         }
       },
       "recommended_rankers": [
         "DNSCrong",
         "크롱",
-        "KT김정민",
         "크몽신경섭",
+        "KT김정민",
         "T1YooMin"
       ]
     },
     {
       "formation": "4-1-4-1",
-      "count": 7,
-      "share": 7.0,
+      "count": 8,
+      "share": 8.0,
       "tactical_routes": [
         "촘촘한 미드필더 라인을 바탕으로 한 안정적인 수비 밸런스 및 지공 빌드업",
         "2선 미드필더 전진을 통해 상대 4백을 상대로 공격 5명을 형성하는 수적 우위 전개"
@@ -139,27 +139,27 @@
       "key_players": {
         "CB": {
           "ko": "파트리크 비에이라",
-          "en": "Patrick Vieira",
-          "vi": "Patrick Vieira",
-          "th": "ปาทริค วิเอร่า"
+          "en": "파트리크 비에이라",
+          "vi": "파트리크 비에이라",
+          "th": "파트리크 비에이라"
         },
         "ST": {
           "ko": "티에리 앙리",
-          "en": "Thierry Henry",
-          "vi": "Thierry Henry",
-          "th": "เธียร์รี อองรี"
+          "en": "티에리 앙리",
+          "vi": "티에리 앙리",
+          "th": "티에리 앙리"
         },
         "MID": {
           "ko": "프레디 융베리",
-          "en": "Freddie Ljungberg",
-          "vi": "Freddie Ljungberg",
-          "th": "เฟรดดี้ ลุงเบิร์ก"
+          "en": "프레디 융베리",
+          "vi": "프레디 융베리",
+          "th": "프레디 융베리"
         },
         "CDM": {
           "ko": "브루누 기마랑이스",
-          "en": "Bruno Guimaraes",
-          "vi": "Bruno Guimaraes",
-          "th": "บรูโน่ กิมาไรส์"
+          "en": "브루누 기마랑이스",
+          "vi": "브루누 기마랑이스",
+          "th": "브루누 기마랑이스"
         }
       },
       "recommended_rankers": [
@@ -171,32 +171,39 @@
       ]
     },
     {
-      "formation": "4-3-3",
-      "count": 1,
-      "share": 1.0,
+      "formation": "4-1-2-1-2",
+      "count": 2,
+      "share": 2.0,
       "tactical_routes": [],
       "key_players": {
+        "CB": {
+          "ko": "루시우",
+          "en": "루시우",
+          "vi": "루시우",
+          "th": "루시우"
+        },
         "MID": {
-          "ko": "박지성",
-          "en": "Park Ji-sung",
-          "vi": "Park Ji Sung",
-          "th": "ปาร์ค จีซอง"
+          "ko": "베켄바워",
+          "en": "베켄바워",
+          "vi": "베켄바워",
+          "th": "베켄바워"
         },
         "ST": {
-          "ko": "차범근",
-          "en": "Cha Bum Geun",
-          "vi": "Cha Bum Geun",
-          "th": "ชาบุมกึน"
+          "ko": "로타어 마테우스",
+          "en": "로타어 마테우스",
+          "vi": "로타어 마테우스",
+          "th": "로타어 마테우스"
         },
-        "CB": {
-          "ko": "김민재",
-          "en": "Minjae Kim",
-          "vi": "Minjae Kim",
-          "th": "มินแจ คิม"
+        "CDM": {
+          "ko": "레온 고레츠카",
+          "en": "레온 고레츠카",
+          "vi": "레온 고레츠카",
+          "th": "레온 고레츠카"
         }
       },
       "recommended_rankers": [
-        "제이드"
+        "Yammy네로몬",
+        "플립플랩"
       ]
     }
   ]
