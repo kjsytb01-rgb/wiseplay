@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-17 02:55:51",
+  "updated_at": "2026-12-18 01:51:31",
   "total_rankers": 100,
   "meta_list": [
     {
       "formation": "4-2-2-1-1",
-      "count": 38,
-      "share": 38.0,
+      "count": 36,
+      "share": 36.0,
       "tactical_routes": [
         "롱패스를 통한 사이드 전환 및 하프스페이스 뒷공간 공략",
         "풀백과 윙어의 유기적인 지원을 통한 크로스, 컷백 연계 및 박스 안 마무리"
@@ -38,16 +38,16 @@
       },
       "recommended_rankers": [
         "KT세비어",
-        "카리나",
-        "KRXTak",
+        "혜원",
         "리바이브이원희",
-        "혜원"
+        "KRXTak",
+        "T1Ofel"
       ]
     },
     {
       "formation": "4-2-3-1",
-      "count": 30,
-      "share": 30.0,
+      "count": 32,
+      "share": 32.0,
       "tactical_routes": [
         "CAM 중심의 빠른 역습 전개 및 LAM·RAM의 침투를 통한 박스 타격",
         "2선 윙포워드가 창출한 측면 공간으로 풀백이 오버래핑하여 크로스 및 컷백 연계"
@@ -63,7 +63,7 @@
           "ko": "에므리크 라포르트",
           "en": "Emric Laporte",
           "vi": "Emric Laporte",
-          "th": "เอริค ลาปอร์กต์"
+          "th": "เอเมริก ลาปอร์กต์"
         },
         "CDM": {
           "ko": "미켈 메리노",
@@ -80,16 +80,16 @@
       },
       "recommended_rankers": [
         "KTUTA",
-        "T1Ofel",
         "DNSNova",
         "ryuK",
-        "수침"
+        "OFel",
+        "OoPpPp"
       ]
     },
     {
       "formation": "4-2-2-2",
-      "count": 20,
-      "share": 20.0,
+      "count": 21,
+      "share": 21.0,
       "tactical_routes": [
         "투톱 연계를 활용한 빠른 템포의 카운터 어택 및 상대 센터백 라인 붕괴",
         "측면 배치에 따른 분기: LM·RM의 다이렉트 사이드 전환, LAM·RAM의 풀백 연계 컷백 플레이"
@@ -122,16 +122,16 @@
       },
       "recommended_rankers": [
         "DNSCrong",
-        "크롱",
-        "크몽신경섭",
         "KT김정민",
-        "T1YooMin"
+        "크롱",
+        "T1YooMin",
+        "크몽신경섭"
       ]
     },
     {
       "formation": "4-1-4-1",
-      "count": 7,
-      "share": 7.0,
+      "count": 6,
+      "share": 6.0,
       "tactical_routes": [
         "촘촘한 미드필더 라인을 바탕으로 한 안정적인 수비 밸런스 및 지공 빌드업",
         "2선 미드필더 전진을 통해 상대 4백을 상대로 공격 5명을 형성하는 수적 우위 전개"
@@ -157,7 +157,7 @@
         },
         "CDM": {
           "ko": "브루누 기마랑이스",
-          "en": "Bruno Guimaraes",
+          "en": "브루누 기마랑이스",
           "vi": "Bruno Guimaraes",
           "th": "บรูโน่ กิมาไรส์"
         }
@@ -166,8 +166,8 @@
         "성민Seon9min",
         "성Min",
         "Seon9min",
-        "성뮌",
-        "태갓TaeGod"
+        "태갓TaeGod",
+        "성뮌"
       ]
     },
     {
