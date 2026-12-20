@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-19 01:47:00",
+  "updated_at": "2026-12-20 01:30:59",
   "total_rankers": 100,
   "meta_list": [
     {
       "formation": "4-2-2-1-1",
-      "count": 40,
-      "share": 40.0,
+      "count": 42,
+      "share": 42.0,
       "tactical_routes": [
         "롱패스를 통한 사이드 전환 및 하프스페이스 뒷공간 공략",
         "풀백과 윙어의 유기적인 지원을 통한 크로스, 컷백 연계 및 박스 안 마무리"
@@ -38,16 +38,16 @@
       },
       "recommended_rankers": [
         "KT세비어",
-        "카리나",
         "NSPierce",
         "KRXTak",
-        "혜원"
+        "혜원",
+        "카리나"
       ]
     },
     {
       "formation": "4-2-3-1",
-      "count": 29,
-      "share": 29.0,
+      "count": 28,
+      "share": 28.0,
       "tactical_routes": [
         "CAM 중심의 빠른 역습 전개 및 LAM·RAM의 침투를 통한 박스 타격",
         "2선 윙포워드가 창출한 측면 공간으로 풀백이 오버래핑하여 크로스 및 컷백 연계"
@@ -63,7 +63,7 @@
           "ko": "에므리크 라포르트",
           "en": "Emric Laporte",
           "vi": "Emric Laporte",
-          "th": "เอริค ลาปอร์กต์"
+          "th": "เอเมริก ลาปอร์กต์"
         },
         "CDM": {
           "ko": "미켈 메리노",
@@ -80,10 +80,10 @@
       },
       "recommended_rankers": [
         "KTUTA",
-        "BFXKaiser",
-        "Prime림광철",
+        "PERALTA",
+        "오리토끼민주",
         "DNSNova",
-        "OoPpPp"
+        "BFXKaiser"
       ]
     },
     {
@@ -104,7 +104,7 @@
         "MID": {
           "ko": "프랭크 램파드",
           "en": "frank lampard",
-          "vi": "Frank Lampard",
+          "vi": "Lampard thẳng thắn",
           "th": "แฟรงค์ แลมพาร์ด"
         },
         "CDM": {
@@ -122,16 +122,16 @@
       },
       "recommended_rankers": [
         "KT김정민",
-        "DNSCrong",
         "크롱",
-        "리바이브제리",
-        "T1YooMin"
+        "DNSCrong",
+        "T1YooMin",
+        "리바이브제리"
       ]
     },
     {
       "formation": "4-1-4-1",
-      "count": 6,
-      "share": 6.0,
+      "count": 7,
+      "share": 7.0,
       "tactical_routes": [
         "촘촘한 미드필더 라인을 바탕으로 한 안정적인 수비 밸런스 및 지공 빌드업",
         "2선 미드필더 전진을 통해 상대 4백을 상대로 공격 5명을 형성하는 수적 우위 전개"
@@ -165,48 +165,44 @@
       "recommended_rankers": [
         "성민Seon9min",
         "성Min",
-        "Seon9min",
         "태갓TaeGod",
+        "Seon9min",
         "성뮌"
       ]
     },
     {
-      "formation": "4-1-2-3",
-      "count": 2,
-      "share": 2.0,
-      "tactical_routes": [
-        "4-1-4-1 대비 안정감은 다소 낮으나, 3톱을 활용해 훨씬 빠르고 파괴적인 직선 역습 전개",
-        "중앙 미드필더의 침투를 더해 상대 4백을 무너뜨리는 최전방 5인 수적 우위 공략"
-      ],
+      "formation": "4-3-3",
+      "count": 1,
+      "share": 1.0,
+      "tactical_routes": [],
       "key_players": {
-        "CB": {
-          "ko": "안토니오 뤼디거",
-          "en": "Antonio Rudiger",
-          "vi": "Antonio Rudiger",
-          "th": "อันโตนิโอ รูดิเกอร์"
+        "MID": {
+          "ko": "박지성",
+          "en": "Park Ji-sung",
+          "vi": "Park Ji Sung",
+          "th": "ปาร์ค จีซอง"
         },
         "ST": {
-          "ko": "킬리안 음바페",
-          "en": "Kylian Mbappe",
-          "vi": "Kylian Mbappé",
-          "th": "คีเลียน เอ็มบัปเป้"
+          "ko": "차범근",
+          "en": "Cha Bum Geun",
+          "vi": "Cha Bum Geun",
+          "th": "ชาบุมกึน"
         },
-        "MID": {
-          "ko": "페데리코 발베르데",
-          "en": "Federico Valverde",
-          "vi": "Federico Valverde",
-          "th": "เฟเดริโก บัลเบร์เด้"
+        "CB": {
+          "ko": "김민재",
+          "en": "Minjae Kim",
+          "vi": "Minjae Kim",
+          "th": "มินแจ คิม"
         },
         "CDM": {
-          "ko": "A. 추아메니",
-          "en": "A. Chuameni",
-          "vi": "A. Chumeni",
-          "th": "อ. ชวนมีนี"
+          "ko": "이유현",
+          "en": "Yuhyun Lee",
+          "vi": "Yuhyun Lee",
+          "th": "ยูฮยอน ลี"
         }
       },
       "recommended_rankers": [
-        "전동석",
-        "쓰루딩"
+        "제이드"
       ]
     }
   ]
