@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 01:30:59",
+  "updated_at": "2026-12-22 03:37:07",
   "total_rankers": 100,
   "meta_list": [
     {
@@ -39,60 +39,18 @@
       "recommended_rankers": [
         "KT세비어",
         "NSPierce",
+        "카리나",
         "KRXTak",
-        "혜원",
-        "카리나"
+        "OFel"
       ]
     },
     {
       "formation": "4-2-3-1",
-      "count": 28,
-      "share": 28.0,
+      "count": 32,
+      "share": 32.0,
       "tactical_routes": [
         "CAM 중심의 빠른 역습 전개 및 LAM·RAM의 침투를 통한 박스 타격",
         "2선 윙포워드가 창출한 측면 공간으로 풀백이 오버래핑하여 크로스 및 컷백 연계"
-      ],
-      "key_players": {
-        "MID": {
-          "ko": "빅토르 무뇨스",
-          "en": "Victor Muñoz",
-          "vi": "Victor Muñoz",
-          "th": "วิคเตอร์ มูนอซ"
-        },
-        "CB": {
-          "ko": "에므리크 라포르트",
-          "en": "Emric Laporte",
-          "vi": "Emric Laporte",
-          "th": "เอเมริก ลาปอร์กต์"
-        },
-        "CDM": {
-          "ko": "미켈 메리노",
-          "en": "Mikel Merino",
-          "vi": "Mikel Merino",
-          "th": "มิเกล เมอริโน"
-        },
-        "ST": {
-          "ko": "라민 야말",
-          "en": "Ramin Yamal",
-          "vi": "Ramin Yamal",
-          "th": "รามิน ยามาล"
-        }
-      },
-      "recommended_rankers": [
-        "KTUTA",
-        "PERALTA",
-        "오리토끼민주",
-        "DNSNova",
-        "BFXKaiser"
-      ]
-    },
-    {
-      "formation": "4-2-2-2",
-      "count": 20,
-      "share": 20.0,
-      "tactical_routes": [
-        "투톱 연계를 활용한 빠른 템포의 카운터 어택 및 상대 센터백 라인 붕괴",
-        "측면 배치에 따른 분기: LM·RM의 다이렉트 사이드 전환, LAM·RAM의 풀백 연계 컷백 플레이"
       ],
       "key_players": {
         "CB": {
@@ -102,36 +60,78 @@
           "th": "โรแบร์โต คาร์ลอส"
         },
         "MID": {
-          "ko": "프랭크 램파드",
-          "en": "frank lampard",
-          "vi": "Lampard thẳng thắn",
-          "th": "แฟรงค์ แลมพาร์ด"
+          "ko": "네게바",
+          "en": "Negeva",
+          "vi": "Negeva",
+          "th": "เนเกวา"
         },
         "CDM": {
-          "ko": "마이클 에시앙",
-          "en": "Michael Essien",
-          "vi": "Michael Essien",
-          "th": "มิเชล เอสเซียง"
+          "ko": "마이콘",
+          "en": "Mycon",
+          "vi": "Mycon",
+          "th": "ไมคอน"
         },
         "ST": {
-          "ko": "에우제비우",
-          "en": "Eusebio",
-          "vi": "Eusebio",
-          "th": "ยูเซบิโอ"
+          "ko": "자이르지뉴",
+          "en": "Jairzinho",
+          "vi": "Jairzinho",
+          "th": "ไจร์ซินโญ่"
         }
       },
       "recommended_rankers": [
-        "KT김정민",
-        "크롱",
+        "ryuK",
+        "PERALTA",
+        "오리토끼민주",
+        "BFXKaiser",
+        "DNSNova"
+      ]
+    },
+    {
+      "formation": "4-2-2-2",
+      "count": 17,
+      "share": 17.0,
+      "tactical_routes": [
+        "투톱 연계를 활용한 빠른 템포의 카운터 어택 및 상대 센터백 라인 붕괴",
+        "측면 배치에 따른 분기: LM·RM의 다이렉트 사이드 전환, LAM·RAM의 풀백 연계 컷백 플레이"
+      ],
+      "key_players": {
+        "CB": {
+          "ko": "솔 캠벨",
+          "en": "sol campbell",
+          "vi": "sol campbell",
+          "th": "โซล แคมป์เบลล์"
+        },
+        "ST": {
+          "ko": "티에리 앙리",
+          "en": "Thierry Henry",
+          "vi": "Thierry Henry",
+          "th": "เธียร์รี อองรี"
+        },
+        "MID": {
+          "ko": "프레디 융베리",
+          "en": "Freddie Ljungberg",
+          "vi": "Freddie Ljungberg",
+          "th": "เฟรดดี้ ลุงเบิร์ก"
+        },
+        "CDM": {
+          "ko": "데클런 라이스",
+          "en": "Declan Rice",
+          "vi": "Gạo Declan",
+          "th": "เดแคลน ไรซ์"
+        }
+      },
+      "recommended_rankers": [
         "DNSCrong",
+        "크롱",
+        "KT김정민",
         "T1YooMin",
-        "리바이브제리"
+        "크몽신경섭"
       ]
     },
     {
       "formation": "4-1-4-1",
-      "count": 7,
-      "share": 7.0,
+      "count": 8,
+      "share": 8.0,
       "tactical_routes": [
         "촘촘한 미드필더 라인을 바탕으로 한 안정적인 수비 밸런스 및 지공 빌드업",
         "2선 미드필더 전진을 통해 상대 4백을 상대로 공격 5명을 형성하는 수적 우위 전개"
@@ -167,7 +167,7 @@
         "성Min",
         "태갓TaeGod",
         "Seon9min",
-        "성뮌"
+        "에넬"
       ]
     },
     {
