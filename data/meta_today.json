@@ -1,89 +1,83 @@
 {
-  "updated_at": "2026-12-25 02:50:19",
+  "updated_at": "2026-12-26 02:42:08",
   "total_rankers": 100,
   "meta_list": [
     {
       "formation": "4-2-2-1-1",
-      "count": 47,
-      "share": 47.0,
+      "count": 39,
+      "share": 39.0,
       "tactical_routes": [
         "롱패스를 통한 사이드 전환 및 하프스페이스 뒷공간 공략",
         "풀백과 윙어의 유기적인 지원을 통한 크로스, 컷백 연계 및 박스 안 마무리"
       ],
       "key_players": {
         "MID": {
-          "ko": "델피에로",
-          "en": "Del Piero",
-          "vi": "Del Piero",
-          "th": "เดล ปิเอโร่"
-        },
-        "ST": {
-          "ko": "티에리 앙리",
-          "en": "Thierry Henry",
-          "vi": "Thierry Henry",
-          "th": "เธียร์รี อองรี"
-        },
-        "CDM": {
-          "ko": "잔루카 잠브로타",
-          "en": "Gianluca Zambrotta",
-          "vi": "Gianluca Zambrotta",
-          "th": "จานลูก้า ซัมบรอตต้า"
-        },
-        "CB": {
-          "ko": "루시우",
-          "en": "Lucio",
-          "vi": "Lucio",
-          "th": "ลูซิโอ"
-        }
-      },
-      "recommended_rankers": [
-        "KT세비어",
-        "NoiZ",
-        "MiniBoo",
-        "리바이브류진",
-        "이세웅"
-      ]
-    },
-    {
-      "formation": "4-2-3-1",
-      "count": 24,
-      "share": 24.0,
-      "tactical_routes": [
-        "CAM 중심의 빠른 역습 전개 및 LAM·RAM의 침투를 통한 박스 타격",
-        "2선 윙포워드가 창출한 측면 공간으로 풀백이 오버래핑하여 크로스 및 컷백 연계"
-      ],
-      "key_players": {
-        "ST": {
-          "ko": "올레 군나르 솔샤르",
-          "en": "Ole Gunnar Solskjaer",
-          "vi": "Ole Gunnar Solskjaer",
-          "th": "โอเล่ กุนนาร์ โซลชาร์"
-        },
-        "CB": {
-          "ko": "리오 퍼디난드",
-          "en": "Rio Ferdinand",
-          "vi": "Rio Ferdinand",
-          "th": "ริโอ เฟอร์ดินานด์"
-        },
-        "MID": {
           "ko": "박지성",
           "en": "Park Ji-sung",
           "vi": "Park Ji Sung",
           "th": "ปาร์ค จีซอง"
         },
+        "CB": {
+          "ko": "최진철",
+          "en": "Choi Jin-cheol",
+          "vi": "Choi Jin Cheol",
+          "th": "ชอย จินชอล"
+        },
         "CDM": {
-          "ko": "슈바인슈타이거",
-          "en": "Schweinsteiger",
-          "vi": "Schweinsteiger",
-          "th": "ชไวน์สไตเกอร์"
+          "ko": "유상철",
+          "en": "Sangcheol Yoo",
+          "vi": "Sangcheol Yoo",
+          "th": "ซังชอล ยู"
+        },
+        "ST": {
+          "ko": "차범근",
+          "en": "Cha Bum Geun",
+          "vi": "Cha Bum Geun",
+          "th": "ชาบอมกึน"
         }
       },
       "recommended_rankers": [
-        "선재스님의갈비찜",
-        "TAAgyeol",
-        "BFXKWAK",
-        "DNSRILLA",
-        "프라임핀트"
+        "NoiZ",
+        "KT세비어",
+        "태연",
+        "니어디디",
+        "프라임아크"
+      ]
+    },
+    {
+      "formation": "4-2-3-1",
+      "count": 33,
+      "share": 33.0,
+      "tactical_routes": [
+        "CAM 중심의 빠른 역습 전개 및 LAM·RAM의 침투를 통한 박스 타격",
+        "2선 윙포워드가 창출한 측면 공간으로 풀백이 오버래핑하여 크로스 및 컷백 연계"
+      ],
+      "key_players": {
+        "CB": {
+          "ko": "블레즈 마튀이디",
+          "en": "Blaise Matuidi",
+          "vi": "Blaise Matuidi",
+          "th": "แบลส มาตุยดี้"
+        },
+        "ST": {
+          "ko": "다비드 지놀라",
+          "en": "David Ginola",
+          "vi": "David Ginola",
+          "th": "เดวิด จิโนลา"
+        },
+        "MID": {
+          "ko": "우스만 뎀벨레",
+          "en": "O. Dembélé",
+          "vi": "O. Dembélé",
+          "th": "อุสมาน เดมเบเล่"
+        }
+      },
+      "recommended_rankers": [
+        "파리우승5",
+        "OoPpPp",
+        "PERALTA",
+        "T1Byul",
+        "KTDike"
       ]
     },
     {
@@ -108,10 +102,10 @@
           "th": "เบคเคนบาวเออร์"
         },
         "ST": {
-          "ko": "로타어 마테우스",
-          "en": "Lothar Mateus",
-          "vi": "Lothar Mateus",
-          "th": "โลธาร์ มาเตอุส"
+          "ko": "게르트 뮐러",
+          "en": "Gerd Müller",
+          "vi": "Gerd Müller",
+          "th": "แกร์ด มุลเลอร์"
         },
         "CDM": {
           "ko": "레온 고레츠카",
@@ -123,87 +117,87 @@
       "recommended_rankers": [
         "Yammy네로몬",
         "크롱",
-        "불협화음",
-        "성팔",
-        "현백"
+        "홍츄의왼발",
+        "IksanPeople",
+        "RIAN"
       ]
     },
     {
       "formation": "4-1-4-1",
-      "count": 10,
-      "share": 10.0,
+      "count": 8,
+      "share": 8.0,
       "tactical_routes": [
         "촘촘한 미드필더 라인을 바탕으로 한 안정적인 수비 밸런스 및 지공 빌드업",
         "2선 미드필더 전진을 통해 상대 4백을 상대로 공격 5명을 형성하는 수적 우위 전개"
       ],
       "key_players": {
-        "CB": {
-          "ko": "파트리크 비에이라",
-          "en": "Patrick Vieira",
-          "vi": "Patrick Vieira",
-          "th": "ปาทริค วิเอร่า"
-        },
         "ST": {
           "ko": "티에리 앙리",
           "en": "Thierry Henry",
           "vi": "Thierry Henry",
           "th": "เธียร์รี อองรี"
         },
-        "MID": {
-          "ko": "프레디 융베리",
-          "en": "Freddie Ljungberg",
-          "vi": "Freddie Ljungberg",
-          "th": "เฟรดดี้ ลุงเบิร์ก"
-        },
         "CDM": {
-          "ko": "수비멘디",
-          "en": "Subi Mendi",
-          "vi": "Subi Mendi",
-          "th": "ซูบี เมนดิ"
+          "ko": "잔루카 잠브로타",
+          "en": "Gianluca Zambrotta",
+          "vi": "Gianluca Zambrotta",
+          "th": "จานลูก้า ซัมบรอตต้า"
+        },
+        "MID": {
+          "ko": "파벨 네드베드",
+          "en": "Pavel Nedved",
+          "vi": "Pavel Nedved",
+          "th": "พาเวล เนดเวด"
+        },
+        "CB": {
+          "ko": "블레즈 마튀이디",
+          "en": "Blaise Matuidi",
+          "vi": "Blaise Matuidi",
+          "th": "แบลส มาตุยดี้"
         }
       },
       "recommended_rankers": [
+        "도덕",
         "장재인",
+        "뽝유",
         "에넬",
-        "TOMIYASU",
-        "허초",
-        "도덕"
+        "TOMIYASU"
       ]
     },
     {
-      "formation": "4-1-2-2-1",
+      "formation": "4-1-2-1-2",
       "count": 2,
       "share": 2.0,
       "tactical_routes": [],
       "key_players": {
-        "MID": {
-          "ko": "이니에스타",
-          "en": "Iniesta",
-          "vi": "Iniesta",
-          "th": "อิเนียสต้า"
+        "ST": {
+          "ko": "올레 군나르 솔샤르",
+          "en": "Ole Gunnar Solskjaer",
+          "vi": "Ole Gunnar Solskjaer",
+          "th": "โอเล่ กุนนาร์ โซลชาร์"
         },
         "CB": {
-          "ko": "카를레스 푸욜",
-          "en": "Carles Puyol",
-          "vi": "Carles Puyol",
-          "th": "การ์เลส ปูโยล"
+          "ko": "리오 퍼디난드",
+          "en": "Rio Ferdinand",
+          "vi": "Rio Ferdinand",
+          "th": "ริโอ เฟอร์ดินานด์"
         },
-        "ST": {
-          "ko": "리오넬 메시",
-          "en": "lionel messi",
-          "vi": "Lionel Messi",
-          "th": "ไลโอเนลเมสซี่"
+        "MID": {
+          "ko": "슈바인슈타이거",
+          "en": "Schweinsteiger",
+          "vi": "Schweinsteiger",
+          "th": "ชไวน์สไตเกอร์"
         },
         "CDM": {
-          "ko": "페드리",
-          "en": "Pedri",
-          "vi": "Pedri",
-          "th": "เปดรี"
+          "ko": "마루안 펠라이니",
+          "en": "Marouane Fellaini",
+          "vi": "Marouane Fellaini",
+          "th": "มารูยาน เฟลไลนี่"
         }
       },
       "recommended_rankers": [
-        "경진FC바르셀로나",
-        "Cruyffist"
+        "아이유의팔레트",
+        "정승홍명보"
       ]
     }
   ]
